@@ -15,7 +15,7 @@
 - Download: https://www.lazur.app/download
 - Pricing: https://www.lazur.app/pricing
 - Changelog: https://www.lazur.app/changelog
-- Latest version: 0.1.14 (November 2026); updates install automatically
+- Latest version: 0.1.15 (November 2026); updates install automatically
 
 ## How it works
 - Hold ⌥ ⌘ (Option + Command) to ask about anything on screen; Lazur answers out loud.

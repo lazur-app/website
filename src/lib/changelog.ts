@@ -18,6 +18,42 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.1.15",
+    date: "2026-11-30",
+    title: "Lazur stays connected",
+    summary:
+      "Lazur renews your sign-in on its own, reconnects after sleep or a Wi-Fi change, and never loses what you dictated. The welcome tour moves along by itself and won't come back after an update, and dictation is faster, with Hinglish typed in English letters.",
+    sections: [
+      {
+        label: "New",
+        items: [
+          { name: "Hinglish dictation", text: "Pick Hinglish in Settings → Dictation and mixed Hindi and English comes out typed in English letters." },
+          { name: "Connection status", text: "If Lazur is reconnecting, the notch says so, and pressing your shortcut reconnects right away instead of waiting." },
+          { name: "Sign out from the menu bar", text: "Sign Out is in the menu bar menu, next to Quit." },
+        ],
+      },
+      {
+        label: "Improved",
+        items: [
+          { name: "Faster dictation", text: "Lazur gets ready the moment you press the key, and pastes as soon as your words are back." },
+          { name: "Welcome tour", text: "Your voice shows as a live wave, each step moves on by itself once it works, keys appear in the order they sit on your keyboard, and the tour ends with a clear \"You're all set\"." },
+          { name: "Clear button", text: "The button that clears boards is now a white bubble you can actually see." },
+          { name: "Permissions", text: "Settings shows which permissions are on, and the Accessibility card only appears when the permission is really missing, not for a moment after waking your Mac." },
+        ],
+      },
+      {
+        label: "Fixed",
+        items: [
+          { name: "\"Connection dropped\" the next day", text: "Lazur renews your sign-in before it expires, so opening your Mac the next morning just works." },
+          { name: "Onboarding after updates", text: "Once you've finished the welcome tour, it stays finished, through updates and restarts." },
+          { name: "Dictation without internet", text: "If Lazur can't reach the internet, it pastes the rough version it heard instead of losing your words." },
+          { name: "Microphone on Intel Macs", text: "Intel Macs can use the microphone and control apps like Reminders and Music again." },
+          { name: "Menu bar menu", text: "Open Lazur, Settings and Account & Plan open the panel again, and opening Lazur from Applications shows it." },
+        ],
+      },
+    ],
+  },
+  {
     version: "0.1.14",
     date: "2026-11-22",
     title: "A first minute made for you",

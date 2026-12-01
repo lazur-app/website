@@ -27,7 +27,7 @@ function PlanCard({ plan }: { plan: WebsitePlan }) {
   const pricing = plan.international;
   const free = !pricing || pricing.monthly === 0;
   const price = pricing ? formatAmount(pricing.monthly, pricing.currency) : "$0";
-  const under = free ? "free for 3 days, no card needed" : `per month, or ${formatAmount(pricing!.annual, pricing!.currency)} a year`;
+  const under = free ? "free for 7 days, no card needed" : `per month, or ${formatAmount(pricing!.annual, pricing!.currency)} a year`;
   const href = planHref(plan);
   const featured = Boolean(plan.featured);
   // On Windows nothing downloads yet: the plans that start with the download say so (they lead to the waitlist).

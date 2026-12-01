@@ -51,7 +51,7 @@ export function CompareTemplate({ page }: { page: ComparePage }) {
         ) : null}
         {page.blocks.length > 0 ? (
           <div className="seo-section">
-            <SeoBlocks blocks={page.blocks} page={page} lazurNudge="Want to see the difference on your own screen? Lazur is free for 3 days, no card." />
+            <SeoBlocks blocks={page.blocks} page={page} lazurNudge="Want to see the difference on your own screen? Lazur is free for 7 days, no card." />
           </div>
         ) : null}
         {page.chart && !page.blocks.some((b) => b.type === "chart") ? (

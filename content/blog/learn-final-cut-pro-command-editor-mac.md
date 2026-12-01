@@ -347,4 +347,4 @@ Lazur is a voice assistant for the Mac that lives in the notch. Hold Option and 
 
 Lazur doesn't click buttons or operate Final Cut Pro for you. It isn't a plugin or add-in for Final Cut Pro. Your hands still do the editing. Lazur can help you find the Command Editor, read a key, or work out where a setting lives, while your eyes stay on the timeline.
 
-If that sounds useful, start with the Pro trial. It runs for three days, starts the first time you open the app, and needs no credit card. Pricing details are on /pricing, and you can get the app at /download.
+If that sounds useful, start with the Pro trial. It runs for seven days, starts the first time you open the app, and needs no credit card. Pricing details are on /pricing, and you can get the app at /download.

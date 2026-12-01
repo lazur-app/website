@@ -341,7 +341,7 @@ Lazur is a voice assistant that lives in the notch on Mac. Hold ⌥ ⌘ to ask a
 
 That makes it a different tool from image descriptions. You might ask what a dialog is asking, or where the Save button sits. The answer is spoken, and you do the clicking. It listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models.
 
-Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial is 3 days with no credit card, and it starts when you first open the app. Download it at [/download](/download) and test it on the pages you read most.
+Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial is 7 days with no credit card, and it starts when you first open the app. Download it at [/download](/download) and test it on the pages you read most.
 
 ## What to do next
 

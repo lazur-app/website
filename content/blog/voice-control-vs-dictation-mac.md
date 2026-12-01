@@ -352,4 +352,4 @@ Voice Control and Dictation handle text and Mac commands. If you want a voice as
 
 Lazur is one example. It is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Hold ⌥ ⌘ to ask about anything on screen, and it answers out loud and points at things. When you ask how to do something, it guides you one click at a time. It does not click buttons or operate other apps for you.
 
-This page does not test how it behaves while Voice Control is on. Run a short test on your own Mac before you rely on both. The app has a 3-day Pro trial with no credit card, and the trial starts when you first open it. [Download Lazur](/download) for macOS on Apple silicon or Intel.
+This page does not test how it behaves while Voice Control is on. Run a short test on your own Mac before you rely on both. The app has a 7-day Pro trial with no credit card, and the trial starts when you first open it. [Download Lazur](/download) for macOS on Apple silicon or Intel.

@@ -230,7 +230,7 @@ Take regular breaks. Follow the 20-20-20 rule for your eyes, but apply a similar
 Reducing the total number of keystrokes you perform each day is one of the most effective ways to lower your risk. Voice-first tools can help you manage your workflow without relying solely on your keyboard. By dictating text or using voice commands for navigation, you give your hands a break. This is not about being lazy. It is about using the right tool for the job to protect your physical health.
 
 ### Faster with Lazur
-Lazur provides a way to reduce your typing load. By using the dictation feature, you can get your thoughts into your apps without typing every word. Hold the fn key to dictate clean, formatted text at the cursor in any app. This can save you from hours of repetitive typing each week. You can also ask Lazur to help you draft emails or notes. If you are curious about how this fits into your workflow, you can [download](/download) it and try the 3-day Pro trial.
+Lazur provides a way to reduce your typing load. By using the dictation feature, you can get your thoughts into your apps without typing every word. Hold the fn key to dictate clean, formatted text at the cursor in any app. This can save you from hours of repetitive typing each week. You can also ask Lazur to help you draft emails or notes. If you are curious about how this fits into your workflow, you can [download](/download) it and try the 7-day Pro trial.
 
 ## When to See a Professional
 

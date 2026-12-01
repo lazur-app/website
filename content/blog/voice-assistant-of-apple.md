@@ -194,7 +194,7 @@ If you find that the voice assistant of Apple does not cover your specific needs
 
 ## Faster with Lazur
 
-When you need an assistant that works across every app on your Mac, consider Lazur. It lives in the notch of your screen, waiting for your command. You can hold a key and ask for help with anything you see. Lazur will explain tasks, point to specific buttons, or guide you one click at a time. It does not require special app support to be useful. It works by observing your screen and providing clear answers out loud. Whether you are researching a topic or just need help finding a hidden setting, Lazur is there to assist. You can download it at /download to start your 3-day Pro trial.
+When you need an assistant that works across every app on your Mac, consider Lazur. It lives in the notch of your screen, waiting for your command. You can hold a key and ask for help with anything you see. Lazur will explain tasks, point to specific buttons, or guide you one click at a time. It does not require special app support to be useful. It works by observing your screen and providing clear answers out loud. Whether you are researching a topic or just need help finding a hidden setting, Lazur is there to assist. You can download it at /download to start your 7-day Pro trial.
 
 ## Common Mistakes When Using Voice Assistants
 

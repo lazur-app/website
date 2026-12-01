@@ -340,4 +340,4 @@ Lazur is a voice assistant for Mac that lives in the notch. You hold ⌥ ⌘ to 
 
 It does not click buttons or operate other apps for you. When you ask how to do something, it guides you one click at a time and waits for each click. Read the permission prompt during setup, and allow only what it asks for.
 
-It runs on macOS, on both Apple silicon and Intel. Windows is planned but not available yet. The Pro trial is 3 days and needs no credit card. The trial starts when you first open the app. [Download Lazur for Mac](/download) and check the prompts during setup.
+It runs on macOS, on both Apple silicon and Intel. Windows is planned but not available yet. The Pro trial is 7 days and needs no credit card. The trial starts when you first open the app. [Download Lazur for Mac](/download) and check the prompts during setup.

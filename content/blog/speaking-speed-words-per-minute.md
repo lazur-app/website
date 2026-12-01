@@ -328,4 +328,4 @@ Do not treat one lab study as proof for your own work. The Ruan study had 32 ana
 
 If you dictate a lot on your Mac, a dedicated tool may save time. Lazur is a voice assistant for the Mac. Hold fn to dictate clean, formatted text at the cursor in any app. Snippets, a personal dictionary, and clipboard slots are included too.
 
-Dictation is included on both Pro and Power, and it is unlimited on both plans. Lazur drafts and types text. It does not click buttons or operate other apps for you. You can start with the 3-day Pro trial, which needs no credit card. Compare plans on the [pricing page](/pricing), or [download Lazur](/download) for your Mac.
+Dictation is included on both Pro and Power, and it is unlimited on both plans. Lazur drafts and types text. It does not click buttons or operate other apps for you. You can start with the 7-day Pro trial, which needs no credit card. Compare plans on the [pricing page](/pricing), or [download Lazur](/download) for your Mac.

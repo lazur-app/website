@@ -127,7 +127,7 @@ howto:
         it only after you have decided.
     - name: Install Lazur and open it on test day
       text: >-
-        Get the app from the Lazur download page. The 3-day Pro trial starts the
+        Get the app from the Lazur download page. The 7-day Pro trial starts the
         first time you open the app, and no credit card is needed.
     - name: Grant the permissions
       text: >-
@@ -279,7 +279,7 @@ The table covers the points that should drive the decision. Prices are list pric
 | Pro price, billed monthly | $15 per user per month | $18 per month |
 | Pro price, billed annually | $12 per user per month | $15 per month |
 | Usage limits on paid plans | No limits, per its pricing page | 250 AI actions, dictation unlimited |
-| Free start | Free plan, weekly word limit not published | 3-day Pro trial, no credit card |
+| Free start | Free plan, weekly word limit not published | 7-day Pro trial, no credit card |
 | Team plans | Growth plans, self-serve | None listed on the pricing page I checked |
 
 Read the table by job, not by feature count. If most of your day is email, Slack, and docs on one Mac, dictation quality decides the choice. If you often hunt for settings in apps you rarely open, screen help decides it.
@@ -343,7 +343,7 @@ Follow the order. Step 3 is the one you cannot undo.
 
 3. **Keep Wispr Flow until the test ends.** Deleting a personal account cancels its Stripe subscription right away, with no refund. Do not delete the account during your test week. Delete it only after you have decided.
 
-4. **Install Lazur and open it on test day.** Get the app from the [download page](/download). The 3-day Pro trial starts the first time you open it, and no credit card is needed.
+4. **Install Lazur and open it on test day.** Get the app from the [download page](/download). The 7-day Pro trial starts the first time you open it, and no credit card is needed.
 
 5. **Grant the permissions.** Lazur listens and looks at your screen only while you hold the shortcut. Allow microphone access when macOS asks. Allow screen recording if you want screen questions. You can review both under System Settings > Privacy & Security.
 
@@ -386,4 +386,4 @@ Here is an example. Say you need an export option in an app you open twice a yea
 
 Know the limit before you switch. Lazur does not click buttons, edit files, or operate other apps for you. It is not a plugin or add-in for any app. If you want a tool that finishes tasks without you clicking, this is not that tool.
 
-For the feature table, read [Lazur vs Wispr Flow on Mac](/compare/lazur-vs-wispr-flow). If you also use a chat app, [ChatGPT on Mac vs Lazur](/apps/chatgpt) explains which job suits which tool. Then start the 3-day Pro trial from the [download page](/download), and check the [pricing page](/pricing) against the features you used during your test.
+For the feature table, read [Lazur vs Wispr Flow on Mac](/compare/lazur-vs-wispr-flow). If you also use a chat app, [ChatGPT on Mac vs Lazur](/apps/chatgpt) explains which job suits which tool. Then start the 7-day Pro trial from the [download page](/download), and check the [pricing page](/pricing) against the features you used during your test.

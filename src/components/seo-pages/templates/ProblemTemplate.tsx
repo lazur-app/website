@@ -23,7 +23,7 @@ export function ProblemTemplate({ page }: { page: ProblemPage }) {
   const appName = APPS.find((a) => a.slug === page.apps[0])?.name ?? "your Mac";
   const usesStats = page.blocks.some((b) => b.type === "stats");
   const usesChart = page.blocks.some((b) => b.type === "chart");
-  const nudge = `Try it on this exact problem: hold ⌥ ⌘ and say “${page.lazurHelps[0]?.say ?? page.demo.spoken}”. Free for 3 days.`;
+  const nudge = `Try it on this exact problem: hold ⌥ ⌘ and say “${page.lazurHelps[0]?.say ?? page.demo.spoken}”. Free for 7 days.`;
 
   return (
     <SeoPageFrame schema={schemasFor(page, crumbs)}>
@@ -154,7 +154,7 @@ export function ProblemTemplate({ page }: { page: ProblemPage }) {
         <PhotoCredits images={page.images} />
       </ArticleLayout>
       <div className="px-4 sm:px-6">
-        <CtaBand source={`problem-${page.role}-${page.slug}`} title={`Fix ${page.problem} with Lazur, free for 3 days`} />
+        <CtaBand source={`problem-${page.role}-${page.slug}`} title={`Fix ${page.problem} with Lazur, free for 7 days`} />
       </div>
       <RelatedGrid groups={related} />
     </SeoPageFrame>

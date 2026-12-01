@@ -244,7 +244,7 @@ Productivity is about reducing friction. When you type, you are limited by your 
 
 ## Introducing Lazur for Mac
 
-Lazur is an AI assistant for the Mac that lives in the notch. It is designed to help you get work done without leaving your current app. You hold a key and talk to ask about anything on your screen. Lazur answers out loud and can even point to items you are looking for. It is built for macOS and works on both Apple silicon and Intel chips. You can download it at /download to try the 3-day Pro trial. Lazur does not click buttons for you, but it guides you through tasks one step at a time.
+Lazur is an AI assistant for the Mac that lives in the notch. It is designed to help you get work done without leaving your current app. You hold a key and talk to ask about anything on your screen. Lazur answers out loud and can even point to items you are looking for. It is built for macOS and works on both Apple silicon and Intel chips. You can download it at /download to try the 7-day Pro trial. Lazur does not click buttons for you, but it guides you through tasks one step at a time.
 
 ### Faster with Lazur
 

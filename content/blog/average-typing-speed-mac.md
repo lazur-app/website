@@ -389,4 +389,4 @@ If your speed is fine but drafting still takes your day, speed may not be the bo
 
 Lazur does not click buttons or operate other apps for you. It types what you say where your cursor sits, and you decide what to send. If typing hurts your hands or wrists, read [Voice Typing for RSI: What It Can and Can't Fix on Mac in 2026](/blog/voice-typing-for-rsi) first.
 
-The free trial is 3 days with no credit card. It starts when you first open the app. Check the current prices on the [pricing page](/pricing). When you are ready, [download Lazur for Mac](/download).
+The free trial is 7 days with no credit card. It starts when you first open the app. Check the current prices on the [pricing page](/pricing). When you are ready, [download Lazur for Mac](/download).

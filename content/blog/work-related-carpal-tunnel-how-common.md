@@ -337,4 +337,4 @@ Lazur is a voice assistant for the Mac that lives in the notch. If typing fills 
 
 Lazur does not diagnose or treat CTS. Dictation cuts keystrokes, which can lower the repetition load on your hands for some tasks. It will not fix a wrist that already hurts. Talk to a clinician about that.
 
-Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. You can [download Lazur](/download) and start the 3-day Pro trial. The trial starts when you first open the app, and it needs no credit card.
+Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. You can [download Lazur](/download) and start the 7-day Pro trial. The trial starts when you first open the app, and it needs no credit card.

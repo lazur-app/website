@@ -214,7 +214,7 @@ It is common to confuse standard dictation with Voice Control. You can find Voic
 
 ## Faster with Lazur
 
-If you want to move beyond simple text entry, you can ask Lazur to walk you through it. Lazur lives in the notch and helps you manage your Mac using your voice. While dictation is great for raw text, Lazur can help you organize your workflow, manage your tasks, and answer questions about your screen. You can hold the fn key to dictate clean text into any app, or hold the ⌥ ⌘ keys to ask Lazur to guide you through a complex task. Visit /download to get started with a 3-day Pro trial. 
+If you want to move beyond simple text entry, you can ask Lazur to walk you through it. Lazur lives in the notch and helps you manage your Mac using your voice. While dictation is great for raw text, Lazur can help you organize your workflow, manage your tasks, and answer questions about your screen. You can hold the fn key to dictate clean text into any app, or hold the ⌥ ⌘ keys to ask Lazur to guide you through a complex task. Visit /download to get started with a 7-day Pro trial. 
 
 ## When to Use Dictation
 

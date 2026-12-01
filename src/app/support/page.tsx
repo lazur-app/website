@@ -98,7 +98,7 @@ export default function SupportPage() {
           content: (
             <List
               items={[
-                "Your 3-day Pro trial starts the first time you use the Mac app.",
+                "Your 7-day Pro trial starts the first time you use the Mac app.",
                 <>
                   Plans and prices are on the{" "}
                   <TrackedLink

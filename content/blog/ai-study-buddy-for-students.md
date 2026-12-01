@@ -38,7 +38,7 @@ faq:
   - question: Is there a free AI study companion for Mac?
     answer: >-
       Gemini in Chrome is free for most features. You need Chrome, a signed-in
-      Google account, and you must be 18 or older. Lazur has a 3-day Pro trial
+      Google account, and you must be 18 or older. Lazur has a 7-day Pro trial
       with no credit card. Check the pricing page for current plans.
 relatedSlugs:
   - ai-assistants-that-understand-your-screen
@@ -347,6 +347,6 @@ Lazur is a voice assistant for Mac that lives in the notch. Hold ⌥ ⌘ to ask 
 
 Hold fn to dictate clean, formatted text at the cursor in any app. Lazur also handles timers, Apple Reminders, Calendar events and notes by voice. Research runs in Lazur's own Chrome tabs and comes back with a summary and a report.
 
-Lazur runs on macOS, on both Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial lasts 3 days with no credit card, and it starts when you first open the app. For current prices, see the [pricing page](/pricing). To try it, [download Lazur](/download).
+Lazur runs on macOS, on both Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial lasts 7 days with no credit card, and it starts when you first open the app. For current prices, see the [pricing page](/pricing). To try it, [download Lazur](/download).
 
 If you study mostly in Chrome, Gemini in Chrome may cover you. If you move between Pages, Preview and Notes, a Mac-wide helper fits better. Students can find study setup ideas on the students page.

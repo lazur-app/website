@@ -206,7 +206,7 @@ The most efficient writers do not try to dictate a perfect final draft. They use
 
 ## Faster with Lazur
 
-Lazur is a voice assistant that lives in the notch of your Mac. It handles dictation alongside other tasks like finding files or drafting text. Because it is a system-wide tool, you can dictate clean, formatted text directly into Google Docs or any other app. It includes snippets and a personal dictionary to handle your specific terminology. You can [download](/download) it to try the pro features for three days without a credit card. Lazur is designed to be a companion that stays out of your way while you work.
+Lazur is a voice assistant that lives in the notch of your Mac. It handles dictation alongside other tasks like finding files or drafting text. Because it is a system-wide tool, you can dictate clean, formatted text directly into Google Docs or any other app. It includes snippets and a personal dictionary to handle your specific terminology. You can [download](/download) it to try the pro features for seven days without a credit card. Lazur is designed to be a companion that stays out of your way while you work.
 
 ## Avoiding Common Dictation Mistakes
 

@@ -16,7 +16,7 @@ export const LAZUR = {
   platform: "macOS (Apple silicon and Intel). Windows is planned, not available.",
   askShortcut: "⌥ ⌘ (hold Option + Command)",
   dictateShortcut: "fn (hold)",
-  trial: "3-day Pro trial, no credit card. Starts when you first open the app.",
+  trial: "7-day Pro trial, no credit card. Starts when you first open the app.",
   plans: [
     { name: "Pro", monthly: 18, annualPerMonth: 15, actions: 250, note: "about 250 AI requests a month (shown as % used), unlimited dictation" },
     { name: "Power", monthly: 120, annualPerMonth: 96, actions: 1500, note: "about 1,500 AI requests a month (shown as % used), unlimited dictation" },

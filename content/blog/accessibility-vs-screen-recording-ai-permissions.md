@@ -362,7 +362,7 @@ Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to 
 
 On privacy, it listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers so they can answer. They are not stored, and content is never used to train AI models. Check those promises against the permission panes on your own Mac.
 
-You can [download Lazur](/download) and try the 3-day Pro trial, which needs no credit card and starts when you first open the app. Pricing is on the [pricing page](/pricing).
+You can [download Lazur](/download) and try the 7-day Pro trial, which needs no credit card and starts when you first open the app. Pricing is on the [pricing page](/pricing).
 
 ## What to do next
 

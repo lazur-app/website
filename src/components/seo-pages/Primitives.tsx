@@ -197,9 +197,9 @@ export function PhotoCredits({ images }: { images: (SeoImage | undefined)[] }) {
   );
 }
 
-/** Closing call to action. Same promise everywhere: free for 3 days, no card. A solid ink panel like the homepage's last section. */
+/** Closing call to action. Same promise everywhere: free for 7 days, no card. A solid ink panel like the homepage's last section. */
 export function CtaBand({
-  title = "Try Lazur free for 3 days",
+  title = "Try Lazur free for 7 days",
   text = "Hold a key and ask. Lazur sees your screen, points at the button and talks you through it, in any Mac app. No credit card.",
   source,
 }: {
@@ -261,7 +261,7 @@ export function RailCta({ source }: { source?: string }) {
       <Link href={downloadHref(source)} className={`${DARK_PILL} mt-4 w-full !text-[14px]`}>
         <AppleIcon className="h-3.5 w-3.5" /> Download for Mac
       </Link>
-      <p className="seo-railcard__fine">Free 3-day Pro trial, no credit card.</p>
+      <p className="seo-railcard__fine">Free 7-day Pro trial, no credit card.</p>
       <div className="seo-railcard__links">
         <Link href="/pricing#pro">Pro $18/mo</Link>
         <Link href="/pricing#power">Power $120/mo</Link>

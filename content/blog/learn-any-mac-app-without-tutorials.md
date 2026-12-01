@@ -350,7 +350,7 @@ Sometimes search doesn't help. You know the button exists, but you can't find it
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥⌘ and ask where something is or how to do it. It looks at your screen, circles the next thing to click, and waits for you to click before it moves on. It doesn't click for you. It doesn't edit files or operate other apps. It works in any app, and it isn't a plugin for any of them.
 
-Privacy works like this. Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Lazur starts with a 3-day Pro trial, and you don't need a credit card. Check the [pricing page](/pricing) for current plans. If you want to test it on your own Mac, [download Lazur](/download).
+Privacy works like this. Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Lazur starts with a 7-day Pro trial, and you don't need a credit card. Check the [pricing page](/pricing) for current plans. If you want to test it on your own Mac, [download Lazur](/download).
 
 ## What to do next
 

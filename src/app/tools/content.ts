@@ -73,6 +73,6 @@ export const TOOL_COPY: Record<string, { intro: string; how: string[]; stats: Se
       { question: "Is my text sent anywhere?", answer: "No. The comparison runs in your browser." },
     ],
     sources: [TOOL_SOURCES.wer],
-    nudge: "Lazur keeps a personal dictionary, so the names and terms you use stop coming out wrong. Free for 3 days on Mac.",
+    nudge: "Lazur keeps a personal dictionary, so the names and terms you use stop coming out wrong. Free for 7 days on Mac.",
   },
 };

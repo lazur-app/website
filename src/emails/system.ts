@@ -89,7 +89,7 @@ function row(inner: string, pad = `0 ${T.gutter}px`, bg: string = C.card): strin
 /**
  * The coloured top of every email: a tall band in the theme colour with the big wordmark and tagline on the left and a
  * cluster of chrome stickers on the right (one big one picked per email, two small ones that stay
- * the same), and an optional stamp ("3 DAYS FREE") above the wordmark.
+ * the same), and an optional stamp ("7 DAYS FREE") above the wordmark.
  */
 export function header(opts: { sticker: EmailSticker; stamp?: string }): string {
   const stamp = opts.stamp

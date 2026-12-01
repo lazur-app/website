@@ -371,4 +371,4 @@ Lazur is a voice assistant for Mac that lives in the notch. Hold fn to dictate c
 
 If Apple’s Dictation already covers your Notes habit, you may not need Lazur for Notes alone. Lazur makes more sense if you want the same hold-to-talk habit in other apps, or snippets for text you type often. If Apple’s Dictation shortcut is also fn on your Mac, change one of them so the two do not fight.
 
-[Download Lazur for Mac](/download) to try it. The Pro trial lasts 3 days, needs no credit card, and starts when you first open the app. Plan prices are on the [pricing page](/pricing).
+[Download Lazur for Mac](/download) to try it. The Pro trial lasts 7 days, needs no credit card, and starts when you first open the app. Plan prices are on the [pricing page](/pricing).

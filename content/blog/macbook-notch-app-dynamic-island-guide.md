@@ -217,7 +217,7 @@ Sometimes, the best way to handle your screen is through voice and visual guidan
 
 ## Getting Started with Lazur
 
-Lazur lives in your menu bar and is ready when you need it. Hold ⌥ + ⌘ to ask questions about anything on your screen. Lazur will answer out loud, allowing you to keep your eyes on your work. Whether you need to set a timer, search for a file, or draft a quick note, Lazur is designed to assist you without getting in your way. You can download the latest version at [download](/download) to see how it fits into your daily routine. With a 3-day Pro trial available, you can test its capabilities without a credit card.
+Lazur lives in your menu bar and is ready when you need it. Hold ⌥ + ⌘ to ask questions about anything on your screen. Lazur will answer out loud, allowing you to keep your eyes on your work. Whether you need to set a timer, search for a file, or draft a quick note, Lazur is designed to assist you without getting in your way. You can download the latest version at [download](/download) to see how it fits into your daily routine. With a 7-day Pro trial available, you can test its capabilities without a credit card.
 
 ## Final Tips for a Clean Menu Bar
 

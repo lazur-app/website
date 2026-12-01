@@ -312,7 +312,7 @@ function DashboardContent() {
                   {referrals?.referral_count ? (
                     <>You&apos;ve invited <span className="font-semibold text-[var(--foreground)]">{referrals.referral_count}</span> {referrals.referral_count === 1 ? "friend" : "friends"}{referrals.leaderboard_rank != null ? <> · #{referrals.leaderboard_rank} on the leaderboard</> : null}.</>
                   ) : (
-                    "Share your link. Your friends start with three days of Pro, free."
+                    "Share your link. Your friends start with seven days of Pro, free."
                   )}
                 </p>
               </div>

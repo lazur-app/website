@@ -52,12 +52,12 @@ export const WEBSITE_PLANS: WebsitePlan[] = [
     name: "Trial",
     international: { currency: "USD", monthly: 0, annual: 0 },
     india: null,
-    descriptionLines: ["try Pro free for 3 days", "no credit card needed"],
+    descriptionLines: ["try Pro free for 7 days", "no credit card needed"],
     trialNote: "Starts when you first open Lazur on your Mac",
     cta: "download",
     buttonText: "Download for Mac",
     features: [
-      { text: "Everything in Pro, for 3 days", included: true },
+      { text: "Everything in Pro, for 7 days", included: true },
       { text: "Starts when you open the app", included: true },
       { text: "No credit card", included: true },
     ],
@@ -151,7 +151,7 @@ export function planPrices(
   if (pricing.monthly === 0) {
     return {
       price: "$0",
-      period: "for 3 days",
+      period: "for 7 days",
     };
   }
 
@@ -205,8 +205,8 @@ export const PRICING_SNAPSHOT = WEBSITE_PLANS;
 
 /** Length of a new Pro trial (backend: PRO_TRIAL_DAYS). */
 export const TRIAL_DAYS = 3;
-export const TRIAL_LABEL = "3-day Pro trial";
-export const TRIAL_NOTE = "3 days · about 25 AI requests · 10,000 words · starts when you open the app";
+export const TRIAL_LABEL = "7-day Pro trial";
+export const TRIAL_NOTE = "7 days · about 50 AI requests · 10,000 words · starts when you open the app";
 export const PRO_FROM_LABEL = "From $18/mo";
 export const PRO_FROM_LABEL_IN = "From ₹300/mo + GST";
 export const PRO_PRICE_NOTE = "Pro $18/mo · $180/yr";

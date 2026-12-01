@@ -362,7 +362,7 @@ Lazur is a separate voice assistant for the Mac. It is not a plugin for Writing 
 
 Hold ⌥ ⌘, Option and Command together, and ask a question about what is on your screen. Lazur answers out loud. Ask where the Writing Tools option is, and Lazur draws a circle and a label around it. Then you click it yourself.
 
-If your slow step is getting words down rather than editing them, hold fn to dictate text at the cursor in any app. Lazur starts with a 3-day Pro trial that needs no credit card. The trial starts when you first open the app. Check the [pricing page](/pricing) for plans, and [download Lazur](/download) to try it on your own drafts.
+If your slow step is getting words down rather than editing them, hold fn to dictate text at the cursor in any app. Lazur starts with a 7-day Pro trial that needs no credit card. The trial starts when you first open the app. Check the [pricing page](/pricing) for plans, and [download Lazur](/download) to try it on your own drafts.
 
 ## Next steps
 

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     "Download Lazur for Mac. Install your context-aware AI work assistant and start getting things done in any app.",
   openGraph: {
     title: "Get Lazur on your Mac",
-    description: "One download. Hold two keys and talk, in any app. Free 3-day Pro trial, no card.",
+    description: "One download. Hold two keys and talk, in any app. Free 7-day Pro trial, no card.",
     type: "website",
     url: `${SITE_URL}/download`,
     images: shareImages("download").openGraph,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Get Lazur on your Mac",
-    description: "One download. Hold two keys and talk, in any app. Free 3-day Pro trial, no card.",
+    description: "One download. Hold two keys and talk, in any app. Free 7-day Pro trial, no card.",
     images: shareImages("download").twitter,
   },
 };

@@ -349,4 +349,4 @@ Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to 
 
 Ask Lazur where the Copy Text item is, and Lazur circles it on your screen. It does not click the menu for you, so the steps stay in your hands. Lazur listens and looks at the screen only while you hold the shortcut. It sends the audio and the screenshot to AI providers to answer, and it does not store them.
 
-The 3-day Pro trial needs no credit card. You can [download Lazur for macOS](/download) and try it on the images you actually work with.
+The 7-day Pro trial needs no credit card. You can [download Lazur for macOS](/download) and try it on the images you actually work with.

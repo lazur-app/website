@@ -259,7 +259,7 @@ export default function DownloadPage() {
     void downloadMac(next, "switch");
   };
 
-  const facts = ["Free 3-day Pro trial", "No credit card", hasIntelMacBuild() ? "Apple silicon & Intel" : "Apple silicon"];
+  const facts = ["Free 7-day Pro trial", "No credit card", hasIntelMacBuild() ? "Apple silicon & Intel" : "Apple silicon"];
   const buttonLabel = windowsBuild ? "Download for Windows" : "Download for Mac";
 
   return (

@@ -205,7 +205,7 @@ Privacy is a priority for Apple. Most native voice features process your request
 
 ## Using Lazur for Voice Assistance
 
-Sometimes you need an assistant that understands what is on your screen in real-time. Lazur lives in your Mac notch and helps you navigate your work across any application. When you hold ⌥ ⌘, Lazur sees your screen and answers your questions out loud. You can ask where a specific button is, and Lazur will draw a circle around it. You can also ask it to guide you through a task one step at a time. If you need to write text, hold the fn key to dictate clean, formatted content directly into your cursor. Check the [download](/download) page to get started with a 3-day Pro trial.
+Sometimes you need an assistant that understands what is on your screen in real-time. Lazur lives in your Mac notch and helps you navigate your work across any application. When you hold ⌥ ⌘, Lazur sees your screen and answers your questions out loud. You can ask where a specific button is, and Lazur will draw a circle around it. You can also ask it to guide you through a task one step at a time. If you need to write text, hold the fn key to dictate clean, formatted content directly into your cursor. Check the [download](/download) page to get started with a 7-day Pro trial.
 
 ## Common Mistakes to Avoid
 

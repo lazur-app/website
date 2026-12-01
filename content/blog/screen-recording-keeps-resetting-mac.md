@@ -382,7 +382,7 @@ Lazur is a voice assistant for the Mac. Hold ⌥ ⌘ to ask about anything on sc
 
 Any app that looks at your screen needs this switch on, and that includes Lazur. If Lazur seems blind to what is on screen, check the Screen & System Audio Recording list first. Lazur does not click buttons for you. It points at things and talks you through each step.
 
-Lazur has a 3-day Pro trial with no credit card. The trial starts when you first open the app. You can [start the trial from the download page](/download).
+Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. You can [start the trial from the download page](/download).
 
 ## A short checklist for the next prompt
 

@@ -255,7 +255,7 @@ This table uses what each company publishes. Where a detail is not in those publ
 | Step-by-step guidance | Walks you one click at a time | Focuses on carrying out tasks |
 | Acts in other apps | No | Yes, with approval before sensitive actions |
 | Where the AI runs | Third-party AI services, per Lazur's privacy policy | Meta's cloud servers, per Macworld |
-| Free option | 3-day Pro trial, no credit card | Free, with weekly usage limits |
+| Free option | 7-day Pro trial, no credit card | Free, with weekly usage limits |
 | Paid plans | Pro $18/month, Power $120/month | Power $20/month, Maximum $100/month |
 | Platforms | Mac, Apple silicon and Intel | Mac, in limited testing and not in all locations |
 
@@ -320,7 +320,7 @@ Three questions cover most privacy decisions for any AI assistant. Where does th
 
 ## Pricing and usage limits
 
-Lazur has a 3-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs $18/month, or $15/month billed annually, and includes 250 AI actions a month. Power costs $120/month, or $96/month annually, and includes 1,000 AI actions a month. Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
+Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs $18/month, or $15/month billed annually, and includes 250 AI actions a month. Power costs $120/month, or $96/month annually, and includes 1,000 AI actions a month. Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
 
 Muse is free to start, with weekly usage limits. Meta's help page says Muse is free with a usage limit, but it does not state the free cap. When you hit the limit, you can upgrade or wait. Meta gives no schedule for the allowance to refresh.
 
@@ -365,4 +365,4 @@ Some details are unclear in the public sources, so we do not state them as fact 
 
 ## Where Lazur fits in your day
 
-If you want an AI companion that helps while you work in whatever app is open, Lazur is built for that. Hold ⌥⌘ to ask about the screen and hear the answer out loud. Hold fn to dictate clean text at your cursor. The trial runs three days with no card. [Download Lazur for Mac](/download) and start the trial when you open the app.
+If you want an AI companion that helps while you work in whatever app is open, Lazur is built for that. Hold ⌥⌘ to ask about the screen and hear the answer out loud. Hold fn to dictate clean text at your cursor. The trial runs seven days with no card. [Download Lazur for Mac](/download) and start the trial when you open the app.

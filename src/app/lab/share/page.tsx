@@ -88,7 +88,7 @@ function DownloadArt() {
           <AppleIcon className="-mt-1 h-9 w-9" />
           download
         </span>
-        <p className="mt-5 text-center text-[22px] text-[var(--foreground-muted)]">free 3-day pro trial · no card</p>
+        <p className="mt-5 text-center text-[22px] text-[var(--foreground-muted)]">free 7-day pro trial · no card</p>
       </div>
       <Sticker name="cursor" size={80} rotate={-14} className="absolute right-6 top-6" />
       <Sticker name="star" size={60} rotate={10} className="absolute bottom-4 right-0" />
@@ -165,7 +165,7 @@ const COPY: Record<Variant, { title: React.ReactNode; sub: string }> = {
   pricing: {
     title: (
       <>
-        3 days free.
+        7 days free.
         <br />
         then{" "}
         <span className="relative inline-block whitespace-nowrap">

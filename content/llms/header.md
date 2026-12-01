@@ -38,7 +38,7 @@
 - Details: https://www.lazur.app/privacy
 
 ## Pricing (November 2026)
-- Every plan starts with a free 3-day trial: about 25 AI requests and 10,000 words of dictation, no credit card. The trial starts when you first open the app.
+- Every plan starts with a free 7-day trial: about 25 AI requests and 10,000 words of dictation, no credit card. The trial starts when you first open the app.
 - Pro: $18/month ($15/month billed annually), about 250 AI requests a month, unlimited dictation.
 - Power: $120/month ($96/month billed annually), about 1,500 AI requests a month, unlimited dictation.
 - AI usage shows in the app as a percentage of the monthly allowance, resetting with the plan. Quick questions use a little; long lessons and background jobs use more, so request counts are typical, not exact. Dictation doesn't count.

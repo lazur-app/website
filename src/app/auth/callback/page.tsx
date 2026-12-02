@@ -13,36 +13,44 @@ import { track } from "@/lib/productAnalytics";
 function CallbackContent() {
   const searchParams = useSearchParams();
   const [status, setStatus] = useState<"verifying" | "success" | "error">("verifying");
+  /** The Mac app took the sign-in straight from this page (its local helper answered), so there's
+   * no need for the lazur:// link and the browser's "Open Lazur?" dialog it brings up. */
+  const [delivered, setDelivered] = useState(false);
 
-  const triggerDeepLink = useCallback(async () => {
+  const openApp = useCallback(() => {
     const accessToken = searchParams.get("access_token");
     const refreshToken = searchParams.get("refresh_token");
-
-    if (accessToken && refreshToken) {
-      localStorage.setItem("lazur_access_token", accessToken);
-      localStorage.setItem("lazur_refresh_token", refreshToken);
-
-      try {
-        const params = `access_token=${accessToken}&refresh_token=${refreshToken}`;
-        await fetch(`http://127.0.0.1:1421/?${params}`, { mode: "no-cors" });
-        await fetch("http://127.0.0.1:1421/", {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "application/x-www-form-urlencoded" },
-          body: params,
-        });
-      } catch {
-        /* local auth server optional */
-      }
-
-      const deepLink = `lazur://auth/callback?access_token=${accessToken}&refresh_token=${refreshToken}`;
-      setTimeout(() => {
-        window.location.href = deepLink;
-      }, 500);
-    } else {
-      setStatus("error");
-    }
+    if (!accessToken || !refreshToken) return;
+    window.location.href = `lazur://auth/callback?access_token=${accessToken}&refresh_token=${refreshToken}`;
   }, [searchParams]);
+
+  /** Hand the sign-in to the Mac app. Its helper on 127.0.0.1:1421 answers with CORS allowed, so a
+   * readable 200 means Lazur has it. Only when it doesn't answer (the app isn't running, or a
+   * very old one) do we fall back to the lazur:// link. */
+  const handOff = useCallback(async () => {
+    const accessToken = searchParams.get("access_token");
+    const refreshToken = searchParams.get("refresh_token");
+    if (!accessToken || !refreshToken) {
+      setStatus("error");
+      return;
+    }
+    localStorage.setItem("lazur_access_token", accessToken);
+    localStorage.setItem("lazur_refresh_token", refreshToken);
+    const params = `access_token=${accessToken}&refresh_token=${refreshToken}`;
+    let ok = false;
+    try {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 2500);
+      const res = await fetch(`http://127.0.0.1:1421/?${params}`, { signal: ctrl.signal, cache: "no-store" });
+      clearTimeout(t);
+      ok = res.ok;
+    } catch {
+      ok = false;
+    }
+    setDelivered(ok);
+    setStatus("success");
+    if (!ok) setTimeout(openApp, 300);
+  }, [searchParams, openApp]);
 
   useEffect(() => {
     const accessToken = searchParams.get("access_token");
@@ -54,14 +62,9 @@ function CallbackContent() {
       return;
     }
 
-    const timer = setTimeout(() => {
-      track("login", { method: "google", source: "desktop" });
-      setStatus("success");
-      triggerDeepLink();
-    }, 1200);
-
-    return () => clearTimeout(timer);
-  }, [searchParams, triggerDeepLink]);
+    track("login", { method: "google", source: "desktop" });
+    void handOff();
+  }, [searchParams, handOff]);
 
   return (
     <AuthFlowShell contentClassName="w-full max-w-[440px]">
@@ -120,28 +123,31 @@ function CallbackContent() {
                     </span>
                   </h1>
                   <p className={BODY}>
-                    Your account is synced. Head back to Lazur on your Mac to start
-                    writing with your voice.
+                    {delivered
+                      ? "Lazur has it. Look up at your notch, it's waiting for you there. You can close this tab."
+                      : "Your account is synced. Head back to Lazur on your Mac to start writing with your voice."}
                   </p>
                 </div>
 
-                <div className="space-y-3">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      track("cta_clicked", { location: "auth_callback", label: "Return to app", destination: "app" });
-                      void triggerDeepLink();
-                    }}
-                    className={`group ${PILL}`}
-                  >
-                    Return to app
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                  </button>
+                {delivered ? null : (
+                  <div className="space-y-3">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        track("cta_clicked", { location: "auth_callback", label: "Return to app", destination: "app" });
+                        openApp();
+                      }}
+                      className={`group ${PILL}`}
+                    >
+                      Return to app
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </button>
 
-                  <p className="text-[13px] text-[var(--foreground-muted)]">
-                    Opening Lazur on your Mac…
-                  </p>
-                </div>
+                    <p className="text-[13px] text-[var(--foreground-muted)]">
+                      Opening Lazur on your Mac…
+                    </p>
+                  </div>
+                )}
               </motion.div>
             )}
 

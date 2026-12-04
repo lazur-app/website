@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "What Lazur sends, to whom, and why: your voice, your screen when you ask, account data, and your choices.",
 };
 
-const UPDATED = "October 30, 2026";
+const UPDATED = "December 4, 2026";
 const CONTACT = "hello@lazur.app";
 
 function List({ items }: { items: ReactNode[] }) {
@@ -293,6 +293,7 @@ export default function PrivacyPage() {
                   "Agents open their own tabs (in a \"Lazur\" tab group, marked [Lazur]) and only read, scroll, click or type in those tabs, to do what you asked.",
                   "They use the sites you are already signed into. The extension never reads or stores your passwords or cookies.",
                   "When you ask, a job can attach a file you saved in Lazur to an upload field on a page (for example a resume on a job application). It only uses files you saved, and asks before submitting a form.",
+                  "When you ask an agent to fill in a form, it can use the details you saved in \"About me\" on your Mac (like your name, email and phone). They are sent to our servers and our AI provider only for that request, and the agent never submits the form without your OK.",
                   "The extension talks only to the Lazur app on your own Mac (localhost). Text from the pages an agent reads is sent to our servers and our AI provider only to carry out your request.",
                   "If you ask about a tab you have open, the agent can read the titles and addresses of your open tabs. It does not read your browsing history.",
                   "Reports and files agents make are saved on your Mac in your agent folder (Documents/Lazur by default). Recent jobs are listed in the app on your Mac.",

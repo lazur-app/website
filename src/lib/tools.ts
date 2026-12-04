@@ -1,4 +1,5 @@
-/** Hand-built free tools at /tools/<slug>. Not generated daily. */
+/** Hand-built free tools at /tools/<slug>. Not generated daily.
+ * The typing speed test moved to https://typing-speed-test.lazur.app on 2026-12-04 (redirect in next.config.ts). */
 export type ToolInfo = {
   slug: string;
   name: string;
@@ -9,14 +10,6 @@ export type ToolInfo = {
 };
 
 export const TOOLS: ToolInfo[] = [
-  {
-    slug: "typing-speed-test",
-    name: "Typing speed test",
-    title: "Typing speed test: check your words per minute",
-    description: "Free 60-second typing test. Type the passage and get your words per minute and accuracy, scored the standard way (5 characters = 1 word).",
-    targetKeyword: "typing speed test",
-    kicker: "Free tool",
-  },
   {
     slug: "speaking-vs-typing-test",
     name: "Speaking vs typing test",

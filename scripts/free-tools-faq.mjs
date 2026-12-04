@@ -11,7 +11,7 @@ const out = existsSync("src/lib/free-tools/faq.generated.json") ? JSON.parse(rea
 const only = process.argv.slice(2);
 
 // Tools that use an AI model on Lazur's side (files/text are sent to it). Everything else runs in the browser.
-const AI = new Set(["audio-to-text","voice-note-to-text","audio-to-notes","youtube-transcript","youtube-summarizer","image-to-text","handwriting-to-text","image-to-excel","pdf-to-text","chat-with-pdf","image-to-prompt","prompt-generator","excel-formula","sql-generator","regex-generator","email-reply","linkedin-message","text-reply","meeting-minutes","summarizer","grammar-checker","paraphrasing-tool","ai-humanizer","ai-detector","bio-generator","linkedin-headline","linkedin-post","caption-generator","cover-letter","resignation-letter"]);
+const AI = new Set(["audio-to-text","voice-note-to-text","audio-to-notes","youtube-transcript","youtube-summarizer","image-to-text","handwriting-to-text","image-to-excel","pdf-to-text","chat-with-pdf","image-to-prompt","prompt-generator","excel-formula","sql-generator","regex-generator","email-reply","linkedin-message","text-reply","meeting-minutes","summarizer","grammar-checker","paraphrasing-tool","ai-humanizer","ai-detector","bio-generator","linkedin-headline","linkedin-post","caption-generator","cover-letter","resignation-letter","font-identifier","image-translator","describe-image","email-writer","spell-checker","paragraph-generator"]);
 const SPEECH = new Set(["dictation","voice-typing","pronunciation-checker","voice-recorder"]);
 
 for (const t of tools) {

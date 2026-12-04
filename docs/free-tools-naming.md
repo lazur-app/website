@@ -1,6 +1,6 @@
 # Lazur free tools: subdomains and pages
 
-49 free tools, each on its own subdomain. Drafted 2026-11-26.
+61 free tools, each on its own subdomain. Drafted 2026-11-26; tools 50-61 added 2026-12-04 (picked from Search Console and Google autocomplete, see docs/free-tools-growth.md).
 
 ## How this was made
 
@@ -55,7 +55,7 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Title:** Click Speed Test (CPS Test) – Clicks per Second | Lazur
 - **H1:** Click Speed Test
 - **Tagline:** How many times can you click in 10 seconds?
-- **Pages:** `/1-second` · `/10-seconds` · `/30-seconds` · `/spacebar` · `/right-click` · `/mouse-test`
+- **Pages:** `/1-second` · `/10-seconds` · `/30-seconds` · `/spacebar` · `/right-click`
 - **FAQ:** What is a good CPS score? *(drafted)* · How do I click faster? *(drafted)* · What's the world record for clicks per second? *(drafted)*
 
 ### 6. Dead Pixel Test
@@ -73,6 +73,38 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Tagline:** Record your screen in the browser. No download, no watermark.
 - **Pages:** `/no-watermark` · `/with-audio` · `/mac` · `/pc` · `/no-download`
 - **FAQ:** How do I record my screen without a watermark? · Which screen recorder is totally free? · What is the best free screen recorder for PC without a watermark?
+
+### 50. Typing Speed Test
+- **Subdomain:** `typing-speed-test.lazur.app`
+- **Title:** Typing Speed Test – Free Online WPM Test | Lazur
+- **H1:** Typing Speed Test
+- **Tagline:** Type for a minute and see your words per minute and accuracy.
+- **Pages:** `/1-minute` · `/wpm` · `/for-kids` · `/hindi`
+- **FAQ:** What is a good typing speed? *(drafted)* · How is WPM calculated? *(drafted)* · How can I type faster? *(drafted)*
+
+### 51. Mouse Test
+- **Subdomain:** `mouse-test.lazur.app`
+- **Title:** Mouse Test – Check Buttons, Double Click & Scroll Online | Lazur
+- **H1:** Mouse Test
+- **Tagline:** Click every button and scroll to check your mouse works. Spots double clicks too.
+- **Pages:** `/double-click-test` · `/scroll-test` · `/mouse-tester-online`
+- **FAQ:** How do I test if my mouse is working? *(drafted)* · How do I know if my mouse is double clicking? *(drafted)* · Can I test my mouse online? *(drafted)*
+
+### 52. Decibel Meter
+- **Subdomain:** `decibel-meter.lazur.app`
+- **Title:** Decibel Meter – Free Online Sound Level Meter | Lazur
+- **H1:** Decibel Meter
+- **Tagline:** Measure how loud it is around you with your microphone.
+- **Pages:** `/online` · `/noise-level` · `/sound-meter`
+- **FAQ:** Can my phone measure decibels? *(drafted)* · How loud is 60 decibels? *(drafted)* · Are online decibel meters accurate? *(drafted)*
+
+### 53. Reaction Time Test
+- **Subdomain:** `reaction-time-test.lazur.app`
+- **Title:** Reaction Time Test – How Fast Are Your Reflexes? | Lazur
+- **H1:** Reaction Time Test
+- **Tagline:** Click the moment the screen turns green and see your reaction time.
+- **Pages:** `/spacebar` · `/average` · `/f1`
+- **FAQ:** What is a good reaction time? *(drafted)* · What is the average human reaction time? *(drafted)* · Can you improve your reaction time? *(drafted)*
 
 ---
 
@@ -254,6 +286,30 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/hex` · `/rgb` · `/color-name` · `/palette-from-image` · `/from-screen`
 - **FAQ:** How can I pick a color from an image? · Does Chrome have an eyedropper? · How do I find a color palette from a photo?
 
+### 54. Font Identifier
+- **Subdomain:** `font-identifier.lazur.app`
+- **Title:** Font Identifier – Find a Font from an Image, Free | Lazur
+- **H1:** Font Identifier
+- **Tagline:** Upload a picture of some text and find out which font it is, plus free lookalikes.
+- **Pages:** `/from-image` · `/what-font-is-this` · `/free-alternatives`
+- **FAQ:** How do I identify a font from an image? *(drafted)* · What font is this? *(drafted)* · Is there a free font identifier? *(drafted)*
+
+### 55. Image Translator
+- **Subdomain:** `image-translator.lazur.app`
+- **Title:** Image Translator – Translate Text in Photos Free | Lazur
+- **H1:** Image Translator
+- **Tagline:** Upload a photo and get the text in it translated to any language.
+- **Pages:** `/to-english` · `/japanese-to-english` · `/menu` · `/screenshot`
+- **FAQ:** How do I translate text in an image? *(drafted)* · Can I translate a photo to English? *(drafted)* · Is there a free image translator? *(drafted)*
+
+### 56. Describe Image
+- **Subdomain:** `describe-image.lazur.app`
+- **Title:** Describe Image – AI Image Describer & Alt Text Free | Lazur
+- **H1:** Describe Image
+- **Tagline:** Upload a picture and get a clear description of it, or alt text for your site.
+- **Pages:** `/alt-text-generator` · `/ai-image-describer` · `/for-ai-prompt`
+- **FAQ:** How do I get AI to describe an image? *(drafted)* · How do I write alt text for an image? *(drafted)* · Is there a free AI image describer? *(drafted)*
+
 ---
 
 ## Prompts and formulas
@@ -334,6 +390,14 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/from-recording` · `/from-transcript` · `/meeting-notes-template`
 - **FAQ:** Can AI generate meeting minutes? · How do I create meeting minutes? · Is there a meeting minutes template in Word?
 
+### 57. AI Email Writer
+- **Subdomain:** `email-writer.lazur.app`
+- **Title:** AI Email Writer – Write Any Email Free, No Sign-up | Lazur
+- **H1:** AI Email Writer
+- **Tagline:** Say what you need in a few words and get a ready-to-send email.
+- **Pages:** `/professional` · `/follow-up` · `/cold-email` · `/apology`
+- **FAQ:** Can AI write an email for me? *(drafted)* · How do I write a professional email? *(drafted)* · Is there a free AI email writer? *(drafted)*
+
 ---
 
 ## Writing
@@ -385,6 +449,38 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Tagline:** Paste text and see words, characters, sentences and reading time.
 - **Pages:** `/character-counter` · `/with-spaces` · `/essay` · `/reading-time`
 - **FAQ:** How do I check character count? · How many words are 20 characters? · How do I do a character count on iPhone?
+
+### 58. Spell Checker
+- **Subdomain:** `spell-checker.lazur.app`
+- **Title:** Spell Checker – Free Online Spelling Check | Lazur
+- **H1:** Spell Checker
+- **Tagline:** Paste your text and fix every spelling mistake.
+- **Pages:** `/online` · `/no-ai` · `/british-english`
+- **FAQ:** How do I check my spelling online? *(drafted)* · Is there a free spell checker? *(drafted)* · What is the difference between a spell checker and a grammar checker? *(drafted)*
+
+### 59. Paragraph Generator
+- **Subdomain:** `paragraph-generator.lazur.app`
+- **Title:** Paragraph Generator – Free AI Paragraph Writer | Lazur
+- **H1:** Paragraph Generator
+- **Tagline:** Give a topic and a few points, get a well-written paragraph.
+- **Pages:** `/essay` · `/from-points` · `/introduction` · `/conclusion`
+- **FAQ:** How do I write a good paragraph? *(drafted)* · Can AI write a paragraph for me? *(drafted)* · How long is a paragraph? *(drafted)*
+
+### 60. Case Converter
+- **Subdomain:** `case-converter.lazur.app`
+- **Title:** Case Converter – Upper, Lower, Title & Sentence Case Free | Lazur
+- **H1:** Case Converter
+- **Tagline:** Paste text and switch it to UPPER, lower, Title or Sentence case in one click.
+- **Pages:** `/title-case` · `/sentence-case` · `/uppercase` · `/lowercase`
+- **FAQ:** How do I change uppercase to lowercase? *(drafted)* · What is title case? *(drafted)* · What is sentence case? *(drafted)*
+
+### 61. Text Compare
+- **Subdomain:** `text-compare.lazur.app`
+- **Title:** Text Compare – Find the Difference Between Two Texts | Lazur
+- **H1:** Text Compare
+- **Tagline:** Paste two versions and see exactly what changed, word by word.
+- **Pages:** `/diff-checker` · `/compare-documents` · `/online`
+- **FAQ:** How do I compare two texts for differences? *(drafted)* · What is a diff checker? *(drafted)* · Can I compare two Word documents online? *(drafted)*
 
 ---
 
@@ -444,7 +540,7 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 
 | | Count |
 |---|---|
-| Tools (one subdomain each) | 49 |
+| Tools (one subdomain each) | 61 |
 | Extra pages (not counting languages) | 219 |
 | Language pages on voice-typing | 15 to start |
 

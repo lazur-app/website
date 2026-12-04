@@ -108,6 +108,18 @@ const META: Record<string, Meta> = {
   "caption-generator": { sticker: "camera" },
   "cover-letter": { sticker: "briefcase" },
   "resignation-letter": { sticker: "doc" },
+  "typing-speed-test": { sticker: "key" },
+  "mouse-test": { sticker: "cursor" },
+  "decibel-meter": { sticker: "speaker", permissions: ["microphone"] },
+  "reaction-time-test": { sticker: "bolt" },
+  "font-identifier": { sticker: "text" },
+  "image-translator": { sticker: "camera" },
+  "describe-image": { sticker: "eye" },
+  "email-writer": { sticker: "mail" },
+  "spell-checker": { sticker: "check" },
+  "paragraph-generator": { sticker: "pencil" },
+  "case-converter": { sticker: "text" },
+  "text-compare": { sticker: "doc" },
 };
 
 /**
@@ -129,6 +141,9 @@ const SECOND: Record<string, StickerName> = {
   "email-signature": "pencil", "meeting-minutes": "doc", summarizer: "bolt", "grammar-checker": "check", "paraphrasing-tool": "pencil",
   "ai-humanizer": "heart", "ai-detector": "ghost", "word-counter": "clock", "bio-generator": "star", "linkedin-headline": "text",
   "linkedin-post": "bubble", "caption-generator": "heart", "cover-letter": "mail", "resignation-letter": "mail",
+  "typing-speed-test": "clock", "mouse-test": "star", "decibel-meter": "mic", "reaction-time-test": "clock", "font-identifier": "pencil",
+  "image-translator": "bubble", "describe-image": "camera", "email-writer": "pencil", "spell-checker": "text", "paragraph-generator": "doc",
+  "case-converter": "key", "text-compare": "eye",
 };
 
 const humanize = (slug: string) =>

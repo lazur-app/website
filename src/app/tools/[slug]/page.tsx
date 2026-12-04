@@ -8,7 +8,6 @@ import { StatStrip } from "@/components/seo-pages/StatStrip";
 import { AccuracyChecker } from "@/components/tools/AccuracyChecker";
 import { SpeakVsType } from "@/components/tools/SpeakVsType";
 import { TypingTaxCalculator } from "@/components/tools/TypingTaxCalculator";
-import { TypingTest } from "@/components/tools/TypingTest";
 import { breadcrumbSchema, faqSchema } from "@/lib/seo-pages/schema";
 import { SITE_NAME, SITE_URL } from "@/lib/seo/constants";
 import { TOOLS, toolBySlug } from "@/lib/tools";
@@ -34,7 +33,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const WIDGETS: Record<string, () => React.ReactNode> = {
-  "typing-speed-test": () => <TypingTest />,
   "speaking-vs-typing-test": () => <SpeakVsType />,
   "typing-tax-calculator": () => <TypingTaxCalculator />,
   "dictation-accuracy-checker": () => <AccuracyChecker />,

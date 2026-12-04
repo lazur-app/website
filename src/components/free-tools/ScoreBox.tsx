@@ -61,7 +61,7 @@ export function ScoreBox({ tool, value, unit, noun }: { tool: string; value: num
       <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-[#1c1917]/55">your score</p>
       <p className="mt-1 flex items-baseline gap-2 text-[#1c1917]">
         <span className="text-[52px] font-bold leading-none tracking-[-0.04em] tabular-nums">
-          {unit === "%" ? `${value}%` : value.toFixed(1)}
+          {unit === "%" ? `${value}%` : Number.isInteger(value) ? value : value.toFixed(1)}
         </span>
         {unit === "%" ? null : <span className="text-[18px] font-bold text-[#1c1917]/60">{unit}</span>}
       </p>

@@ -1,6 +1,6 @@
 # Lazur free tools: subdomains and pages
 
-61 free tools, each on its own subdomain. Drafted 2026-11-26; tools 50-61 added 2026-12-04 (picked from Search Console and Google autocomplete, see docs/free-tools-growth.md).
+73 free tools, each on its own subdomain. Drafted 2026-11-26; tools 50-73 added 2026-12-04 (picked from Search Console and Google autocomplete, see docs/free-tools-growth.md).
 
 ## How this was made
 
@@ -106,6 +106,46 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/spacebar` · `/average` · `/f1`
 - **FAQ:** What is a good reaction time? *(drafted)* · What is the average human reaction time? *(drafted)* · Can you improve your reaction time? *(drafted)*
 
+### 62. Gamepad Tester
+- **Subdomain:** `gamepad-tester.lazur.app`
+- **Title:** Gamepad Tester – Test Your Controller Online, Free | Lazur
+- **H1:** Gamepad Tester
+- **Tagline:** Plug in a controller and see every button, trigger and stick move live.
+- **Pages:** `/ps5` · `/xbox` · `/stick-drift` · `/switch-pro`
+- **FAQ:** How do I test my controller online? *(drafted)* · How do I check for stick drift? *(drafted)* · Why is my controller not detected? *(drafted)*
+
+### 63. Touch Screen Test
+- **Subdomain:** `touch-screen-test.lazur.app`
+- **Title:** Touch Screen Test – Find Dead Spots Online, Free | Lazur
+- **H1:** Touch Screen Test
+- **Tagline:** Draw across your screen and spot areas that don't respond to touch.
+- **Pages:** `/android` · `/iphone` · `/multi-touch` · `/dead-zone`
+- **FAQ:** How do I test my touch screen? *(drafted)* · How do I find dead spots on my touch screen? *(drafted)* · How many fingers does my screen support? *(drafted)*
+
+### 64. Tone Generator
+- **Subdomain:** `tone-generator.lazur.app`
+- **Title:** Tone Generator – Online Frequency & Sine Wave Generator | Lazur
+- **H1:** Tone Generator
+- **Tagline:** Play any frequency from 20 Hz to 20,000 Hz to test speakers and your hearing.
+- **Pages:** `/online` · `/hearing-test` · `/440-hz` · `/bass-test`
+- **FAQ:** What is a tone generator used for? *(drafted)* · What frequency can humans hear? *(drafted)* · What is a 440 Hz tone? *(drafted)*
+
+### 65. White Screen
+- **Subdomain:** `white-screen.lazur.app`
+- **Title:** White Screen – Full Screen White Light, One Click | Lazur
+- **H1:** White Screen
+- **Tagline:** Turn your screen plain white (or any color) in full screen, for light or cleaning.
+- **Pages:** `/for-light` · `/black-screen` · `/cleaning` · `/color-screen`
+- **FAQ:** What is a white screen used for? *(drafted)* · Can I use my screen as a light for video calls? *(drafted)* · How do I make my screen full white? *(drafted)*
+
+### 66. Online Mirror
+- **Subdomain:** `online-mirror.lazur.app`
+- **Title:** Online Mirror – Use Your Camera as a Mirror, Free | Lazur
+- **H1:** Online Mirror
+- **Tagline:** Your webcam as a mirror, with a ring of light. Check how you look before a call.
+- **Pages:** `/with-light` · `/camera` · `/for-makeup`
+- **FAQ:** How do I use my camera as a mirror? *(drafted)* · Is the online mirror flipped? *(drafted)* · Does the online mirror record me? *(drafted)*
+
 ---
 
 ## Voice to text
@@ -173,6 +213,14 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Tagline:** Paste a link, get the key points in seconds.
 - **Pages:** `/summarize-youtube-video` · `/without-transcript` · `/no-login`
 - **FAQ:** How do I summarize a YouTube video? *(drafted)* · Can AI summarize a video without a transcript? *(drafted)* · Is there a free YouTube summarizer? *(drafted)*
+
+### 67. Subtitle Generator
+- **Subdomain:** `subtitle-generator.lazur.app`
+- **Title:** Subtitle Generator – Free SRT Subtitles from Video | Lazur
+- **H1:** Subtitle Generator
+- **Tagline:** Upload a short video or audio clip and download timed SRT subtitles.
+- **Pages:** `/srt` · `/for-video` · `/youtube` · `/tiktok`
+- **FAQ:** How do I make subtitles for a video for free? *(drafted)* · What is an SRT file? *(drafted)* · How do I add an SRT file to my video? *(drafted)*
 
 ---
 
@@ -310,6 +358,14 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/alt-text-generator` · `/ai-image-describer` · `/for-ai-prompt`
 - **FAQ:** How do I get AI to describe an image? *(drafted)* · How do I write alt text for an image? *(drafted)* · Is there a free AI image describer? *(drafted)*
 
+### 68. Image to LaTeX
+- **Subdomain:** `image-to-latex.lazur.app`
+- **Title:** Image to LaTeX – Convert Equations from Photos Free | Lazur
+- **H1:** Image to LaTeX
+- **Tagline:** Upload a picture of an equation and get the LaTeX code.
+- **Pages:** `/equation` · `/handwritten` · `/converter`
+- **FAQ:** How do I convert an image to LaTeX? *(drafted)* · Can I turn handwritten math into LaTeX? *(drafted)* · What is LaTeX used for? *(drafted)*
+
 ---
 
 ## Prompts and formulas
@@ -398,6 +454,14 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/professional` · `/follow-up` · `/cold-email` · `/apology`
 - **FAQ:** Can AI write an email for me? *(drafted)* · How do I write a professional email? *(drafted)* · Is there a free AI email writer? *(drafted)*
 
+### 69. Birthday Message Generator
+- **Subdomain:** `birthday-message.lazur.app`
+- **Title:** Birthday Message Generator – Free Personal Wishes | Lazur
+- **H1:** Birthday Message Generator
+- **Tagline:** Tell us who it's for and get birthday wishes that sound like you wrote them.
+- **Pages:** `/for-friend` · `/for-boss` · `/funny` · `/for-mom`
+- **FAQ:** What do you write in a birthday message? *(drafted)* · How do you make a birthday wish personal? *(drafted)* · What is a short birthday message? *(drafted)*
+
 ---
 
 ## Writing
@@ -482,6 +546,38 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/diff-checker` · `/compare-documents` · `/online`
 - **FAQ:** How do I compare two texts for differences? *(drafted)* · What is a diff checker? *(drafted)* · Can I compare two Word documents online? *(drafted)*
 
+### 70. Story Generator
+- **Subdomain:** `story-generator.lazur.app`
+- **Title:** Story Generator – Free AI Story Writer, No Sign-up | Lazur
+- **H1:** Story Generator
+- **Tagline:** Give an idea, pick a genre and length, and get a short story.
+- **Pages:** `/short-story` · `/for-kids` · `/bedtime-story` · `/plot-generator`
+- **FAQ:** Can AI write a story for me? *(drafted)* · How do I come up with a story idea? *(drafted)* · How long is a short story? *(drafted)*
+
+### 71. Title Generator
+- **Subdomain:** `title-generator.lazur.app`
+- **Title:** Title Generator – Titles for Essays, Blogs & Books | Lazur
+- **H1:** Title Generator
+- **Tagline:** Describe what you wrote and get 10 titles to pick from.
+- **Pages:** `/essay` · `/blog-post` · `/book` · `/youtube`
+- **FAQ:** How do I come up with a good title? *(drafted)* · What makes a title catchy? *(drafted)* · How long should a title be? *(drafted)*
+
+### 72. Text Simplifier
+- **Subdomain:** `text-simplifier.lazur.app`
+- **Title:** Text Simplifier – Make Any Text Easy to Read, Free | Lazur
+- **H1:** Text Simplifier
+- **Tagline:** Paste hard text and get the same meaning in plain, simple words.
+- **Pages:** `/plain-english` · `/for-kids` · `/legal` · `/medical`
+- **FAQ:** How do I simplify a text? *(drafted)* · What is plain English? *(drafted)* · Can AI explain a text like I'm 5? *(drafted)*
+
+### 73. Online Notepad
+- **Subdomain:** `online-notepad.lazur.app`
+- **Title:** Online Notepad – Free, Saves Automatically, No Sign-up | Lazur
+- **H1:** Online Notepad
+- **Tagline:** A plain notepad in your browser that saves as you type. Nothing leaves your device.
+- **Pages:** `/autosave` · `/txt` · `/distraction-free`
+- **FAQ:** Does the online notepad save my notes? *(drafted)* · Is my text private? *(drafted)* · Can I download my notes? *(drafted)*
+
 ---
 
 ## Profile and career
@@ -540,7 +636,7 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 
 | | Count |
 |---|---|
-| Tools (one subdomain each) | 61 |
+| Tools (one subdomain each) | 73 |
 | Extra pages (not counting languages) | 219 |
 | Language pages on voice-typing | 15 to start |
 

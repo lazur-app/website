@@ -153,13 +153,14 @@ export function AiTool({ tool }: { tool: string }) {
       return next;
     });
 
-  const download = () => gate("spreadsheet", () => {
-    const url = URL.createObjectURL(new Blob([result?.text ?? ""], { type: "text/csv" }));
+  const file = config.download === "srt" ? { what: "subtitles", type: "application/x-subrip" } : { what: "spreadsheet", type: "text/csv" };
+  const download = () => gate(file.what, () => {
+    const url = URL.createObjectURL(new Blob([result?.text ?? ""], { type: file.type }));
     const a = document.createElement("a");
     a.href = url;
-    a.download = `${tool}.csv`;
+    a.download = `${tool}.${config.download ?? "csv"}`;
     a.click();
-    moment({ label: "your spreadsheet is downloading", every: true, delay: 500 });
+    moment({ label: `your ${file.what} ${file.what === "subtitles" ? "are" : "is"} downloading`, every: true, delay: 500 });
     URL.revokeObjectURL(url);
   });
 

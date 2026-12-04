@@ -43,6 +43,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // The typing speed test now lives on its own subdomain with the other free tools.
+      { source: "/tools/typing-speed-test", destination: "https://typing-speed-test.lazur.app", permanent: true },
       {
         source: "/blog/lazur-vs-wispr-flow",
         destination: "/compare/lazur-vs-wispr-flow",

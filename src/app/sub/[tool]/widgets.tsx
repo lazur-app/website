@@ -1,20 +1,26 @@
 import type { ReactNode } from "react";
 import { AiTool } from "@/components/free-tools/AiTool";
 import { AI_TOOLS } from "@/components/free-tools/ai-config";
+import { CaseConverter } from "@/components/free-tools/CaseConverter";
 import { ClickSpeedTest } from "@/components/free-tools/ClickSpeedTest";
 import { ColorPicker } from "@/components/free-tools/ColorPicker";
 import { DeadPixelTest } from "@/components/free-tools/DeadPixelTest";
+import { DecibelMeter } from "@/components/free-tools/DecibelMeter";
 import { Dictation } from "@/components/free-tools/Dictation";
 import { DictationPractice } from "@/components/free-tools/DictationPractice";
 import { EmailSignature } from "@/components/free-tools/EmailSignature";
 import { KeyboardTest } from "@/components/free-tools/KeyboardTest";
 import { MicTest } from "@/components/free-tools/MicTest";
+import { MouseTest } from "@/components/free-tools/MouseTest";
 import { PronunciationChecker } from "@/components/free-tools/PronunciationChecker";
+import { ReactionTimeTest } from "@/components/free-tools/ReactionTimeTest";
 import { ReadPdfAloud } from "@/components/free-tools/ReadPdfAloud";
 import { ScreenRecorder } from "@/components/free-tools/ScreenRecorder";
 import { SpeakerTest } from "@/components/free-tools/SpeakerTest";
 import { Teleprompter } from "@/components/free-tools/Teleprompter";
+import { TextCompare } from "@/components/free-tools/TextCompare";
 import { TextToSpeech } from "@/components/free-tools/TextToSpeech";
+import { TypingSpeedTest } from "@/components/free-tools/TypingSpeedTest";
 import { VoiceRecorder } from "@/components/free-tools/VoiceRecorder";
 import { VoiceTyping } from "@/components/free-tools/VoiceTyping";
 import { WebcamTest } from "@/components/free-tools/WebcamTest";
@@ -47,6 +53,12 @@ const CUSTOM: Record<string, (p: Props) => ReactNode> = {
   "color-picker": (p) => <ColorPicker {...p} />,
   "email-signature": (p) => <EmailSignature {...p} />,
   "read-pdf-aloud": (p) => <ReadPdfAloud {...p} />,
+  "typing-speed-test": (p) => <TypingSpeedTest {...p} />,
+  "mouse-test": (p) => <MouseTest {...p} />,
+  "decibel-meter": (p) => <DecibelMeter {...p} />,
+  "reaction-time-test": (p) => <ReactionTimeTest {...p} />,
+  "case-converter": (p) => <CaseConverter {...p} />,
+  "text-compare": (p) => <TextCompare {...p} />,
 };
 
 export function renderWidget(subdomain: string, page?: string): ReactNode {

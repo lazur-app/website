@@ -45,7 +45,7 @@ export const TOOL_COPY: Record<string, { intro: string; how: string[]; stats: Se
     intro: "Enter how many words you write a day and how fast you type. The calculator shows the hours a year that takes, what that time costs, and how much of it speaking could give back.",
     how: [
       "Start with words a day. A busy inbox plus Slack is often 2,000 to 5,000.",
-      "Use your real typing speed. Take the [typing speed test](/tools/typing-speed-test) if you do not know it.",
+      "Use your real typing speed. Take the [typing speed test](https://typing-speed-test.lazur.app) if you do not know it.",
       "Speaking speed defaults to 150 wpm, close to the 153 measured in a Stanford study. Change it to your own from the [speaking vs typing test](/tools/speaking-vs-typing-test).",
     ],
     stats: [

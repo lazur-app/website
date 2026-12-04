@@ -23,6 +23,16 @@ const footerLinks = {
   //   { href: "/dashboard", label: "Dashboard" },
   //   { href: "/login", label: "Refer a friend" },
   // ],
+  // Straight to the most-searched tools: a link from every page on www helps their subdomains rank.
+  "Free tools": [
+    { href: "https://mic-test.lazur.app", label: "Mic test" },
+    { href: "https://typing-speed-test.lazur.app", label: "Typing speed test" },
+    { href: "https://color-picker.lazur.app", label: "Color picker" },
+    { href: "https://meeting-minutes.lazur.app", label: "Meeting minutes" },
+    { href: "https://paraphrasing-tool.lazur.app", label: "Paraphrasing tool" },
+    { href: "https://text-reply.lazur.app", label: "Text reply" },
+    { href: "https://ai-detector.lazur.app", label: "AI detector" },
+  ],
   Company: [
     { href: "/team", label: "Team" },
     { href: "/changelog", label: "Changelog" },
@@ -67,7 +77,7 @@ export function Footer({ base = "" }: { base?: string } = {}) {
                   {links.map((link) => (
                     <li key={link.label}>
                       <TrackedLink
-                        href={base + link.href}
+                        href={link.href.startsWith("http") ? link.href : base + link.href}
                         {...(base ? { target: "_blank", rel: "noopener" } : {})}
                         event="nav_link_clicked"
                         eventProps={{ location: "footer", section: category, label: link.label, destination: link.href }}

@@ -15,6 +15,8 @@ export const SCORE_SPECS: Record<string, ScoreSpec> = {
   "click-speed-test": { unit: "CPS", min: 0, max: 25, step: 0.5 },
   "pronunciation-checker": { unit: "%", min: 0, max: 100, step: 5 },
   "dictation-practice": { unit: "%", min: 0, max: 100, step: 5 },
+  "typing-speed-test": { unit: "WPM", min: 0, max: 200, step: 5 },
+  "reaction-time-test": { unit: "ms", min: 100, max: 1000, step: 25 },
 };
 
 /** Below this many tests we don't show "you beat X%": the number wouldn't mean anything yet. */

@@ -120,6 +120,18 @@ const META: Record<string, Meta> = {
   "paragraph-generator": { sticker: "pencil" },
   "case-converter": { sticker: "text" },
   "text-compare": { sticker: "doc" },
+  "gamepad-tester": { sticker: "play" },
+  "touch-screen-test": { sticker: "pointer" },
+  "tone-generator": { sticker: "speaker" },
+  "white-screen": { sticker: "moon" },
+  "online-mirror": { sticker: "smiley", permissions: ["camera"] },
+  "subtitle-generator": { sticker: "play" },
+  "image-to-latex": { sticker: "code" },
+  "birthday-message": { sticker: "heart" },
+  "story-generator": { sticker: "planet" },
+  "title-generator": { sticker: "crown" },
+  "text-simplifier": { sticker: "bolt" },
+  "online-notepad": { sticker: "pencil" },
 };
 
 /**
@@ -144,6 +156,9 @@ const SECOND: Record<string, StickerName> = {
   "typing-speed-test": "clock", "mouse-test": "star", "decibel-meter": "mic", "reaction-time-test": "clock", "font-identifier": "pencil",
   "image-translator": "bubble", "describe-image": "camera", "email-writer": "pencil", "spell-checker": "text", "paragraph-generator": "doc",
   "case-converter": "key", "text-compare": "eye",
+  "gamepad-tester": "star", "touch-screen-test": "heart", "tone-generator": "cd", "white-screen": "star", "online-mirror": "camera",
+  "subtitle-generator": "doc", "image-to-latex": "grid", "birthday-message": "gem", "story-generator": "moon", "title-generator": "text",
+  "text-simplifier": "check", "online-notepad": "doc",
 };
 
 const humanize = (slug: string) =>

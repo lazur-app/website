@@ -1,6 +1,12 @@
 import type { ReactNode } from "react";
 import { AiTool } from "@/components/free-tools/AiTool";
 import { AI_TOOLS } from "@/components/free-tools/ai-config";
+import { GamepadTester } from "@/components/free-tools/GamepadTester";
+import { TouchScreenTest } from "@/components/free-tools/TouchScreenTest";
+import { ToneGenerator } from "@/components/free-tools/ToneGenerator";
+import { WhiteScreen } from "@/components/free-tools/WhiteScreen";
+import { OnlineMirror } from "@/components/free-tools/OnlineMirror";
+import { OnlineNotepad } from "@/components/free-tools/OnlineNotepad";
 import { CaseConverter } from "@/components/free-tools/CaseConverter";
 import { ClickSpeedTest } from "@/components/free-tools/ClickSpeedTest";
 import { ColorPicker } from "@/components/free-tools/ColorPicker";
@@ -59,6 +65,12 @@ const CUSTOM: Record<string, (p: Props) => ReactNode> = {
   "reaction-time-test": (p) => <ReactionTimeTest {...p} />,
   "case-converter": (p) => <CaseConverter {...p} />,
   "text-compare": (p) => <TextCompare {...p} />,
+  "gamepad-tester": () => <GamepadTester />,
+  "touch-screen-test": () => <TouchScreenTest />,
+  "tone-generator": (p) => <ToneGenerator {...p} />,
+  "white-screen": (p) => <WhiteScreen {...p} />,
+  "online-mirror": (p) => <OnlineMirror {...p} />,
+  "online-notepad": () => <OnlineNotepad />,
 };
 
 export function renderWidget(subdomain: string, page?: string): ReactNode {

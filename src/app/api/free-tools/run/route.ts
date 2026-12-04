@@ -18,7 +18,7 @@ export const maxDuration = 280;
  * cap cut a long video or recording off at about 40 minutes of speech, so these get 32k and longer
  * to finish. Cloud Run allows 300 s per request.
  */
-const LONG_OUTPUT = new Set(["youtube-transcript", "audio-to-text", "pdf-to-text", "meeting-minutes", "audio-to-notes", "voice-note-to-text"]);
+const LONG_OUTPUT = new Set(["youtube-transcript", "audio-to-text", "pdf-to-text", "meeting-minutes", "audio-to-notes", "voice-note-to-text", "subtitle-generator"]);
 
 const MAX_FILE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 60_000;
@@ -73,6 +73,30 @@ function shape(out: string, format?: "notes" | "options") {
     if (options.length > 1) return { text: options.join("\n\n"), options };
   }
   return { text: out };
+}
+
+/**
+ * The model often writes SRT times as MM:SS,mmm or with a dot. Players reject anything but
+ * HH:MM:SS,mmm, so rebuild every time line and renumber the cues.
+ */
+function fixSrt(raw: string): string {
+  const src = raw.replace(/^```[a-z]*\n?|```\s*$/gim, "").replace(/\r/g, "").trim();
+  if (!src.includes("-->")) return src;
+  const time = (t: string) => {
+    const m = /^(?:(\d{1,2}):)?(\d{1,2}):(\d{1,2})(?:[,.](\d{1,3}))?$/.exec(t.trim());
+    if (!m) return t.trim();
+    const ms = (m[4] ?? "0").padEnd(3, "0");
+    return `${(m[1] ?? "0").padStart(2, "0")}:${m[2].padStart(2, "0")}:${m[3].padStart(2, "0")},${ms}`;
+  };
+  const cues = src.split(/\n\s*\n/).flatMap((block) => {
+    const lines = block.trim().split("\n");
+    const at = lines.findIndex((l) => l.includes("-->"));
+    if (at < 0) return [];
+    const [a, b] = lines[at].split("-->");
+    const words = lines.slice(at + 1).join("\n").trim();
+    return words ? [`${time(a)} --> ${time(b)}\n${words}`] : [];
+  });
+  return cues.map((c, i) => `${i + 1}\n${c}`).join("\n\n") + "\n";
 }
 
 const fail = (message: string, status = 400) => NextResponse.json({ message }, { status });
@@ -131,7 +155,7 @@ async function run(request: Request) {
 
   const hasMedia = parts.length > 0;
   const r = await generate(body, { timeoutMs: LONG_OUTPUT.has(tool) ? 200_000 : hasMedia ? 90_000 : 25_000 });
-  if (r.ok) return NextResponse.json(shape(r.text, spec.format));
+  if (r.ok) return NextResponse.json(shape(tool === "subtitle-generator" ? fixSrt(r.text) : r.text, spec.format));
   if (r.kind === "busy") return fail("We're getting a lot of visitors right now. Please try again in a few seconds. This run won't count.", 503);
   if (r.kind === "blocked") return fail("That input can't be processed.", 422);
   if (r.kind === "empty") return fail("Nothing came back. Try a different input.", 502);

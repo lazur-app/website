@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/productAnalytics";
-import { beatPercent, MIN_TESTS, type ScoreStats } from "@/lib/free-tools/stats";
+import { beatPercent, MIN_TESTS, SCORE_SPECS, type ScoreStats } from "@/lib/free-tools/stats";
 import { Check, Link2, MessageCircle, Share2 } from "lucide-react";
 import { Sticker } from "@/components/landing/Sticker";
 import { useLazurMoment } from "./Letter";
@@ -68,7 +68,7 @@ export function ScoreBox({ tool, value, unit, noun }: { tool: string; value: num
       <p className="mt-3 max-w-[30rem] text-[15.5px] leading-[1.5] text-[#3d3834]">
         {enough ? (
           <>
-            You beat <b className="text-[#1c1917]">{beatPercent(stats, value)}%</b> of people this week. Average {stats.avg}
+            You beat <b className="text-[#1c1917]">{beatPercent(stats, value, SCORE_SPECS[tool]?.lower)}%</b> of people this week. Average {stats.avg}
             {unit === "%" ? "%" : ` ${unit}`} from {stats.n.toLocaleString()} tests.
           </>
         ) : (

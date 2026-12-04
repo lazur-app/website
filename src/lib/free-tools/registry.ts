@@ -132,6 +132,18 @@ const META: Record<string, Meta> = {
   "title-generator": { sticker: "crown" },
   "text-simplifier": { sticker: "bolt" },
   "online-notepad": { sticker: "pencil" },
+  "aim-trainer": { sticker: "cursor" },
+  "screen-resolution": { sticker: "grid" },
+  "refresh-rate-test": { sticker: "bolt" },
+  "online-tuner": { sticker: "mic", permissions: ["microphone"] },
+  "online-timer": { sticker: "clock" },
+  "color-converter": { sticker: "drop" },
+  "qr-code-generator": { sticker: "code" },
+  "pdf-translator": { sticker: "globe" },
+  "pdf-summarizer": { sticker: "doc" },
+  "out-of-office": { sticker: "mail" },
+  "meeting-agenda": { sticker: "briefcase" },
+  "tone-changer": { sticker: "bubble" },
 };
 
 /**
@@ -159,6 +171,9 @@ const SECOND: Record<string, StickerName> = {
   "gamepad-tester": "star", "touch-screen-test": "heart", "tone-generator": "cd", "white-screen": "star", "online-mirror": "camera",
   "subtitle-generator": "doc", "image-to-latex": "grid", "birthday-message": "gem", "story-generator": "moon", "title-generator": "text",
   "text-simplifier": "check", "online-notepad": "doc",
+  "aim-trainer": "star", "screen-resolution": "eye", "refresh-rate-test": "clock", "online-tuner": "cd", "online-timer": "bolt",
+  "color-converter": "flower", "qr-code-generator": "grid", "pdf-translator": "doc", "pdf-summarizer": "check", "out-of-office": "planet",
+  "meeting-agenda": "clock", "tone-changer": "heart",
 };
 
 const humanize = (slug: string) =>

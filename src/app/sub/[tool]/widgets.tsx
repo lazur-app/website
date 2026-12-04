@@ -7,6 +7,13 @@ import { ToneGenerator } from "@/components/free-tools/ToneGenerator";
 import { WhiteScreen } from "@/components/free-tools/WhiteScreen";
 import { OnlineMirror } from "@/components/free-tools/OnlineMirror";
 import { OnlineNotepad } from "@/components/free-tools/OnlineNotepad";
+import { AimTrainer } from "@/components/free-tools/AimTrainer";
+import { ScreenResolution } from "@/components/free-tools/ScreenResolution";
+import { RefreshRateTest } from "@/components/free-tools/RefreshRateTest";
+import { OnlineTuner } from "@/components/free-tools/OnlineTuner";
+import { OnlineTimer } from "@/components/free-tools/OnlineTimer";
+import { ColorConverter } from "@/components/free-tools/ColorConverter";
+import { QrCodeGenerator } from "@/components/free-tools/QrCodeGenerator";
 import { CaseConverter } from "@/components/free-tools/CaseConverter";
 import { ClickSpeedTest } from "@/components/free-tools/ClickSpeedTest";
 import { ColorPicker } from "@/components/free-tools/ColorPicker";
@@ -65,6 +72,13 @@ const CUSTOM: Record<string, (p: Props) => ReactNode> = {
   "reaction-time-test": (p) => <ReactionTimeTest {...p} />,
   "case-converter": (p) => <CaseConverter {...p} />,
   "text-compare": (p) => <TextCompare {...p} />,
+  "aim-trainer": () => <AimTrainer />,
+  "screen-resolution": () => <ScreenResolution />,
+  "refresh-rate-test": () => <RefreshRateTest />,
+  "online-tuner": (p) => <OnlineTuner {...p} />,
+  "online-timer": (p) => <OnlineTimer {...p} />,
+  "color-converter": (p) => <ColorConverter {...p} />,
+  "qr-code-generator": (p) => <QrCodeGenerator {...p} />,
   "gamepad-tester": () => <GamepadTester />,
   "touch-screen-test": () => <TouchScreenTest />,
   "tone-generator": (p) => <ToneGenerator {...p} />,

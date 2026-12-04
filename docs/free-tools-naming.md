@@ -1,6 +1,6 @@
 # Lazur free tools: subdomains and pages
 
-73 free tools, each on its own subdomain. Drafted 2026-11-26; tools 50-73 added 2026-12-04 (picked from Search Console and Google autocomplete, see docs/free-tools-growth.md).
+85 free tools, each on its own subdomain. Drafted 2026-11-26; tools 50-85 added 2026-12-04 (picked from Search Console and Google autocomplete, see docs/free-tools-growth.md).
 
 ## How this was made
 
@@ -145,6 +145,46 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Tagline:** Your webcam as a mirror, with a ring of light. Check how you look before a call.
 - **Pages:** `/with-light` · `/camera` · `/for-makeup`
 - **FAQ:** How do I use my camera as a mirror? *(drafted)* · Is the online mirror flipped? *(drafted)* · Does the online mirror record me? *(drafted)*
+
+### 74. Aim Trainer
+- **Subdomain:** `aim-trainer.lazur.app`
+- **Title:** Aim Trainer – Free Online Mouse Aim Test | Lazur
+- **H1:** Aim Trainer
+- **Tagline:** Click the targets as fast as you can and get your average time and accuracy.
+- **Pages:** `/mouse` · `/flick` · `/fps`
+- **FAQ:** How do I improve my aim? *(drafted)* · What is a good aim trainer score? *(drafted)* · Does an aim trainer help in games? *(drafted)*
+
+### 75. What Is My Screen Resolution
+- **Subdomain:** `screen-resolution.lazur.app`
+- **Title:** What Is My Screen Resolution – Check It Free | Lazur
+- **H1:** What Is My Screen Resolution
+- **Tagline:** See your screen resolution, browser window size and pixel ratio instantly.
+- **Pages:** `/what-is-my` · `/viewport` · `/pixel-ratio`
+- **FAQ:** What is my screen resolution? *(drafted)* · What is the difference between screen resolution and viewport? *(drafted)* · What is device pixel ratio? *(drafted)*
+
+### 76. Refresh Rate Test
+- **Subdomain:** `refresh-rate-test.lazur.app`
+- **Title:** Refresh Rate Test – Check Your Monitor Hz & FPS Online | Lazur
+- **H1:** Refresh Rate Test
+- **Tagline:** See how many hertz your screen is really running at, with a moving test pattern.
+- **Pages:** `/fps-test` · `/144hz` · `/monitor-hz`
+- **FAQ:** How do I check my monitor refresh rate? *(drafted)* · Why does my 144Hz monitor show 60Hz? *(drafted)* · What is a good refresh rate? *(drafted)*
+
+### 77. Online Tuner
+- **Subdomain:** `online-tuner.lazur.app`
+- **Title:** Online Tuner – Free Guitar, Ukulele & Violin Tuner | Lazur
+- **H1:** Online Tuner
+- **Tagline:** Play a string and see the note and how far off it is, using your microphone.
+- **Pages:** `/guitar` · `/ukulele` · `/violin` · `/bass`
+- **FAQ:** How do I tune a guitar with my microphone? *(drafted)* · What are the standard guitar tuning notes? *(drafted)* · How do I tune a ukulele? *(drafted)*
+
+### 78. Online Timer
+- **Subdomain:** `online-timer.lazur.app`
+- **Title:** Online Timer & Stopwatch – Free, Full Screen | Lazur
+- **H1:** Online Timer
+- **Tagline:** A countdown timer and stopwatch with an alarm, laps and a full screen view.
+- **Pages:** `/stopwatch` · `/5-minute` · `/10-minute` · `/pomodoro`
+- **FAQ:** How do I set a timer online? *(drafted)* · Does the timer keep running in another tab? *(drafted)* · What is the Pomodoro technique? *(drafted)*
 
 ---
 
@@ -366,6 +406,38 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/equation` · `/handwritten` · `/converter`
 - **FAQ:** How do I convert an image to LaTeX? *(drafted)* · Can I turn handwritten math into LaTeX? *(drafted)* · What is LaTeX used for? *(drafted)*
 
+### 79. Color Converter
+- **Subdomain:** `color-converter.lazur.app`
+- **Title:** Color Converter – HEX to RGB, HSL & CMYK Free | Lazur
+- **H1:** Color Converter
+- **Tagline:** Type a color in any format and get HEX, RGB, HSL and CMYK at once.
+- **Pages:** `/hex-to-rgb` · `/rgb-to-hex` · `/hsl` · `/cmyk`
+- **FAQ:** How do I convert HEX to RGB? *(drafted)* · What is the difference between RGB and CMYK? *(drafted)* · What is HSL? *(drafted)*
+
+### 80. QR Code Generator
+- **Subdomain:** `qr-code-generator.lazur.app`
+- **Title:** QR Code Generator – Free, No Sign-up, Never Expires | Lazur
+- **H1:** QR Code Generator
+- **Tagline:** Make a QR code for a link, Wi-Fi, text or email and download it as PNG or SVG.
+- **Pages:** `/wifi` · `/url` · `/text` · `/email`
+- **FAQ:** Do these QR codes expire? *(drafted)* · How do I make a QR code for Wi-Fi? *(drafted)* · Can I make a QR code for free? *(drafted)*
+
+### 81. PDF Translator
+- **Subdomain:** `pdf-translator.lazur.app`
+- **Title:** PDF Translator – Translate a PDF Document Free | Lazur
+- **H1:** PDF Translator
+- **Tagline:** Upload a PDF and read it translated into your language.
+- **Pages:** `/to-english` · `/scanned` · `/document`
+- **FAQ:** How do I translate a PDF for free? *(drafted)* · Can I translate a scanned PDF? *(drafted)* · Does it keep the layout of the PDF? *(drafted)*
+
+### 82. PDF Summarizer
+- **Subdomain:** `pdf-summarizer.lazur.app`
+- **Title:** PDF Summarizer – Summarize Any PDF Free with AI | Lazur
+- **H1:** PDF Summarizer
+- **Tagline:** Upload a PDF and get the key points in a short summary.
+- **Pages:** `/research-paper` · `/book` · `/free`
+- **FAQ:** How do I summarize a PDF? *(drafted)* · Can AI summarize a research paper? *(drafted)* · How long can the PDF be? *(drafted)*
+
 ---
 
 ## Prompts and formulas
@@ -461,6 +533,22 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Tagline:** Tell us who it's for and get birthday wishes that sound like you wrote them.
 - **Pages:** `/for-friend` · `/for-boss` · `/funny` · `/for-mom`
 - **FAQ:** What do you write in a birthday message? *(drafted)* · How do you make a birthday wish personal? *(drafted)* · What is a short birthday message? *(drafted)*
+
+### 83. Out of Office Message Generator
+- **Subdomain:** `out-of-office.lazur.app`
+- **Title:** Out of Office Message Generator – Free Auto-Reply | Lazur
+- **H1:** Out of Office Message Generator
+- **Tagline:** Say when you're away and who to contact, and get a ready auto-reply.
+- **Pages:** `/vacation` · `/holiday` · `/sick-day` · `/parental-leave`
+- **FAQ:** What should an out of office message say? *(drafted)* · How do I write a professional out of office message? *(drafted)* · How do I set an out of office reply? *(drafted)*
+
+### 84. Meeting Agenda Generator
+- **Subdomain:** `meeting-agenda.lazur.app`
+- **Title:** Meeting Agenda Generator – Free Agenda Template | Lazur
+- **H1:** Meeting Agenda Generator
+- **Tagline:** Describe the meeting and get a timed agenda you can paste into the invite.
+- **Pages:** `/template` · `/team-meeting` · `/one-on-one`
+- **FAQ:** What should a meeting agenda include? *(drafted)* · How long should each agenda item be? *(drafted)* · How do I write a one-on-one agenda? *(drafted)*
 
 ---
 
@@ -578,6 +666,14 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 - **Pages:** `/autosave` · `/txt` · `/distraction-free`
 - **FAQ:** Does the online notepad save my notes? *(drafted)* · Is my text private? *(drafted)* · Can I download my notes? *(drafted)*
 
+### 85. Tone Changer
+- **Subdomain:** `tone-changer.lazur.app`
+- **Title:** Tone Changer – Make Text Sound Professional, Free | Lazur
+- **H1:** Tone Changer
+- **Tagline:** Paste your text and rewrite it more professional, polite, friendly or firm.
+- **Pages:** `/professional` · `/polite` · `/friendly` · `/formal`
+- **FAQ:** How do I make my writing sound more professional? *(drafted)* · How do I say something politely? *(drafted)* · Does it change my meaning? *(drafted)*
+
 ---
 
 ## Profile and career
@@ -636,7 +732,7 @@ Search numbers (monthly volume) are not checked yet. That needs a DataForSEO top
 
 | | Count |
 |---|---|
-| Tools (one subdomain each) | 73 |
+| Tools (one subdomain each) | 85 |
 | Extra pages (not counting languages) | 219 |
 | Language pages on voice-typing | 15 to start |
 

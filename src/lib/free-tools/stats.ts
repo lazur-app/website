@@ -9,14 +9,16 @@
  */
 import type { KV } from "./limiter";
 
-export type ScoreSpec = { unit: string; min: number; max: number; step: number };
+/** `lower`: a smaller value is the better score (times in ms). */
+export type ScoreSpec = { unit: string; min: number; max: number; step: number; lower?: boolean };
 
 export const SCORE_SPECS: Record<string, ScoreSpec> = {
   "click-speed-test": { unit: "CPS", min: 0, max: 25, step: 0.5 },
   "pronunciation-checker": { unit: "%", min: 0, max: 100, step: 5 },
   "dictation-practice": { unit: "%", min: 0, max: 100, step: 5 },
   "typing-speed-test": { unit: "WPM", min: 0, max: 200, step: 5 },
-  "reaction-time-test": { unit: "ms", min: 100, max: 1000, step: 25 },
+  "reaction-time-test": { unit: "ms", min: 100, max: 1000, step: 25, lower: true },
+  "aim-trainer": { unit: "ms", min: 200, max: 1500, step: 25, lower: true },
 };
 
 /** Below this many tests we don't show "you beat X%": the number wouldn't mean anything yet. */
@@ -85,11 +87,11 @@ export async function recordScore(kv: KV, tool: string, value: number, dev: stri
   return true;
 }
 
-/** Share of this period's tests that scored lower than `value` (0-100). */
-export function beatPercent(st: ScoreStats, value: number): number {
+/** Share of this period's tests that `value` beat (0-100): scored lower, or higher when `lower` is better. */
+export function beatPercent(st: ScoreStats, value: number, lower = false): number {
   if (!st.n) return 0;
   const i = Math.round((value - st.min) / st.step);
-  let below = 0;
-  for (let k = 0; k < Math.min(i, st.hist.length); k++) below += st.hist[k];
-  return Math.round((below / st.n) * 100);
+  let beaten = 0;
+  for (let k = 0; k < st.hist.length; k++) if (lower ? k > i : k < i) beaten += st.hist[k];
+  return Math.round((beaten / st.n) * 100);
 }

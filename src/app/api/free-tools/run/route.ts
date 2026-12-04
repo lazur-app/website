@@ -18,7 +18,7 @@ export const maxDuration = 280;
  * cap cut a long video or recording off at about 40 minutes of speech, so these get 32k and longer
  * to finish. Cloud Run allows 300 s per request.
  */
-const LONG_OUTPUT = new Set(["youtube-transcript", "audio-to-text", "pdf-to-text", "meeting-minutes", "audio-to-notes", "voice-note-to-text", "subtitle-generator"]);
+const LONG_OUTPUT = new Set(["youtube-transcript", "audio-to-text", "pdf-to-text", "meeting-minutes", "audio-to-notes", "voice-note-to-text", "subtitle-generator", "pdf-translator", "pdf-summarizer"]);
 
 const MAX_FILE_BYTES = 15 * 1024 * 1024;
 const MAX_TEXT_CHARS = 60_000;

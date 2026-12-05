@@ -204,7 +204,7 @@ export function regionCurrencyLabel(region: PricingRegion): string {
 export const PRICING_SNAPSHOT = WEBSITE_PLANS;
 
 /** Length of a new Pro trial (backend: PRO_TRIAL_DAYS). */
-export const TRIAL_DAYS = 3;
+export const TRIAL_DAYS = 7;
 export const TRIAL_LABEL = "7-day Pro trial";
 export const TRIAL_NOTE = "7 days · about 50 AI requests · 10,000 words · starts when you open the app";
 export const PRO_FROM_LABEL = "From $18/mo";

@@ -18,6 +18,36 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.1.16",
+    date: "2026-12-05",
+    title: "A home for everything Lazur does",
+    summary:
+      "The notch has a real home now: what's running, today's ideas, your jobs and your Library, one click away. You can type to Lazur as well as talk, the welcome tour shows every permission when it pays off, and upgrading tells you what you'll pay before anything is charged.",
+    sections: [
+      {
+        label: "New",
+        items: [
+          { name: "Home, Jobs, Library, Settings", text: "Click the gear on the notch and everything is in four tabs at the top left." },
+          { name: "Type to Lazur", text: "Hover the notch and type your ask, or tap the mic and just say it." },
+          { name: "Today's ideas", text: "Lazur suggests a few things it can take off your plate. Start one with a click." },
+          { name: "Jobs you can see", text: "Finished jobs show as cards you can open, share or clear." },
+          { name: "Welcome tour", text: "Seven short steps that ask for each permission when it pays off, check your voice, and add Lazur to Chrome." },
+          { name: "First-days list", text: "Three small things to try, and they tick themselves off as you do them." },
+        ],
+      },
+      {
+        label: "Improved",
+        items: [
+          { name: "Library", text: "Just Words, Snippets, Clipboard and Memory, each easier to read and edit." },
+          { name: "Plans", text: "Plans open in their own window, and switching plans shows the price before anything is charged." },
+          { name: "Account", text: "Your plan, usage and billing in one clear page." },
+          { name: "Listening", text: "One calm listening sign by your cursor, and boards that close more gently." },
+          { name: "Dictation limits", text: "When the month's AI allowance runs out, Lazur says so plainly instead of failing quietly." },
+        ],
+      },
+    ],
+  },
+  {
     version: "0.1.15",
     date: "2026-11-30",
     title: "Lazur stays connected",

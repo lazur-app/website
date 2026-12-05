@@ -84,7 +84,7 @@ export default async function ToolPage({ params }: Props) {
         <SourcesList sources={copy.sources} />
       </div>
       <div className="px-4 sm:px-6">
-        <CtaBand source={`tool-${tool.slug}`} title="Talk instead of typing, on any Mac app" text="Hold fn and talk: clean text at your cursor. Hold ⌥ ⌘ and ask: Lazur sees your screen and answers. Free for 3 days, no card." />
+        <CtaBand source={`tool-${tool.slug}`} title="Talk instead of typing, on any Mac app" text="Hold fn and talk: clean text at your cursor. Hold ⌥ ⌘ and ask: Lazur sees your screen and answers. Free for 7 days, no card." />
       </div>
       <div className="seo-wrap">
         <HubSection title="More free tools">

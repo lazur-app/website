@@ -63,7 +63,7 @@ export function verifyEmail(p: { code: string; minutes?: number }): BuiltEmail {
     html: email({
       preheader,
       sticker: "key",
-      stamp: "3 DAYS FREE",
+      stamp: "7 DAYS FREE",
       blocks: [
         heading("Hey, quick check."),
         text(`Is this really your email? Type this code into Lazur. It works for ${minutes} minutes.`),
@@ -199,14 +199,14 @@ export function welcome(p: Personal & { platform?: "mac" | "windows" }): BuiltEm
     `it's ${me.lower}, one of the people who built lazur. saw you just signed up, so i wanted to say hi myself instead of sending you some newsletter.`,
     `quick version of how it works: open lazur on your ${d.computer}, hold <b>${d.keys}</b> and just talk. let go and it does the thing, in whatever app you're in. if you haven't downloaded it yet, it's ${link("here", d.download)}.`,
     "the first thing i'd try: open an email and say \"reply that thursday works for me\". that's usually the moment it clicks.",
-    "you've got 3 days of pro, no card. and if anything feels off or confusing, just hit reply. it comes straight to me and i actually read these.",
+    "you've got 7 days of pro, no card. and if anything feels off or confusing, just hit reply. it comes straight to me and i actually read these.",
   ];
   return {
     from: me.sender,
     subject: `hey, it's ${me.lower} from lazur`,
     preheader,
     html: plainEmail({ preheader, sticker: "heart", paragraphs, signature: me.signature }),
-    text: `${hey(p.name)}\n\nit's ${me.lower}, one of the people who built lazur. saw you just signed up, so i wanted to say hi myself.\n\nopen lazur on your ${d.computer}, hold ${d.keysLower} and just talk. let go and it does the thing, in whatever app you're in. download: ${d.download}\n\nfirst thing to try: open an email and say "reply that thursday works for me".\n\nyou've got 3 days of pro, no card. anything off, just hit reply.\n\n${me.lower}`,
+    text: `${hey(p.name)}\n\nit's ${me.lower}, one of the people who built lazur. saw you just signed up, so i wanted to say hi myself.\n\nopen lazur on your ${d.computer}, hold ${d.keysLower} and just talk. let go and it does the thing, in whatever app you're in. download: ${d.download}\n\nfirst thing to try: open an email and say "reply that thursday works for me".\n\nyou've got 7 days of pro, no card. anything off, just hit reply.\n\n${me.lower}`,
   };
 }
 
@@ -350,7 +350,7 @@ export const EMAIL_SAMPLES: { id: string; name: string; when: string; build: () 
   { id: "welcome", name: "Welcome", when: "Right after someone makes an account (Google sign-in).", build: () => welcome({ to: "sam@example.com", name: "Sam Carter", from: "veer" }) },
   { id: "welcome-windows", name: "Welcome (Windows app)", when: "Right after someone makes an account from the Windows app.", build: () => welcome({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", platform: "windows" }) },
   { id: "nudge", name: "Not opened yet", when: "24 hours after making an account, if the app was never opened.", build: () => notOpenedYet({ to: "sam@example.com", name: "Sam Carter", from: "aayush" }) },
-  { id: "trial", name: "Trial ending", when: "A day before the 3-day trial ends.", build: () => trialEnding({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", hoursLeft: 20, wordsDictated: 4380 }) },
+  { id: "trial", name: "Trial ending", when: "A day before the 7-day trial ends.", build: () => trialEnding({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", hoursLeft: 20, wordsDictated: 4380 }) },
   { id: "receipt", name: "Receipt", when: "A payment goes through.", build: () => receipt({ name: "Sam Carter", plan: "Pro", amount: "$18.00", date: "Nov 22, 2026", nextDate: "Dec 22, 2026", invoiceUrl: `${SITE}/billing` }) },
   { id: "failed", name: "Payment failed", when: "A card is declined.", build: () => paymentFailed({ name: "Sam Carter", plan: "Pro", amount: "$18.00", retryDate: "Nov 25" }) },
   { id: "windows", name: "Windows waitlist", when: "Someone asks to hear about the Windows app.", build: () => windowsWaitlist({ to: "sam@example.com", name: "Sam Carter", from: "aayush" }) },

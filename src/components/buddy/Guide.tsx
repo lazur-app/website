@@ -52,7 +52,7 @@ const STOPS: Stop[] = [
     id: "pricing",
     steps: () => [
       { target: "[data-guide=pricing-pro]", say: "most people pick this one", ms: 2600, mark: "circle" },
-      { target: "[data-guide=pricing-trial]", say: "and the first 3 days are free" },
+      { target: "[data-guide=pricing-trial]", say: "and the first 7 days are free" },
     ],
   },
   {

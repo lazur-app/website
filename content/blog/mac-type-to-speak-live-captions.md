@@ -372,4 +372,4 @@ If you want to compare how fast you speak with how fast you type, try the [speak
 
 Type to Speak handles the words you type. Lazur is a separate voice assistant for the Mac, and it works differently. It lives in the notch at the top of your screen. Hold ⌥ ⌘ to ask about anything on screen, and Lazur answers out loud. Hold fn to dictate formatted text at the cursor in any app.
 
-Lazur is not part of Apple's Live Speech, and it does not click buttons or operate other apps for you. It runs on macOS on both Apple silicon and Intel Macs. The Pro trial lasts 3 days, starts when you first open the app, and needs no credit card. You can get the app at [/download](/download), and pricing is on [/pricing](/pricing).
+Lazur is not part of Apple's Live Speech, and it does not click buttons or operate other apps for you. It runs on macOS on both Apple silicon and Intel Macs. The Pro trial lasts 7 days, starts when you first open the app, and needs no credit card. You can get the app at [/download](/download), and pricing is on [/pricing](/pricing).

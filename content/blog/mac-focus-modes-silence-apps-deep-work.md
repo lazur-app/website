@@ -375,7 +375,7 @@ That helps when your Focus settings do not match this guide, which happens after
 
 Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models.
 
-Lazur runs on Apple silicon and Intel Macs. It has a 3-day Pro trial with no credit card, and the trial starts when you first open the app. [Download Lazur for Mac](/download) if you want to try it.
+Lazur runs on Apple silicon and Intel Macs. It has a 7-day Pro trial with no credit card, and the trial starts when you first open the app. [Download Lazur for Mac](/download) if you want to try it.
 
 ## Next steps
 

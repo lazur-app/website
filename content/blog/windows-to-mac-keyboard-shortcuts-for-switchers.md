@@ -374,4 +374,4 @@ Apple's What's new page for macOS 27 Golden Gate, published October 26, 2026, li
 
 You will forget some of these. That is normal. Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to ask about anything on your screen, and Lazur answers out loud. Ask where a button is, and Lazur draws a circle and a label around it. Ask how to do something, and Lazur guides you one click at a time, waiting for each click. It does not click buttons or operate other apps for you.
 
-Lazur listens and looks at the screen only while you hold the shortcut. It runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial lasts 3 days, needs no credit card, and starts when you first open the app. [Download Lazur](/download) for your Mac, or check [pricing](/pricing) first.
+Lazur listens and looks at the screen only while you hold the shortcut. It runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial lasts 7 days, needs no credit card, and starts when you first open the app. [Download Lazur](/download) for your Mac, or check [pricing](/pricing) first.

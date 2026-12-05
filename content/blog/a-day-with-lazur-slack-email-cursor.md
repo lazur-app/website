@@ -220,7 +220,7 @@ Use the table below as the plan for the rest of this guide. Each row is one step
 Do this before your first meeting, not in the middle of a thread.
 
 1. Download the Mac app from [/download](/download). The app runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available.
-2. Open the app and start the trial. The Pro trial lasts 3 days and needs no credit card. It starts the first time you open the app, so open it when you are ready to use it.
+2. Open the app and start the trial. The Pro trial lasts 7 days and needs no credit card. It starts the first time you open the app, so open it when you are ready to use it.
 3. Grant microphone access and screen access when macOS asks. You can review both later in System Settings > Privacy & Security.
 4. Learn three actions. Hold ⌥⌘ (Option and Command together) to ask about what is on screen. Hold fn to dictate text at the cursor. Use Command Mode to ask for a reply, a shorter version, or a different tone.
 5. Run a test in a window with no private data. Ask a plain question and confirm the answer comes out loud.

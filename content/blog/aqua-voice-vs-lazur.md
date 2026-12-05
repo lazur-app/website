@@ -111,7 +111,7 @@ howto:
     - name: Start both free options
       text: >-
         Start Aqua Voice's free plan, which needs no credit card. Start Lazur's
-        3-day Pro trial. Write down the day you started.
+        7-day Pro trial. Write down the day you started.
     - name: Pick three real tasks
       text: >-
         Choose a Slack reply, a first draft of a document, and one email you
@@ -240,7 +240,7 @@ The table shows where the two products start to differ. Read it as a list of har
 | What it is | Dictation app with AI polish | Voice assistant that lives in the notch |
 | Platforms | Mac, Windows, iPhone, Android | macOS on Apple silicon and Intel. Windows is planned, not available |
 | Sees your screen | Deep Context is listed on the free plan | Yes, while you hold ⌥ ⌘ |
-| Free option | Free plan, 1,000 words, no credit card | 3-day Pro trial, no credit card |
+| Free option | Free plan, 1,000 words, no credit card | 7-day Pro trial, no credit card |
 | Entry paid plan | Pro, $12/month or $10/month billed annually | Pro, $18/month or $15/month billed annually |
 | Usage limit | Unlimited words on Pro | Dictation unlimited on fair usage. 250 AI actions a month on Pro |
 
@@ -334,13 +334,13 @@ Skip Aqua if you want an assistant that sees your screen and points at things. S
 
 - **Comparing a dictation app with an assistant.** Lazur is not a like-for-like dictation competitor. Decide what job you are hiring the app for first.
 - **Trusting one benchmark.** A vendor test on vendor clips shows what the vendor chose. Run your own clips, with your names and jargon in them.
-- **Judging on the free start.** Aqua's 1,000 words can run out fast in one busy day. Lazur's trial lasts three days. Test with real work, not a demo sentence.
+- **Judging on the free start.** Aqua's 1,000 words can run out fast in one busy day. Lazur's trial lasts seven days. Test with real work, not a demo sentence.
 - **Ignoring the action cap.** 250 AI actions a month is a fixed budget. Ask for help a few times an hour and it runs out.
 - **Trusting one price.** Aqua publishes two different Pro prices. Check the pricing page on the day you buy.
 
 ## How to run a three-day test on your Mac
 
-The Lazur trial runs three days, so use that window for a fair test. Keep the same three tasks in both apps. Otherwise you compare your best day against your worst one.
+The Lazur trial runs seven days, so use that window for a fair test. Keep the same three tasks in both apps. Otherwise you compare your best day against your worst one.
 
 Start with microphone access. Open System Settings > Privacy & Security > Microphone and turn on both apps. Then run the three tasks in each app, in the same order, on the same day if you can.
 
@@ -348,4 +348,4 @@ Three numbers tell you most of what you need. Time to paste shows speed. Edits a
 
 ## Where Lazur fits in this comparison
 
-If your work is more than typing, Lazur is worth a trial. Hold ⌥ ⌘ to ask about anything on your screen. Lazur answers out loud, circles what you need, and guides you one click at a time. Hold fn to dictate clean, formatted text at the cursor in any app. It runs on macOS only. Start the 3-day trial from the [Lazur download page](/download). Check [Lazur pricing](/pricing) before the trial ends.
+If your work is more than typing, Lazur is worth a trial. Hold ⌥ ⌘ to ask about anything on your screen. Lazur answers out loud, circles what you need, and guides you one click at a time. Hold fn to dictate clean, formatted text at the cursor in any app. It runs on macOS only. Start the 7-day trial from the [Lazur download page](/download). Check [Lazur pricing](/pricing) before the trial ends.

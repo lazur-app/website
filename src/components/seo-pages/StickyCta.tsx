@@ -24,7 +24,7 @@ function readDismissed() {
 
 function lineFor(contentType: string) {
   if (contentType === "tool") return "Talk instead of typing, in any Mac app.";
-  if (contentType === "compare" || contentType === "alternatives") return "Try Lazur on your own Mac, free for 3 days.";
+  if (contentType === "compare" || contentType === "alternatives") return "Try Lazur on your own Mac, free for 7 days.";
   return "Lazur does this for you on your Mac.";
 }
 

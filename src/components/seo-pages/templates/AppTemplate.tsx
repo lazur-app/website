@@ -93,7 +93,7 @@ export function AppTemplate({ page }: { page: AppPage }) {
         <PhotoCredits images={page.images} />
       </ArticleLayout>
       <div className="px-4 sm:px-6">
-        <CtaBand source={`app-${page.slug}`} title={`Try Lazur in ${page.appName}, free for 3 days`} />
+        <CtaBand source={`app-${page.slug}`} title={`Try Lazur in ${page.appName}, free for 7 days`} />
       </div>
       <RelatedGrid groups={related} />
     </SeoPageFrame>

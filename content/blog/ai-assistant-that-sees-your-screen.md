@@ -203,7 +203,7 @@ Not every Mac can run advanced screen-aware AI tools. Many of the newer features
 
 ## Introducing Lazur
 
-Lazur is a voice assistant for your Mac that lives in the notch. It sees your screen, points at things, and answers out loud. Hold ⌥ ⌘ to ask about anything on your screen. If you need help finding a specific menu item, ask Lazur to point it out. It will draw a circle and a label around the item for you. If you need to learn a new task, ask Lazur to guide you one step at a time. It will wait for each click before moving to the next instruction. You can also use Lazur to draft text, manage your calendar, or search the web. It keeps your data on your Mac and does not use your screen content for model training. Visit [our download page](/download) to get started with a 3-day Pro trial.
+Lazur is a voice assistant for your Mac that lives in the notch. It sees your screen, points at things, and answers out loud. Hold ⌥ ⌘ to ask about anything on your screen. If you need help finding a specific menu item, ask Lazur to point it out. It will draw a circle and a label around the item for you. If you need to learn a new task, ask Lazur to guide you one step at a time. It will wait for each click before moving to the next instruction. You can also use Lazur to draft text, manage your calendar, or search the web. It keeps your data on your Mac and does not use your screen content for model training. Visit [our download page](/download) to get started with a 7-day Pro trial.
 
 ## Common Mistakes When Using AI Assistants
 

@@ -247,7 +247,7 @@ Sometimes you need more than just raw text. You might need to draft a complex em
 
 Lazur lives in your Mac notch. Hold the **fn** key to dictate clean, formatted text directly at your cursor in any app. Because it uses advanced AI, it can handle snippets and custom dictionary requirements that built-in tools often miss. 
 
-If you are ready to move beyond basic dictation, you can [download Lazur here](/download). It offers a 3-day Pro trial with no credit card required. 
+If you are ready to move beyond basic dictation, you can [download Lazur here](/download). It offers a 7-day Pro trial with no credit card required. 
 
 ## Tips for Better Dictation Results
 

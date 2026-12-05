@@ -77,7 +77,7 @@ export function RoleTemplate({ page }: { page: RolePage }) {
 
         {page.blocks.length > 0 ? (
           <div className="seo-section">
-            <SeoBlocks blocks={page.blocks} page={page} lazurNudge={`Try one of these tomorrow morning. Lazur is free for 3 days.`} />
+            <SeoBlocks blocks={page.blocks} page={page} lazurNudge={`Try one of these tomorrow morning. Lazur is free for 7 days.`} />
           </div>
         ) : null}
         {page.chart && !page.blocks.some((b) => b.type === "chart") ? (
@@ -110,7 +110,7 @@ export function RoleTemplate({ page }: { page: RolePage }) {
         <PhotoCredits images={page.images} />
       </ArticleLayout>
       <div className="px-4 sm:px-6">
-        <CtaBand source={`role-${page.slug}`} title={`Lazur for ${page.roleName.toLowerCase()}: free for 3 days`} />
+        <CtaBand source={`role-${page.slug}`} title={`Lazur for ${page.roleName.toLowerCase()}: free for 7 days`} />
       </div>
       <RelatedGrid groups={related} />
     </SeoPageFrame>

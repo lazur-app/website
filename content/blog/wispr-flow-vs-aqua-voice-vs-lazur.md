@@ -215,7 +215,7 @@ Start with the short version. The table shows what each product is built for and
 | Mac | Yes | Yes | Yes, Apple silicon and Intel |
 | Windows | Dictation listed | Listed | Planned, not available |
 | iPhone and Android | Dictation listed for iOS and Android | iOS, and Android via Google Play | Not offered |
-| Free option | Free plan with a weekly word cap | Free plan, 1,000 words one time | 3-day trial of Pro, no card |
+| Free option | Free plan with a weekly word cap | Free plan, 1,000 words one time | 7-day trial of Pro, no card |
 | Entry paid price | $12 per user per month on annual billing, $15 monthly | $10 per month on annual billing, $12 monthly | $15 per month on annual billing, $18 monthly |
 | Hold a key to ask about your screen | Not in the pages checked | Not in the pages checked | Yes, hold ⌥ ⌘ |
 
@@ -253,7 +253,7 @@ So the 20-minute stop often matters more than the weekly cap. If you dictate a l
 
 Aqua Voice's free plan gives 1,000 words one time, with no credit card required. "One time" means the allowance does not refill each week. When it runs out, you need Pro to keep going.
 
-Lazur gives a 3-day trial of Pro, with no card. The trial starts the first time you open the app, not when you install it. After the trial, you choose a paid plan. Use the trial on a real work week, not a quiet weekend. A slow Saturday tells you almost nothing about Monday.
+Lazur gives a 7-day trial of Pro, with no card. The trial starts the first time you open the app, not when you install it. After the trial, you choose a paid plan. Use the trial on a real work week, not a quiet weekend. A slow Saturday tells you almost nothing about Monday.
 
 ## Platforms: which one runs where you work
 
@@ -328,6 +328,6 @@ Lazur is the odd one out here, and that is the point. It is a Mac voice assistan
 
 Choose Lazur if you want one voice tool that does more than type. Skip it if you need Windows or iPhone this year. It runs on Mac only, and Windows is planned, not available.
 
-The 3-day trial needs no card, and it starts when you first open the app. Pro is $18 per month, or $15 per month billed annually. Power is $120 per month, or $96 per month billed annually. Check the [pricing page](/pricing) for the current options, then [download Lazur](/download) to try it on your Mac.
+The 7-day trial needs no card, and it starts when you first open the app. Pro is $18 per month, or $15 per month billed annually. Power is $120 per month, or $96 per month billed annually. Check the [pricing page](/pricing) for the current options, then [download Lazur](/download) to try it on your Mac.
 
 If Lazur and Wispr Flow are your only two options, read [Lazur vs Wispr Flow on Mac](/compare/lazur-vs-wispr-flow). If Aqua Voice is the one you are weighing, read [Aqua Voice vs Lazur on Mac](/blog/aqua-voice-vs-lazur).

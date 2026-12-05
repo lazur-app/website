@@ -55,12 +55,12 @@ const PROOF_QUOTE = "it's one of those tools that quietly becomes part of your d
 /** Only answers already stated in the terms, FAQ and billing copy. */
 const PRICING_FAQ = [
   {
-    q: "What happens after the 3 days?",
+    q: "What happens after the 7 days?",
     a: "The trial ends and Lazur tells you so and shows how to subscribe. To keep using it, pick Pro ($18/month) or Power ($120/month); billed annually, that's $15 or $96 a month. There's no card on file during the trial, so nothing is charged unless you choose a plan.",
   },
   {
     q: "Do I need a credit card to try it?",
-    a: "No. Download Lazur and the 3-day Pro trial starts when you first open it on your Mac.",
+    a: "No. Download Lazur and the 7-day Pro trial starts when you first open it on your Mac.",
   },
   {
     q: "Which Macs does it run on?",
@@ -159,7 +159,7 @@ export default function PricingPage() {
             pricing.
           </m.h1>
           <p className="mx-auto mt-6 max-w-[30rem] text-[clamp(1rem,1.4vw,1.12rem)] font-medium leading-snug text-[var(--foreground-muted)]">
-            Every plan starts with a free 3-day trial: about 25 AI requests and 10,000 words.
+            Every plan starts with a free 7-day trial: about 50 AI requests and 10,000 words.
           </p>
         </div>
 
@@ -228,7 +228,7 @@ export default function PricingPage() {
           >
             Download Lazur
           </TrackedLink>{" "}
-          to start your 3-day Pro trial.
+          to start your 7-day Pro trial.
         </m.p>
 
         {PROOF ? (

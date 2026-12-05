@@ -40,7 +40,7 @@ faq:
     answer: >-
       Lazur is an option, not a replacement for the built-in tools. Hold fn to
       dictate formatted text at the cursor in any app. Dictation is unlimited on
-      the Pro and Power plans, and the Pro trial lasts 3 days with no credit
+      the Pro and Power plans, and the Pro trial lasts 7 days with no credit
       card.
 relatedSlugs:
   - is-dictation-faster-than-typing
@@ -401,4 +401,4 @@ Lazur also answers out loud. Hold ⌥ ⌘ to ask about anything on screen. Ask h
 
 Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models.
 
-Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial lasts 3 days, needs no credit card, and starts when you first open the app. Dictation is unlimited on Pro and Power. [Download Lazur](/download) to try it on your Mac.
+Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The Pro trial lasts 7 days, needs no credit card, and starts when you first open the app. Dictation is unlimited on Pro and Power. [Download Lazur](/download) to try it on your Mac.

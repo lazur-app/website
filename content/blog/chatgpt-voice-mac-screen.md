@@ -326,4 +326,4 @@ Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to 
 
 Lazur does not click buttons for you. It is not a plugin or add-in for any app, and it has no partnership with any app maker. Hold fn to dictate clean text at the cursor in any app. Lazur says it listens and looks at the screen only while you hold the shortcut.
 
-Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The 3-day Pro trial needs no credit card, and it starts when you first open the app. You can [download Lazur for Mac here](/download) and test it on a harmless window first.
+Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. The 7-day Pro trial needs no credit card, and it starts when you first open the app. You can [download Lazur for Mac here](/download) and test it on a harmless window first.

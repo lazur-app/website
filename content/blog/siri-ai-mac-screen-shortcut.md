@@ -359,6 +359,6 @@ For a broader view of local and cloud processing, read [the guide to private AI 
 
 Siri AI is not available on Intel Macs, on Macs that run macOS 26 or earlier, or on accounts in mainland China or under 13. If one of those applies, a separate app may be the practical route. Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥⌘ (Option and Command) to ask about anything on screen, and it answers out loud.
 
-Ask where something is, and it draws a circle and a label around it. It does not click buttons or operate other apps for you. It does not use Shift-Command-6, and it is not part of Siri. It runs on Apple silicon and Intel Macs. The 3-day Pro trial needs no credit card, and it starts when you first open the app.
+Ask where something is, and it draws a circle and a label around it. It does not click buttons or operate other apps for you. It does not use Shift-Command-6, and it is not part of Siri. It runs on Apple silicon and Intel Macs. The 7-day Pro trial needs no credit card, and it starts when you first open the app.
 
 Get it from [the download page](/download). If you are still deciding, [the Lazur vs Siri comparison](/compare/lazur-vs-siri) lays out the trade-offs, and [the Siri alternatives page](/alternatives/siri) covers price and privacy.

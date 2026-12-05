@@ -128,7 +128,7 @@ export function LoginForm({ source, returnTo }: LoginFormProps) {
           {source === "web" ? (
             <>
               <br />
-              New here? <TrackedLink href="/download" eventProps={{ location: "login_web", label: "Download Lazur", destination: "/download" }} className={linkClass}>Download Lazur</TrackedLink> and your 3-day trial starts in the app.
+              New here? <TrackedLink href="/download" eventProps={{ location: "login_web", label: "Download Lazur", destination: "/download" }} className={linkClass}>Download Lazur</TrackedLink> and your 7-day trial starts in the app.
             </>
           ) : null}
         </p>

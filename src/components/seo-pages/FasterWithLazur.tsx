@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PRICING_TOKENS } from "@/lib/pricingPlans";
 import { LAZUR_CAPABILITIES } from "@/lib/content/lazur-facts.mjs";
 import type { LazurAsk, LazurDemo } from "@/lib/seo-pages/types";
 import { InlineText } from "./InlineText";
@@ -67,7 +68,7 @@ export function FasterWithLazur({
           </div>
         ) : null}
         <p className="mt-6 text-[14px] text-[var(--foreground-muted)]">
-          Free for 7 days, then $12/month.{" "}
+          Free for {PRICING_TOKENS.trial_days} days, then {PRICING_TOKENS.pro_month}/month.{" "}
           <Link href="/download" className="seo-link">
             Download Lazur free for Mac
           </Link>

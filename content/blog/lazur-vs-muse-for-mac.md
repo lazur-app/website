@@ -55,7 +55,7 @@ stats:
     label: 'Muse Power plan, with 500M Muse tokens per week'
     sourceUrl: 'https://www.meta.com/help/subscriptions/1021145227643680/'
     sourceTitle: About Muse subscriptions (Meta Help Center)
-  - value: $18/month
+  - value: '{{pro_month}}/month'
     label: 'Lazur Pro plan, with 250 AI actions a month and unlimited dictation'
     sourceUrl: 'https://www.lazur.app/'
     sourceTitle: 'Lazur homepage: AI companion for Mac'
@@ -256,7 +256,7 @@ This table uses what each company publishes. Where a detail is not in those publ
 | Acts in other apps | No | Yes, with approval before sensitive actions |
 | Where the AI runs | Third-party AI services, per Lazur's privacy policy | Meta's cloud servers, per Macworld |
 | Free option | 7-day Pro trial, no credit card | Free, with weekly usage limits |
-| Paid plans | Pro $18/month, Power $120/month | Power $20/month, Maximum $100/month |
+| Paid plans | Pro {{pro_month}}/month, Power {{power_month}}/month | Power $20/month, Maximum $100/month |
 | Platforms | Mac, Apple silicon and Intel | Mac, in limited testing and not in all locations |
 
 The table makes Muse look like the bigger tool. In one sense it is. Muse reaches further into your mail, calendar and messages, and it can take actions there. Lazur reaches less far. It helps with the task you are doing yourself, in the app you already have open.
@@ -320,7 +320,7 @@ Three questions cover most privacy decisions for any AI assistant. Where does th
 
 ## Pricing and usage limits
 
-Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs $18/month, or $15/month billed annually, and includes 250 AI actions a month. Power costs $120/month, or $96/month annually, and includes 1,000 AI actions a month. Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
+Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions a month. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions a month. Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
 
 Muse is free to start, with weekly usage limits. Meta's help page says Muse is free with a usage limit, but it does not state the free cap. When you hit the limit, you can upgrade or wait. Meta gives no schedule for the allowance to refresh.
 

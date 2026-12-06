@@ -30,8 +30,7 @@ faq:
     answer: >-
       HeyClicky has a free plan that needs no card. It includes 25 talk messages
       and 25 agent messages a month. Muse is free to start but has weekly usage
-      caps. Lazur gives new users a 7-day Pro trial with no credit card, and Pro
-      costs $18/month after that.
+      caps. Lazur gives new users a 7-day Pro trial with no credit card, and Pro costs {{pro_month}}/month after that.
   - question: Which AI companion app can see my screen?
     answer: >-
       Lazur sees your screen only while you hold ⌥ ⌘. HeyClicky sees what you
@@ -242,7 +241,7 @@ The table compares the three apps on where they live, what they can reach, what 
 
 | App | Where it lives | What it can reach | Price or access | Platform or availability |
 |---|---|---|---|---|
-| Lazur | Notch on your MacBook | Your screen, while you hold ⌥ ⌘ | 7-day Pro trial, then Pro from $18/month | macOS, Apple silicon and Intel |
+| Lazur | Notch on your MacBook | Your screen, while you hold ⌥ ⌘ | 7-day Pro trial, then Pro from {{pro_month}}/month | macOS, Apple silicon and Intel |
 | HeyClicky | Hotkey on a Mac or Windows PC | What you see after you press the hotkey | Free plan, Pro $20/month, Max $100/month | macOS Sonoma 14.2 or later, Windows 10 or later |
 | Muse for Mac | Mac app from Meta | Files and apps you approve | Free to start, weekly usage caps | Mac app, US only at launch |
 
@@ -326,7 +325,7 @@ Everyday requests work by voice too. You can set timers, add Apple Reminders and
 
 On privacy, Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models. A record of what you asked and did stays on your Mac.
 
-The trial is 7 days of Pro, with no credit card. It starts when you first open the app. Pro costs $18/month, or $15/month billed annually, and includes 250 AI actions. Power costs $120/month, or $96/month billed annually, and includes 1,000 AI actions. Dictation is unlimited on both plans. Check the [pricing page](/pricing) for current details, or [download Lazur](/download) for macOS to start the trial.
+The trial is 7 days of Pro, with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions. Dictation is unlimited on both plans. Check the [pricing page](/pricing) for current details, or [download Lazur](/download) for macOS to start the trial.
 
 ## A one-week test before you choose
 

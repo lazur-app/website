@@ -47,9 +47,9 @@ New users get a short tour in the notch: check the mic, ask with the two-key sho
 Lazur's panel grows out of the notch. Hover it for jobs and status. Settings include cursor styles (Classic, Bubble, Halo, Sparkle), shortcuts, microphone and timer sound. Updates install automatically when the Mac is idle (from version 0.1.11).
 
 ## Pricing (November 2026)
-- Free 3-day trial for every new user: about 25 AI requests and 10,000 words of dictation, no credit card; starts on first app launch.
-- Pro: $18/month, or $15/month billed annually. About 250 AI requests a month, unlimited dictation.
-- Power: $120/month, or $96/month billed annually. About 1,500 AI requests a month, unlimited dictation.
+- Free {{trial}} trial for every new user: about 50 AI requests and 10,000 words of dictation, no credit card; starts on first app launch.
+- Pro: {{pro_month}}/month, or {{pro_year}}/year ({{annual_deal}}). In India: {{pro_month_inr}}/month or {{pro_year_inr}}/year. About 250 AI requests a month, unlimited dictation.
+- Power: {{power_month}}/month, or {{power_year}}/year ({{annual_deal}}). In India: {{power_month_inr}}/month or {{power_year_inr}}/year. About 1,000 AI requests a month, unlimited dictation.
 - AI usage is shown in the app as a percentage of the monthly allowance (with the reset date). Simple questions use little; long whiteboard lessons and background jobs use more, so request counts are typical, not exact. Dictation is not counted.
 - Students can contact Lazur for a student offer.
 
@@ -76,7 +76,7 @@ Lazur's panel grows out of the notch. Hover it for jobs and status. Settings inc
 - What is Lazur? An AI companion for Mac that lives at the notch or by your cursor: it sees your screen when you ask, talks back, points at things, gets things done and types for you.
 - Is it always listening? No. Only while you hold ⌥ ⌘ (ask) or fn (dictate).
 - Does it work in every app? Yes, on top of any Mac app, including web apps.
-- How much is it? A free 3-day trial (about 25 AI requests, 10,000 words), then Pro at $18/month or Power at $120/month.
+- How much is it? A free {{trial}} trial (about 50 AI requests, 10,000 words), then Pro at {{pro_month}}/month or Power at {{power_month}}/month ({{pro_month_inr}} and {{power_month_inr}} in India).
 - Does it update itself? Yes, from version 0.1.11.
 - Does Lazur remember things? Yes, from version 0.1.12: past sessions on your Mac, which you can search, pause or erase.
 

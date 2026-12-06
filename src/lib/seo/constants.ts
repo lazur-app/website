@@ -1,3 +1,4 @@
+import { PRICING_TOKENS } from "@/lib/pricingPlans";
 export const SITE_URL = "https://www.lazur.app";
 
 export const SITE_NAME = "Lazur";
@@ -25,7 +26,7 @@ const SHARE_ALT: Record<SharePage, string> = {
   home: "Lazur: your AI companion, right by your cursor. The Lazur wordmark as a jigsaw with Vaidik, Veer and Ayush sitting on it.",
   team: "The three of us behind Lazur: photos of Vaidik, Veer and Ayush.",
   download: "Get Lazur on your Mac: one download, free 7-day Pro trial, no card.",
-  pricing: "Lazur pricing: 7 days free, then $12 a month for Pro.",
+  pricing: `Lazur pricing: ${PRICING_TOKENS.trial_days} days free, then ${PRICING_TOKENS.pro_month} a month for Pro.`,
 };
 
 /** The Open Graph and X images for a page, ready to drop into `openGraph.images` / `twitter.images`. */

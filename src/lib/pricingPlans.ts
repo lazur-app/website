@@ -227,3 +227,50 @@ export const POWER_PRICE_NOTE_IN = "Power ₹1,999/mo · 60× more usage than fr
 
 export const FAIR_USE_FOOTNOTE =
   "* Marketed as unlimited with fair-usage limits enforced per plan.";
+
+/* ---------------------------------------------------------------------------------------------
+ * One source for every price and trial mention on the site.
+ *
+ * Change a price here (and on the Polar products, and backend app/billing/price_catalog.py) and
+ * every page picks it up on the next deploy: pricing cards read WEBSITE_PLANS, and written content
+ * (blog, SEO pages, llms.txt, llms-full.txt) uses {{tokens}} that fillPricing() replaces when the
+ * file is loaded. Write {{pro_month}} instead of "$12" in content, never the number.
+ * ------------------------------------------------------------------------------------------- */
+
+function regional(id: "pro" | "power") {
+  const plan = WEBSITE_PLANS.find((p) => p.id === id)!;
+  return { usd: plan.international!, inr: plan.india! };
+}
+
+function usd(n: number): string {
+  return Number.isInteger(n) ? `$${n.toLocaleString("en-US")}` : `$${n.toFixed(2)}`;
+}
+
+function inr(n: number): string {
+  return `₹${n.toLocaleString("en-IN")}`;
+}
+
+const PRO = regional("pro");
+const POWER = regional("power");
+
+/** {{token}} → text. Keep values free of quotes and backslashes (they land inside JSON strings). */
+export const PRICING_TOKENS: Record<string, string> = {
+  trial_days: String(TRIAL_DAYS),
+  trial: `${TRIAL_DAYS}-day`,
+  pro_month: usd(PRO.usd.monthly),
+  pro_year: usd(PRO.usd.annual),
+  pro_year_per_month: usd(PRO.usd.annual / 12),
+  power_month: usd(POWER.usd.monthly),
+  power_year: usd(POWER.usd.annual),
+  power_year_per_month: usd(POWER.usd.annual / 12),
+  pro_month_inr: inr(PRO.inr.monthly),
+  pro_year_inr: inr(PRO.inr.annual),
+  power_month_inr: inr(POWER.inr.monthly),
+  power_year_inr: inr(POWER.inr.annual),
+  annual_deal: annualSavingsLabel(PRO.usd.monthly, PRO.usd.annual) ?? "a lower yearly price",
+};
+
+/** Replace {{token}}s in content. Unknown tokens are left as they are, so a typo shows up. */
+export function fillPricing(text: string): string {
+  return text.replace(/\{\{\s*([a-z_]+)\s*\}\}/g, (whole, key: string) => PRICING_TOKENS[key] ?? whole);
+}

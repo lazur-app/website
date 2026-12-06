@@ -30,8 +30,7 @@ import {
   FAIR_USE_FOOTNOTE,
   maxAnnualSavings,
   WEBSITE_PLANS,
-  type BillingInterval,
-} from "@/lib/pricingPlans";
+  type BillingInterval, PRICING_TOKENS } from "@/lib/pricingPlans";
 
 function toBillingInterval(interval: BillingInterval): "month" | "year" {
   return interval === "annual" ? "year" : "month";
@@ -57,7 +56,7 @@ const PROOF_QUOTE = "it's one of those tools that quietly becomes part of your d
 const PRICING_FAQ = [
   {
     q: "What happens after the 7 days?",
-    a: "The trial ends and Lazur tells you so and shows how to subscribe. To keep using it, pick Pro ($12/month, ₹599 in India) or Power ($39/month, ₹1,999 in India). Paying for a year gets you 2 months free. There's no card on file during the trial, so nothing is charged unless you choose a plan.",
+    a: `The trial ends and Lazur tells you so and shows how to subscribe. To keep using it, pick Pro (${PRICING_TOKENS.pro_month}/month, ${PRICING_TOKENS.pro_month_inr} in India) or Power (${PRICING_TOKENS.power_month}/month, ${PRICING_TOKENS.power_month_inr} in India). Paying for a year gets you ${PRICING_TOKENS.annual_deal}. There's no card on file during the trial, so nothing is charged unless you choose a plan.`,
   },
   {
     q: "Do I need a credit card to try it?",

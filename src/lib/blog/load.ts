@@ -1,4 +1,5 @@
 import "server-only";
+import { fillPricing } from "@/lib/pricingPlans";
 
 import fs from "fs";
 import path from "path";
@@ -128,7 +129,7 @@ export function loadAllPosts(): BlogPost[] {
 
   cache = files
     .map((file) =>
-      parsePost(file, fs.readFileSync(path.join(dir, file), "utf8")),
+      parsePost(file, fillPricing(fs.readFileSync(path.join(dir, file), "utf8"))),
     )
     .sort(
       (a, b) =>

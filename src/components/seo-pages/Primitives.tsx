@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PRICING_TOKENS } from "@/lib/pricingPlans";
 import type { ReactNode } from "react";
 import { AlertTriangle, ArrowRight, CalendarDays, Info, Lightbulb, Zap } from "lucide-react";
 import { Sticker } from "@/components/landing/Sticker";
@@ -224,7 +225,7 @@ export function CtaBand({
       </div>
       <p className="relative mt-6 text-[13px] text-white/75">{CTA_REDUCERS}</p>
       <p className="seo-cta__small">
-        Pro $12/month after the trial. Power $39/month for heavy use.{" "}
+        Pro {PRICING_TOKENS.pro_month}/month after the trial. Power {PRICING_TOKENS.power_month}/month for heavy use.{" "}
         <Link href={MEETING_URL} className="underline underline-offset-2 hover:text-white">
           Book a call
         </Link>
@@ -263,8 +264,8 @@ export function RailCta({ source }: { source?: string }) {
       </Link>
       <p className="seo-railcard__fine">Free 7-day Pro trial, no credit card.</p>
       <div className="seo-railcard__links">
-        <Link href="/pricing#pro">Pro $12/mo</Link>
-        <Link href="/pricing#power">Power $39/mo</Link>
+        <Link href="/pricing#pro">Pro {PRICING_TOKENS.pro_month}/mo</Link>
+        <Link href="/pricing#power">Power {PRICING_TOKENS.power_month}/mo</Link>
         <Link href={MEETING_URL}>
           <CalendarDays size={13} aria-hidden /> Book a call
         </Link>

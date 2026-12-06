@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "What Lazur sends, to whom, and why: your voice, your screen when you ask, account data, and your choices.",
 };
 
-const UPDATED = "December 4, 2026";
+const UPDATED = "December 7, 2026";
 const CONTACT = "hello@lazur.app";
 
 function List({ items }: { items: ReactNode[] }) {
@@ -134,23 +134,30 @@ export default function PrivacyPage() {
                   <>
                     <strong className="text-[var(--foreground)]">Dictation.</strong>{" "}
                     While you hold the dictation shortcut, your audio is sent to
-                    our speech-to-text providers (Groq and OpenAI) to be
-                    transcribed, and the text is tidied up by a language model
-                    from the same providers. Lazur does not store the audio.
+                    our speech-to-text provider (Groq, or Sarvam when you pick
+                    Hinglish) to be transcribed. The text is then tidied up by a
+                    language model (Groq, with Anthropic&apos;s Claude and OpenAI
+                    as backups if it is slow or down). Lazur does not store the
+                    audio.
                   </>,
                   <>
                     <strong className="text-[var(--foreground)]">Asking Lazur.</strong>{" "}
-                    While you hold the command shortcut, your voice, one
-                    screenshot of your screen at that moment, any text you have
-                    selected, the name of the app in front, and your local time
-                    are sent to Google&apos;s Gemini to understand and answer you.
-                    Lazur does not store the screenshot or the audio.
+                    When you hold the command shortcut (or type into the ask box
+                    in the notch), Lazur sends one screenshot of your screen at
+                    that moment, any text you have selected, the name of the app
+                    in front and your local time, along with what you asked. A
+                    spoken ask is turned into text by our speech-to-text provider
+                    (Sarvam); a typed ask skips that step. Anthropic&apos;s Claude
+                    reads it and writes the answer, which Google&apos;s
+                    text-to-speech reads out loud. Lazur does not store the
+                    screenshot or the audio.
                   </>,
                   <>
                     <strong className="text-[var(--foreground)]">Background jobs and Lazur for Chrome.</strong>{" "}
                     When you ask for a job such as research or reading a feed,
                     the text of the web pages the job opens (in its own tabs) is
-                    sent to Gemini to do the work. See section 7.
+                    sent to our AI providers (Anthropic&apos;s Claude or
+                    Google&apos;s Gemini) to do the work. See section 7.
                   </>,
                   <>
                     <strong className="text-[var(--foreground)]">Memory and saved files.</strong>{" "}
@@ -158,7 +165,8 @@ export default function PrivacyPage() {
                     files searchable, the text of a finished session (what you
                     asked Lazur, what it said and what it did) or the start of
                     a saved file&apos;s text is sent through our servers to
-                    Gemini. We don&apos;t keep it; the note goes back to your Mac.
+                    Anthropic&apos;s Claude. We don&apos;t keep it; the note goes
+                    back to your Mac.
                     A saved file itself is only sent anywhere when you ask about
                     it, or when you ask a job to attach it to a web form (it is
                     then uploaded to that website).
@@ -170,11 +178,36 @@ export default function PrivacyPage() {
                     app&apos;s own page and the connection is kept by our
                     integrations provider, Composio, linked to your Lazur
                     account. Lazur only uses it when you ask for something
-                    there; what it reads is sent to Gemini to answer you and is
-                    not stored by Lazur. Lazur asks before sending, posting,
+                    there; what it reads is sent to our AI providers to answer
+                    you and is not stored by Lazur. Lazur asks before sending, posting,
                     changing or deleting anything. We record which app and
                     action were used and whether it worked, never the content.
                     Disconnect any app anytime in Lazur&apos;s Apps tab.
+                  </>,
+                  <>
+                    <strong className="text-[var(--foreground)]">Today&apos;s ideas.</strong>{" "}
+                    To suggest a few jobs Lazur could do for you, the app sends a
+                    short summary of your recent days (the one-line memory notes,
+                    top topics, which apps you connected, jobs Lazur already ran
+                    and ideas you turned down) to Anthropic&apos;s Claude. Nothing
+                    is stored on our servers; the ideas go back to your Mac for
+                    the day.
+                  </>,
+                  <>
+                    <strong className="text-[var(--foreground)]">App opens, before you sign in.</strong>{" "}
+                    On first launch the app makes a random install ID. It sends
+                    that ID, the app version and the day when the app opens
+                    (once a day at most) so we can count how many downloads get
+                    opened. We don&apos;t store your IP address, a hardware ID,
+                    your name or your email with it. When you sign in, the
+                    install is linked to your account.
+                  </>,
+                  <>
+                    <strong className="text-[var(--foreground)]">Prices in your currency.</strong>{" "}
+                    To show prices and open checkout in the right currency (INR
+                    in India, US dollars elsewhere), our website and app look up
+                    your country from your connection through Cloudflare. We use
+                    the country only for that and don&apos;t store it.
                   </>,
                   <>
                     <strong className="text-[var(--foreground)]">Actions on your Mac.</strong>{" "}
@@ -253,10 +286,13 @@ export default function PrivacyPage() {
                 items={[
                   <>
                     <strong className="text-[var(--foreground)]">Service
-                    providers</strong> that help us run Lazur: Google (Gemini, for
-                    answering you and background jobs), Groq and OpenAI
-                    (speech-to-text and text clean-up), Polar (payments), and our
-                    hosting, database and analytics providers. They process
+                    providers</strong> that help us run Lazur: Anthropic (Claude,
+                    for answering you, memory notes, ideas and background jobs),
+                    Google (Gemini for background jobs, and text-to-speech), Groq,
+                    Sarvam and OpenAI (speech-to-text and text clean-up), Composio
+                    (connected apps), Polar (payments, as merchant of record),
+                    Google Cloud and Supabase (hosting and database), Cloudflare
+                    (network and security) and our analytics providers. They process
                     information only to provide their service to us, under
                     their business terms.
                   </>,
@@ -288,6 +324,16 @@ export default function PrivacyPage() {
                 When you ask Lazur for a task that needs the web, its agents can
                 use Chrome through the Lazur for Chrome extension:
               </p>
+              <p className="mt-2">
+                The extension asks Chrome for these permissions, each for one
+                reason: access to web pages (so an agent can read and act in the
+                tabs it opens), tab groups (to keep its tabs in a
+                &ldquo;Lazur&rdquo; group), scripting and the debugger (to click,
+                type and scroll inside its own tabs), downloads (to save a
+                report or file you asked for), and storage and alarms (to keep
+                its settings and stay connected to the app). It is only active
+                while the Lazur app is running on your Mac.
+              </p>
               <List
                 items={[
                   "Agents open their own tabs (in a \"Lazur\" tab group, marked [Lazur]) and only read, scroll, click or type in those tabs, to do what you asked.",
@@ -297,7 +343,8 @@ export default function PrivacyPage() {
                   "The extension talks only to the Lazur app on your own Mac (localhost). Text from the pages an agent reads is sent to our servers and our AI provider only to carry out your request.",
                   "If you ask about a tab you have open, the agent can read the titles and addresses of your open tabs. It does not read your browsing history.",
                   "Reports and files agents make are saved on your Mac in your agent folder (Documents/Lazur by default). Recent jobs are listed in the app on your Mac.",
-                  "Page content is not sold, not used for advertising, and not used to train AI models.",
+                  "It does not collect your browsing history, track the sites you visit or run on your own tabs unless you ask about one.",
+                  "Page content is not sold, not used for advertising, and not used to train AI models. Our AI providers process it under their business API terms.",
                 ]}
               />
               <p className="mt-3">
@@ -311,7 +358,7 @@ export default function PrivacyPage() {
         {
           title: "8. Analytics",
           content:
-            "We use product analytics (PostHog) to understand how Lazur is used and where it falls short: for example that a dictation finished, how many words it had, which kind of action a command used, or that a background job failed. These events are tied to your account but never contain what you said, typed or saw on screen, and are sent from our servers without your IP address. On our website we also use Google Analytics, DataFast and PostHog to measure visits, clicks and downloads and to improve the site. On the website only, PostHog may record how you move through our pages (clicks, scrolling and page changes) as session replays and heatmaps; anything you type into a form is masked and never recorded. The Lazur app does not record your screen or sessions for analytics, and we never sell analytics data.",
+            "We use product analytics (PostHog) to understand how Lazur is used and where it falls short: for example that a dictation finished, how many words it had, which kind of action a command used, or that a background job failed. These events are tied to your account (or, before you sign in, to the random install ID described in section 3) but never contain what you said, typed or saw on screen, and are sent from our servers without your IP address. On our website we also use Google Analytics, DataFast and PostHog to measure visits, clicks and downloads and to improve the site. On the website only, PostHog may record how you move through our pages (clicks, scrolling and page changes) as session replays and heatmaps; anything you type into a form is masked and never recorded. The Lazur app does not record your screen or sessions for analytics, and we never sell analytics data.",
         },
         {
           title: "9. Data security",

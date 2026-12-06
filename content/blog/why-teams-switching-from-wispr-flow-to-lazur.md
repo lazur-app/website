@@ -12,7 +12,7 @@ tldr:
     assistant with dictation included, so check your platforms first.
   - >-
     List prices: Wispr Flow Pro is $12 per month billed annually. Lazur Pro is
-    $15 per month billed annually, and it adds help with what is on your screen.
+    {{pro_year_per_month}} per month billed annually, and it adds help with what is on your screen.
   - >-
     Keep both apps for one week, time ten real messages in each, then cancel the
     one that costs you more time.
@@ -25,9 +25,9 @@ faq:
       the assistant side too.
   - question: Does Lazur cost more than Wispr Flow?
     answer: >-
-      On list prices, yes. Wispr Flow Pro is $15 per user per month billed
-      monthly, or $12 billed annually. Lazur Pro is $18 per month billed
-      monthly, or $15 billed annually, with 250 AI actions. Check both pricing
+      On list prices, no. Wispr Flow Pro is $15 per user per month billed
+      monthly, or $12 billed annually. Lazur Pro is {{pro_month}} per month billed
+      monthly, or {{pro_year}} a year, with 250 AI actions. Check both pricing
       pages before you buy, because prices change.
   - question: Will I lose my Wispr Flow data if I switch?
     answer: >-
@@ -67,7 +67,7 @@ stats:
     label: per user per month for Wispr Flow Pro when billed annually
     sourceUrl: 'https://wisprflow.ai/pricing'
     sourceTitle: Wispr Flow pricing
-  - value: $15
+  - value: '{{pro_year_per_month}}'
     label: 'per month for Lazur Pro when billed annually, with 250 AI actions'
     sourceUrl: 'https://www.lazur.app/pricing'
     sourceTitle: Lazur pricing
@@ -276,8 +276,8 @@ The table covers the points that should drive the decision. Prices are list pric
 |---|---|---|
 | Platforms | Mac, Windows, iOS, Android | macOS, Apple silicon and Intel |
 | Main job | Dictation in the apps you type in | Dictation plus voice help that sees your screen |
-| Pro price, billed monthly | $15 per user per month | $18 per month |
-| Pro price, billed annually | $12 per user per month | $15 per month |
+| Pro price, billed monthly | $15 per user per month | {{pro_month}} per month |
+| Pro price, billed annually | $12 per user per month | {{pro_year_per_month}} per month |
 | Usage limits on paid plans | No limits, per its pricing page | 250 AI actions, dictation unlimited |
 | Free start | Free plan, weekly word limit not published | 7-day Pro trial, no credit card |
 | Team plans | Growth plans, self-serve | None listed on the pricing page I checked |
@@ -296,7 +296,7 @@ If you are also weighing Superwhisper, the [Superwhisper vs Wispr Flow compariso
 
 ## What the switch costs each month
 
-Compare monthly list prices, then decide whether you will use the extra job. Wispr Flow Pro costs $15 per user per month when billed monthly, or $12 per user per month when billed annually. Lazur Pro costs $18 per month when billed monthly, or $15 per month when billed annually, with 250 AI actions.
+Compare monthly list prices, then decide whether you will use the extra job. Wispr Flow Pro costs $15 per user per month when billed monthly, or $12 per user per month when billed annually. Lazur Pro costs {{pro_month}} per month when billed monthly, or {{pro_year}} a year, with 250 AI actions.
 
 On both billing options, Lazur is the higher list price. Whether that gap is worth it depends on how often you ask for help. Count how many times last week you needed help finding a setting, a menu item, or a button. If the count is close to zero, the cheaper plan is the better fit.
 

@@ -312,7 +312,7 @@ If a vendor answers with a marketing phrase instead of a yes or no, treat that a
 
 ## Where Lazur fits
 
-Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Snippets, a personal dictionary, and clipboard slots are included, and dictation is unlimited on both plans. Pro is $18 a month, or $15 a month billed annually. Power is $120 a month, or $96 a month billed annually. See [pricing](/pricing) for the current details.
+Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Snippets, a personal dictionary, and clipboard slots are included, and dictation is unlimited on both plans. Pro is {{pro_month}} a month, or {{pro_year}} a year. Power is {{power_month}} a month, or {{power_year}} a year. See [pricing](/pricing) for the current details.
 
 Lazur listens and looks at your screen only while you hold the shortcut. When you hold ⌥ ⌘ to ask about something on screen, Lazur sends the audio and a screenshot to AI providers so it can answer. Lazur states that these are not stored, and that content is never used to train AI models. Lazur guides, points, answers out loud, and types text. It does not click buttons or operate other apps for you.
 

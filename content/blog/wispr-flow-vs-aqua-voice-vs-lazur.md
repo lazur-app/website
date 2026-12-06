@@ -12,7 +12,7 @@ tldr:
     that also dictates.
   - >-
     Entry paid plans on annual billing: Aqua Voice Pro $120 a year, Wispr Flow
-    Pro $144 a year, Lazur Pro $180 a year.
+    Pro $144 a year, Lazur Pro {{pro_year}} a year.
   - >-
     Windows and iPhone users should look at Wispr Flow or Aqua Voice. Lazur runs
     on Mac only, and Windows is planned, not available.
@@ -237,9 +237,9 @@ Wispr Flow Pro costs $15 per user per month on monthly billing. On annual billin
 
 Aqua Voice Pro costs $12 per month monthly, or $10 per month annual. On annual billing, that is $120 a year. Max is $24 monthly or $19 annual. Business is $24 per seat monthly or $19 per seat annual, with a two-seat minimum. Aqua also offers a 70% student discount on Pro and Max with a school email. Pro then costs $3.60 monthly or $3 annual, and Max costs $7.20 monthly or $5.70 annual.
 
-Lazur Pro costs $18 per month, or $15 per month billed annually, which is $180 a year. It includes 250 AI actions and unlimited dictation. Power costs $120 per month, or $96 per month billed annually. It includes 1,000 AI actions and unlimited dictation.
+Lazur Pro costs {{pro_month}} per month, or {{pro_year}} a year. It includes 250 AI actions and unlimited dictation. Power costs {{power_month}} per month, or {{power_year}} a year. It includes 1,000 AI actions and unlimited dictation.
 
-Here is a simple check. Take the entry paid tier of each on annual billing for one year. The totals are $144 for Wispr Flow Pro, $120 for Aqua Voice Pro and $180 for Lazur Pro. Lazur's price also covers the assistant side. If you only dictate, the extra $60 a year over Aqua is hard to justify. If you also ask questions and get tasks done, it may not be.
+Here is a simple check. Take the entry paid tier of each on annual billing for one year. The totals are $144 for Wispr Flow Pro, $120 for Aqua Voice Pro and {{pro_year}} for Lazur Pro. Lazur's price also covers the assistant side: asking questions about your screen and getting tasks done. If you only dictate, any of the three will do; if you also want the assistant, Lazur gives you both for about the same price.
 
 Be careful with third-party roundups. Several list different numbers, and some list older prices. Aqua's pricing page does not show an effective date for its prices. Trust the vendor page, and note the date you checked it.
 
@@ -295,7 +295,7 @@ The Wispr Flow and Aqua Voice sources in this comparison cover price and platfor
 
 Pick by the job you do every day, not by the feature list.
 
-- You want fast dictation on a Mac at the lowest annual price. Aqua Voice Pro is the lowest of the three entry prices at $120 a year on annual billing. Test its 1,000-word free plan first.
+- You want fast dictation on a Mac at the lowest annual price. Aqua Voice Pro and Lazur Pro share the lowest entry price of the three on annual billing, around $120 a year. Test its 1,000-word free plan first.
 - You work on Windows, or you type on an iPhone too. Choose Wispr Flow or Aqua Voice. Lazur does not run on those yet.
 - You dictate, and you also ask what a button does or want a reminder set. Lazur covers both in one tool.
 - You dictate long drafts in one sitting. Check the 20-minute desktop stop on Wispr Flow's free plan before you decide.
@@ -328,6 +328,6 @@ Lazur is the odd one out here, and that is the point. It is a Mac voice assistan
 
 Choose Lazur if you want one voice tool that does more than type. Skip it if you need Windows or iPhone this year. It runs on Mac only, and Windows is planned, not available.
 
-The 7-day trial needs no card, and it starts when you first open the app. Pro is $18 per month, or $15 per month billed annually. Power is $120 per month, or $96 per month billed annually. Check the [pricing page](/pricing) for the current options, then [download Lazur](/download) to try it on your Mac.
+The 7-day trial needs no card, and it starts when you first open the app. Pro is {{pro_month}} per month, or {{pro_year}} a year. Power is {{power_month}} per month, or {{power_year}} a year. Check the [pricing page](/pricing) for the current options, then [download Lazur](/download) to try it on your Mac.
 
 If Lazur and Wispr Flow are your only two options, read [Lazur vs Wispr Flow on Mac](/compare/lazur-vs-wispr-flow). If Aqua Voice is the one you are weighing, read [Aqua Voice vs Lazur on Mac](/blog/aqua-voice-vs-lazur).

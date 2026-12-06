@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRef } from "react";
 import { Check } from "lucide-react";
 import { Sticker } from "@/components/landing/Sticker";
-import { TRIAL_LABEL, WEBSITE_PLANS, formatAmount, type WebsitePlan } from "@/lib/pricingPlans";
+import { TRIAL_LABEL, WEBSITE_PLANS, formatAmount, type WebsitePlan, PRICING_TOKENS } from "@/lib/pricingPlans";
 import { useTrackInView } from "@/hooks/useTrackInView";
 import { useIsWindowsVisitor, WINDOWS_WAITLIST_LABEL } from "@/hooks/useIsWindowsVisitor";
 import { track } from "@/lib/productAnalytics";
@@ -123,7 +123,7 @@ export function LandingPricingSection() {
         <div ref={ref} data-guide-section="pricing" className="mx-auto max-w-6xl">
           <div className="text-center">
             <h2 className="font-display text-[clamp(2.3rem,4.6vw,4rem)] font-medium lowercase leading-[1] tracking-[-0.04em] text-[var(--foreground)]">
-              {TRIAL_LABEL}. then <span className="font-[family-name:var(--font-garamond)] text-[1.12em] font-normal italic tracking-[-0.02em]">$12</span> a month.
+              {TRIAL_LABEL}. then <span className="font-[family-name:var(--font-garamond)] text-[1.12em] font-normal italic tracking-[-0.02em]">{PRICING_TOKENS.pro_month}</span> a month.
             </h2>
             <p className="mt-5 text-[17px] lowercase text-[var(--foreground-muted)]">three simple plans. no credit card to download. cancel anytime.</p>
           </div>

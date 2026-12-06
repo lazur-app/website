@@ -17,6 +17,7 @@
  * EMAIL_SAMPLES so it shows on /lab/emails.
  */
 import { button, email, esc, facts, finePrint, heading, link, note, plainEmail, text, ticket } from "./system";
+import { PRICING_TOKENS } from "@/lib/pricingPlans";
 
 /** Who an email is from. `via`: "resend" is the Lazur address, "mailbox" a person's own address (also sent through Resend, replies go to them). */
 export type Sender = { name: string; address: string; via: "resend" | "mailbox" };
@@ -242,7 +243,7 @@ export function trialEnding(p: Personal & { hoursLeft: number; wordsDictated?: n
     hey(p.name),
     `${me.lower} from lazur. just a heads up that your free trial ends ${when}.`,
     ...words,
-    `if it's been useful, pro is $12 a month and you can keep going ${link("from here", `${SITE}/pricing`)}. if it hasn't, you don't need to do anything. you won't be charged.`,
+    `if it's been useful, pro is ${PRICING_TOKENS.pro_month} a month and you can keep going ${link("from here", `${SITE}/pricing`)}. if it hasn't, you don't need to do anything. you won't be charged.`,
     "either way i'd really like to know what you thought. one line is plenty, just reply.",
   ];
   return {
@@ -250,7 +251,7 @@ export function trialEnding(p: Personal & { hoursLeft: number; wordsDictated?: n
     subject: `your trial ends ${when}`,
     preheader,
     html: plainEmail({ preheader, sticker: "smiley", paragraphs, signature: me.signature }),
-    text: `${hey(p.name)}\n\n${me.lower} from lazur. just a heads up that your free trial ends ${when}.\n\nif it's been useful, pro is $12 a month: ${SITE}/pricing\nif not, do nothing, you won't be charged.\n\nwhat did you think? one line is plenty, just reply.\n\n${me.lower}`,
+    text: `${hey(p.name)}\n\n${me.lower} from lazur. just a heads up that your free trial ends ${when}.\n\nif it's been useful, pro is ${PRICING_TOKENS.pro_month} a month: ${SITE}/pricing\nif not, do nothing, you won't be charged.\n\nwhat did you think? one line is plenty, just reply.\n\n${me.lower}`,
   };
 }
 
@@ -351,8 +352,8 @@ export const EMAIL_SAMPLES: { id: string; name: string; when: string; build: () 
   { id: "welcome-windows", name: "Welcome (Windows app)", when: "Right after someone makes an account from the Windows app.", build: () => welcome({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", platform: "windows" }) },
   { id: "nudge", name: "Not opened yet", when: "24 hours after making an account, if the app was never opened.", build: () => notOpenedYet({ to: "sam@example.com", name: "Sam Carter", from: "aayush" }) },
   { id: "trial", name: "Trial ending", when: "A day before the 7-day trial ends.", build: () => trialEnding({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", hoursLeft: 20, wordsDictated: 4380 }) },
-  { id: "receipt", name: "Receipt", when: "A payment goes through.", build: () => receipt({ name: "Sam Carter", plan: "Pro", amount: "$18.00", date: "Nov 22, 2026", nextDate: "Dec 22, 2026", invoiceUrl: `${SITE}/billing` }) },
-  { id: "failed", name: "Payment failed", when: "A card is declined.", build: () => paymentFailed({ name: "Sam Carter", plan: "Pro", amount: "$18.00", retryDate: "Nov 25" }) },
+  { id: "receipt", name: "Receipt", when: "A payment goes through.", build: () => receipt({ name: "Sam Carter", plan: "Pro", amount: "$12.00", date: "Nov 22, 2026", nextDate: "Dec 22, 2026", invoiceUrl: `${SITE}/billing` }) },
+  { id: "failed", name: "Payment failed", when: "A card is declined.", build: () => paymentFailed({ name: "Sam Carter", plan: "Pro", amount: "$12.00", retryDate: "Nov 25" }) },
   { id: "windows", name: "Windows waitlist", when: "Someone asks to hear about the Windows app.", build: () => windowsWaitlist({ to: "sam@example.com", name: "Sam Carter", from: "aayush" }) },
   { id: "maclink", name: "Mac download link", when: "Someone on a phone or PC asks for the Mac link by email.", build: () => macLink({ to: "sam@example.com", from: "veer" }) },
   { id: "list", name: "On the list", when: "Someone joins the early-access list on the website.", build: () => onTheList({ to: "sam@example.com", from: "vaidik" }) },

@@ -1,4 +1,5 @@
 import "server-only";
+import { fillPricing } from "@/lib/pricingPlans";
 
 import fs from "fs";
 import path from "path";
@@ -40,7 +41,7 @@ function readType<T extends SeoPage>(type: SeoPageType): T[] {
     .readdirSync(dir)
     .filter((file) => file.endsWith(".json") && !file.startsWith("_"))
     .map((file) => {
-      const raw = JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")) as SeoPage;
+      const raw = JSON.parse(fillPricing(fs.readFileSync(path.join(dir, file), "utf8"))) as SeoPage;
       return { ...raw, type } as SeoPage;
     })
     .sort(

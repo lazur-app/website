@@ -31,7 +31,7 @@ faq:
   - question: How much does Aqua Voice cost compared with Lazur?
     answer: >-
       Aqua Pro is $12/month, or $10/month billed annually, with unlimited words.
-      Lazur Pro is $18/month, or $15/month billed annually, with 250 AI actions
+      Lazur Pro is {{pro_month}}/month, or {{pro_year}} a year, with 250 AI actions
       a month. Dictation is unlimited on both Lazur plans. Check each pricing
       page before you buy.
   - question: Is Aqua Voice more accurate than Lazur?
@@ -56,7 +56,7 @@ stats:
     label: Aqua Voice Pro billed monthly. $10/month when billed annually.
     sourceUrl: 'https://aquavoice.com/pricing'
     sourceTitle: Aqua Voice Pricing
-  - value: $18/month
+  - value: '{{pro_month}}/month'
     label: 'Lazur Pro billed monthly, with 250 AI actions a month.'
     sourceUrl: 'https://www.lazur.app/pricing'
     sourceTitle: Lazur Pricing
@@ -241,7 +241,7 @@ The table shows where the two products start to differ. Read it as a list of har
 | Platforms | Mac, Windows, iPhone, Android | macOS on Apple silicon and Intel. Windows is planned, not available |
 | Sees your screen | Deep Context is listed on the free plan | Yes, while you hold ⌥ ⌘ |
 | Free option | Free plan, 1,000 words, no credit card | 7-day Pro trial, no credit card |
-| Entry paid plan | Pro, $12/month or $10/month billed annually | Pro, $18/month or $15/month billed annually |
+| Entry paid plan | Pro, $12/month or $10/month billed annually | Pro, {{pro_month}}/month or {{pro_year}} a year |
 | Usage limit | Unlimited words on Pro | Dictation unlimited on fair usage. 250 AI actions a month on Pro |
 
 Need Windows this month? Lazur is out. Need the tool to point at a button? Aqua is out. Everything else is a tradeoff.
@@ -275,12 +275,12 @@ Aqua's own comparison page lists Pro at $8/month billed annually. Its pricing pa
 **Lazur**
 
 - Trial: 3 days of full Pro. No card. The clock starts when you first open the app.
-- Pro: $18/month, or $15/month billed annually. 250 AI actions a month.
-- Power: $120/month, or $96/month billed annually. 1,000 AI actions a month.
+- Pro {{pro_month}}/month, or {{pro_year}} a year. 250 AI actions a month.
+- Power {{power_month}}/month, or {{power_year}} a year. 1,000 AI actions a month.
 
 Dictation is unlimited on both Lazur plans, with fair-usage limits set per plan. An AI action is one thing you ask Lazur to do. Dictation does not count toward it.
 
-Put the annual prices side by side. Aqua Pro comes to $120 a year. Lazur Pro comes to $180. Aqua Max comes to $228. Lazur Power comes to $1,152. Pro against Pro, Aqua costs less. Those plans are also different products, so the gap buys you different things.
+Put the annual prices side by side. Aqua Pro comes to $120 a year. Lazur Pro comes to {{pro_year}}. Aqua Max comes to $228. Lazur Power comes to {{power_year}}. Pro against Pro, the price is about the same. Those plans are different products, so the same money buys you different things.
 
 For a baseline, Wispr Flow's pricing page lists Pro at $15/user/month, or $12/user/month billed annually. Its free plan has limited words per week, and the page gives no number.
 

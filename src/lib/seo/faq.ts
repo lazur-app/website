@@ -1,3 +1,4 @@
+import { fillPricing } from "@/lib/pricingPlans";
 export type FaqItem = {
   question: string;
   answer: string;
@@ -35,7 +36,7 @@ export const HOMEPAGE_FAQ: FaqItem[] = [
   {
     question: "How much does it cost?",
     answer:
-      "Try Pro free for 7 days with no credit card; the trial starts when you first open Lazur on your Mac. After that, Pro is $12/month (₹599 in India) with unlimited dictation, or Power is $39/month (₹1,999 in India) with 6× the AI use of Pro. AI usage shows as a percentage that resets each month. Paying for a year gets you 2 months free.",
+      fillPricing("Try Pro free for {{trial_days}} days with no credit card; the trial starts when you first open Lazur on your Mac. After that, Pro is {{pro_month}}/month ({{pro_month_inr}} in India) with unlimited dictation, or Power is {{power_month}}/month ({{power_month_inr}} in India) with 6× the AI use of Pro. AI usage shows as a percentage that resets each month. Paying for a year gets you {{annual_deal}}."),
     link: { href: "/pricing", label: "See plans" },
   },
   {

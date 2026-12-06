@@ -13,6 +13,7 @@ import {
 import { seoPath } from "@/lib/seo-pages/routes";
 import type { SeoPage } from "@/lib/seo-pages/types";
 import { SITE_URL } from "@/lib/seo/constants";
+import { fillPricing } from "@/lib/pricingPlans";
 import { toolOrigin } from "@/lib/free-tools/host";
 import { FREE_TOOLS } from "@/lib/free-tools/registry";
 import { TOOLS } from "@/lib/tools";
@@ -29,7 +30,7 @@ const section = (title: string, pages: SeoPage[]) =>
   pages.length ? `## ${title}\n\n${pages.map((p) => line(p.title, seoPath(p), p.description)).join("\n")}\n` : "";
 
 export function GET() {
-  const header = fs.readFileSync(path.join(process.cwd(), "content/llms/header.md"), "utf8").trim();
+  const header = fillPricing(fs.readFileSync(path.join(process.cwd(), "content/llms/header.md"), "utf8")).trim();
   const body = [
     header,
     section("Comparisons", [...getComparePages(), ...getAlternativesPages()]),

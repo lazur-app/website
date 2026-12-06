@@ -1,6 +1,7 @@
 "use client";
 
 import { Suspense, useCallback, useEffect, useRef, useState } from "react";
+import { usePricingRegion } from "@/hooks/usePricingRegion";
 import { useRouter, useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -173,7 +174,8 @@ function BillingContent() {
   const fromApp = searchParams.get("source") === "app";
   const preselectedPlan = searchParams.get("plan");
   const preselectStarted = useRef(false);
-  const maxSavings = maxAnnualSavings("international");
+  const { region, country } = usePricingRegion();
+  const maxSavings = maxAnnualSavings(region);
 
   useEffect(() => {
     const accessToken = searchParams.get("access_token");
@@ -233,7 +235,7 @@ function BillingContent() {
       setCheckoutPlan(planType);
       track("checkout_started", { plan: planType, interval, source: "website", location: "billing_page" });
       try {
-        const url = await createCheckoutSession(planType, interval, "US");
+        const url = await createCheckoutSession(planType, interval, country ?? undefined);
         if (url) {
           window.location.href = url;
           return;
@@ -524,7 +526,7 @@ function BillingContent() {
                 const priceDisplay = websitePlan
                   ? planPrices(
                       websitePlan,
-                      "international",
+                      region,
                       interval === "year" ? "annual" : "monthly",
                     )
                   : null;

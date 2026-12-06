@@ -224,7 +224,7 @@ export function CtaBand({
       </div>
       <p className="relative mt-6 text-[13px] text-white/75">{CTA_REDUCERS}</p>
       <p className="seo-cta__small">
-        Pro $18/month after the trial. Power $120/month for heavy use.{" "}
+        Pro $12/month after the trial. Power $39/month for heavy use.{" "}
         <Link href={MEETING_URL} className="underline underline-offset-2 hover:text-white">
           Book a call
         </Link>
@@ -263,8 +263,8 @@ export function RailCta({ source }: { source?: string }) {
       </Link>
       <p className="seo-railcard__fine">Free 7-day Pro trial, no credit card.</p>
       <div className="seo-railcard__links">
-        <Link href="/pricing#pro">Pro $18/mo</Link>
-        <Link href="/pricing#power">Power $120/mo</Link>
+        <Link href="/pricing#pro">Pro $12/mo</Link>
+        <Link href="/pricing#power">Power $39/mo</Link>
         <Link href={MEETING_URL}>
           <CalendarDays size={13} aria-hidden /> Book a call
         </Link>

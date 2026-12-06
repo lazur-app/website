@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePricingRegion } from "@/hooks/usePricingRegion";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { BillingIntervalToggle } from "@/components/pricing/BillingIntervalToggle";
@@ -13,7 +14,8 @@ import {
 
 export function PricingSnapshotSection() {
   const [interval, setInterval] = useState<BillingInterval>("monthly");
-  const maxSavings = maxAnnualSavings("international");
+  const { region } = usePricingRegion();
+  const maxSavings = maxAnnualSavings(region);
 
   return (
     <section id="pricing-snapshot" className="px-6 py-14 md:py-20">
@@ -55,7 +57,7 @@ export function PricingSnapshotSection() {
             >
               <PricingPlanCard
                 plan={plan}
-                region="international"
+                region={region}
                 interval={interval}
                 compact
                 onAction={() => {

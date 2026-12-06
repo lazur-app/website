@@ -242,7 +242,7 @@ export function trialEnding(p: Personal & { hoursLeft: number; wordsDictated?: n
     hey(p.name),
     `${me.lower} from lazur. just a heads up that your free trial ends ${when}.`,
     ...words,
-    `if it's been useful, pro is $18 a month and you can keep going ${link("from here", `${SITE}/pricing`)}. if it hasn't, you don't need to do anything. you won't be charged.`,
+    `if it's been useful, pro is $12 a month and you can keep going ${link("from here", `${SITE}/pricing`)}. if it hasn't, you don't need to do anything. you won't be charged.`,
     "either way i'd really like to know what you thought. one line is plenty, just reply.",
   ];
   return {
@@ -250,7 +250,7 @@ export function trialEnding(p: Personal & { hoursLeft: number; wordsDictated?: n
     subject: `your trial ends ${when}`,
     preheader,
     html: plainEmail({ preheader, sticker: "smiley", paragraphs, signature: me.signature }),
-    text: `${hey(p.name)}\n\n${me.lower} from lazur. just a heads up that your free trial ends ${when}.\n\nif it's been useful, pro is $18 a month: ${SITE}/pricing\nif not, do nothing, you won't be charged.\n\nwhat did you think? one line is plenty, just reply.\n\n${me.lower}`,
+    text: `${hey(p.name)}\n\n${me.lower} from lazur. just a heads up that your free trial ends ${when}.\n\nif it's been useful, pro is $12 a month: ${SITE}/pricing\nif not, do nothing, you won't be charged.\n\nwhat did you think? one line is plenty, just reply.\n\n${me.lower}`,
   };
 }
 

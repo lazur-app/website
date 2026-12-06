@@ -51,7 +51,7 @@ export const WEBSITE_PLANS: WebsitePlan[] = [
     id: "free",
     name: "Trial",
     international: { currency: "USD", monthly: 0, annual: 0 },
-    india: null,
+    india: { currency: "INR", monthly: 0, annual: 0 },
     descriptionLines: ["try Pro free for 7 days", "no credit card needed"],
     trialNote: "Starts when you first open Lazur on your Mac",
     cta: "download",
@@ -65,8 +65,8 @@ export const WEBSITE_PLANS: WebsitePlan[] = [
   {
     id: "pro",
     name: "Pro",
-    international: { currency: "USD", monthly: 18, annual: 180 },
-    india: null,
+    international: { currency: "USD", monthly: 12, annual: 120 },
+    india: { currency: "INR", monthly: 599, annual: 5990 },
     descriptionLines: ["speak all day. no word math.", "best for everyday use"],
     featured: true,
     featuredBadge: "Most popular",
@@ -82,8 +82,8 @@ export const WEBSITE_PLANS: WebsitePlan[] = [
   {
     id: "power",
     name: "Power",
-    international: { currency: "USD", monthly: 120, annual: 1152 },
-    india: null,
+    international: { currency: "USD", monthly: 39, annual: 390 },
+    india: { currency: "INR", monthly: 1999, annual: 19990 },
     descriptionLines: ["intent on tap.", "best for people who live in it"],
     planType: "power",
     cta: "checkout",
@@ -109,11 +109,20 @@ export function formatAmount(amount: number, currency: "USD" | "INR"): string {
   return Number.isInteger(amount) ? `$${amount}` : `$${amount.toFixed(2)}`;
 }
 
+/** "2 months free" when a year costs ten months (how our plans are priced). */
+export function annualSavingsLabel(monthly: number, annual: number): string | null {
+  if (monthly <= 0) return null;
+  const freeMonths = Math.round(12 - annual / monthly);
+  return freeMonths >= 1 && Math.abs(annual - monthly * (12 - freeMonths)) < 1 ? `${freeMonths} months free` : null;
+}
+
 function formatMonthlyAnnualNudge(
   monthly: number,
   annual: number,
   currency: "USD" | "INR",
 ): string {
+  const free = annualSavingsLabel(monthly, annual);
+  if (free) return `${free.charAt(0).toUpperCase()}${free.slice(1)} if billed annually`;
   const saved = monthly * 12 - annual;
   if (currency === "INR") {
     return `Save ₹${saved.toLocaleString("en-IN")} if billed annually`;
@@ -150,7 +159,7 @@ export function planPrices(
 
   if (pricing.monthly === 0) {
     return {
-      price: "$0",
+      price: pricing.currency === "INR" ? "₹0" : "$0",
       period: "for 7 days",
     };
   }
@@ -172,9 +181,9 @@ export function planPrices(
   } else {
     const savings = annualSavingsPercent(pricing.monthly, pricing.annual);
     display = {
-      price: formatAmount(pricing.annual / 12, pricing.currency),
-      period: `/ month, billed annually${gst}`,
-      savingsLabel: `Save ${savings}%`,
+      price: formatAmount(pricing.annual, pricing.currency),
+      period: `/ year${gst}`,
+      savingsLabel: annualSavingsLabel(pricing.monthly, pricing.annual) ?? `Save ${savings}%`,
     };
   }
 
@@ -207,14 +216,14 @@ export const PRICING_SNAPSHOT = WEBSITE_PLANS;
 export const TRIAL_DAYS = 7;
 export const TRIAL_LABEL = "7-day Pro trial";
 export const TRIAL_NOTE = "7 days · about 50 AI requests · 10,000 words · starts when you open the app";
-export const PRO_FROM_LABEL = "From $18/mo";
-export const PRO_FROM_LABEL_IN = "From ₹300/mo + GST";
-export const PRO_PRICE_NOTE = "Pro $18/mo · $180/yr";
-export const PRO_PRICE_NOTE_IN = "Pro ₹300/mo + GST · ₹3,000/yr + GST";
-export const POWER_FROM_LABEL = "From $120/mo";
-export const POWER_FROM_LABEL_IN = "From ₹750/mo + GST";
-export const POWER_PRICE_NOTE = "Power $120/mo · unlimited AI companion requests";
-export const POWER_PRICE_NOTE_IN = "Power ₹750/mo + GST · unlimited Intent";
+export const PRO_FROM_LABEL = "From $12/mo";
+export const PRO_FROM_LABEL_IN = "From ₹599/mo";
+export const PRO_PRICE_NOTE = "Pro $12/mo · $120/yr";
+export const PRO_PRICE_NOTE_IN = "Pro ₹599/mo · ₹5,990/yr";
+export const POWER_FROM_LABEL = "From $39/mo";
+export const POWER_FROM_LABEL_IN = "From ₹1,999/mo";
+export const POWER_PRICE_NOTE = "Power $39/mo · 60× more usage than free";
+export const POWER_PRICE_NOTE_IN = "Power ₹1,999/mo · 60× more usage than free";
 
 export const FAIR_USE_FOOTNOTE =
   "* Marketed as unlimited with fair-usage limits enforced per plan.";

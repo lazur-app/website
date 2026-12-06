@@ -35,7 +35,7 @@ export const HOMEPAGE_FAQ: FaqItem[] = [
   {
     question: "How much does it cost?",
     answer:
-      "Try Pro free for 7 days with no credit card; the trial starts when you first open Lazur on your Mac. After that, Pro is $18/month with about 250 AI requests a month and unlimited dictation, or Power is $120/month with about 1,500. AI usage shows as a percentage that resets each month. Annual billing is $15/month for Pro and $96/month for Power.",
+      "Try Pro free for 7 days with no credit card; the trial starts when you first open Lazur on your Mac. After that, Pro is $12/month (₹599 in India) with unlimited dictation, or Power is $39/month (₹1,999 in India) with 6× the AI use of Pro. AI usage shows as a percentage that resets each month. Paying for a year gets you 2 months free.",
     link: { href: "/pricing", label: "See plans" },
   },
   {

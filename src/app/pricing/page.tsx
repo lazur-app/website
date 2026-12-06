@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { usePricingRegion } from "@/hooks/usePricingRegion";
 import { motion as m } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { HandUnderline } from "@/components/buddy/HandLoop";
@@ -56,7 +57,7 @@ const PROOF_QUOTE = "it's one of those tools that quietly becomes part of your d
 const PRICING_FAQ = [
   {
     q: "What happens after the 7 days?",
-    a: "The trial ends and Lazur tells you so and shows how to subscribe. To keep using it, pick Pro ($18/month) or Power ($120/month); billed annually, that's $15 or $96 a month. There's no card on file during the trial, so nothing is charged unless you choose a plan.",
+    a: "The trial ends and Lazur tells you so and shows how to subscribe. To keep using it, pick Pro ($12/month, ₹599 in India) or Power ($39/month, ₹1,999 in India). Paying for a year gets you 2 months free. There's no card on file during the trial, so nothing is charged unless you choose a plan.",
   },
   {
     q: "Do I need a credit card to try it?",
@@ -74,7 +75,8 @@ export default function PricingPage() {
   const [error, setError] = useState<string | null>(null);
   const intentHandled = useRef(false);
   const studentOfferRef = useRef<HTMLDivElement>(null);
-  const maxSavings = maxAnnualSavings("international");
+  const { region } = usePricingRegion();
+  const maxSavings = maxAnnualSavings(region);
   useTrackInView(studentOfferRef, "section_viewed", { section: "student_offer", location: "pricing_page" });
   const faqRef = useRef<HTMLElement>(null);
   useTrackInView(faqRef, "section_viewed", { section: "pricing_faq", location: "pricing_page" });
@@ -83,7 +85,7 @@ export default function PricingPage() {
     async (planType: PlanType, billingInterval: "month" | "year") => {
       setError(null);
       setCheckoutPlan(planType);
-      const result = await redirectToCheckout(planType, billingInterval, "international");
+      const result = await redirectToCheckout(planType, billingInterval, region);
       if (!result.ok) {
         setError(result.error);
         setCheckoutPlan(null);
@@ -198,7 +200,7 @@ export default function PricingPage() {
             >
               <PricingPlanCard
                 plan={plan}
-                region="international"
+                region={region}
                 interval={interval}
                 onAction={() => void handlePlanAction(plan)}
                 actionLoading={

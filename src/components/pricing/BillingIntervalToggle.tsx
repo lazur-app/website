@@ -14,7 +14,8 @@ export function BillingIntervalToggle({
   maxSavings,
   onChange,
 }: BillingIntervalToggleProps) {
-  const savingsLabel = maxSavings > 0 ? `Save ${maxSavings}%` : null;
+  // Every plan's year costs ten months.
+  const savingsLabel = maxSavings >= 16 && maxSavings <= 17 ? "2 months free" : maxSavings > 0 ? `Save ${maxSavings}%` : null;
 
   const option = (value: BillingInterval, label: string) => {
     const on = interval === value;

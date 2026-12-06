@@ -99,7 +99,7 @@ export function pageToMarkdown(page: SeoPage): string {
   const demo = page.type === "howto" ? page.lazur : page.type === "app" ? page.demos[0] : "demo" in page ? page.demo : undefined;
   if (demo || asks.length) {
     parts.push(
-      `## With Lazur\n\nLazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ and ask; it sees your screen, answers out loud, points at buttons and walks you through apps. Hold fn to dictate. Free for 7 days, then $18/month: ${SITE_URL}/download\n\n` +
+      `## With Lazur\n\nLazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ and ask; it sees your screen, answers out loud, points at buttons and walks you through apps. Hold fn to dictate. Free for 7 days, then $12/month: ${SITE_URL}/download\n\n` +
         [demo ? `- “${demo.spoken}”: ${demo.result} (${LAZUR_CAPABILITIES[demo.capability].label})` : "", ...asks.map((a) => `- “${a.say}”: ${a.result}`)].filter(Boolean).join("\n"),
     );
   }

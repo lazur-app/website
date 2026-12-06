@@ -275,7 +275,7 @@ Aqua's own comparison page lists Pro at $8/month billed annually. Its pricing pa
 **Lazur**
 
 - Trial: 3 days of full Pro. No card. The clock starts when you first open the app.
-- Pro {{pro_month}}/month, or {{pro_year}} a year. 250 AI actions a month.
+- Pro {{pro_month}}/month, or {{pro_year}} a year. {{india_prices}} 250 AI actions a month.
 - Power {{power_month}}/month, or {{power_year}} a year. 1,000 AI actions a month.
 
 Dictation is unlimited on both Lazur plans, with fair-usage limits set per plan. An AI action is one thing you ask Lazur to do. Dictation does not count toward it.

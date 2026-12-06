@@ -353,7 +353,7 @@ Lazur handles dictation in any app. Hold fn and speak. Lazur types clean, format
 
 Hold ⌥ ⌘ when you need help with something on screen. Lazur answers out loud. It does not click buttons or operate other apps for you. You still read the message and send it yourself.
 
-There is a 7-day Pro trial with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year. Dictation is unlimited on both plans. Compare the plans on the [pricing page](/pricing), then [download Lazur](/download) for Mac. It runs on Apple silicon and Intel Macs. Windows is planned, not available.
+There is a 7-day Pro trial with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year. {{india_prices}} Dictation is unlimited on both plans. Compare the plans on the [pricing page](/pricing), then [download Lazur](/download) for Mac. It runs on Apple silicon and Intel Macs. Windows is planned, not available.
 
 ## Try this drill this week
 

@@ -325,7 +325,7 @@ Everyday requests work by voice too. You can set timers, add Apple Reminders and
 
 On privacy, Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models. A record of what you asked and did stays on your Mac.
 
-The trial is 7 days of Pro, with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions. Dictation is unlimited on both plans. Check the [pricing page](/pricing) for current details, or [download Lazur](/download) for macOS to start the trial.
+The trial is 7 days of Pro, with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions. {{india_prices}} Dictation is unlimited on both plans. Check the [pricing page](/pricing) for current details, or [download Lazur](/download) for macOS to start the trial.
 
 ## A one-week test before you choose
 

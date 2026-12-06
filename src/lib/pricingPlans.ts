@@ -268,6 +268,7 @@ export const PRICING_TOKENS: Record<string, string> = {
   power_month_inr: inr(POWER.inr.monthly),
   power_year_inr: inr(POWER.inr.annual),
   annual_deal: annualSavingsLabel(PRO.usd.monthly, PRO.usd.annual) ?? "a lower yearly price",
+  india_prices: `In India, Pro is ${inr(PRO.inr.monthly)} a month or ${inr(PRO.inr.annual)} a year, and Power is ${inr(POWER.inr.monthly)} a month or ${inr(POWER.inr.annual)} a year.`,
 };
 
 /** Replace {{token}}s in content. Unknown tokens are left as they are, so a typo shows up. */

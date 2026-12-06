@@ -320,7 +320,7 @@ Three questions cover most privacy decisions for any AI assistant. Where does th
 
 ## Pricing and usage limits
 
-Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions a month. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions a month. Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
+Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions a month. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions a month. {{india_prices}} Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
 
 Muse is free to start, with weekly usage limits. Meta's help page says Muse is free with a usage limit, but it does not state the free cap. When you hit the limit, you can upgrade or wait. Meta gives no schedule for the allowance to refresh.
 

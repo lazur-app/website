@@ -296,7 +296,7 @@ If you are also weighing Superwhisper, the [Superwhisper vs Wispr Flow compariso
 
 ## What the switch costs each month
 
-Compare monthly list prices, then decide whether you will use the extra job. Wispr Flow Pro costs $15 per user per month when billed monthly, or $12 per user per month when billed annually. Lazur Pro costs {{pro_month}} per month when billed monthly, or {{pro_year}} a year, with 250 AI actions.
+Compare monthly list prices, then decide whether you will use the extra job. Wispr Flow Pro costs $15 per user per month when billed monthly, or $12 per user per month when billed annually. Lazur Pro costs {{pro_month}} per month when billed monthly, or {{pro_year}} a year, with 250 AI actions. {{india_prices}}
 
 On both billing options, Lazur is the higher list price. Whether that gap is worth it depends on how often you ask for help. Count how many times last week you needed help finding a setting, a menu item, or a button. If the count is close to zero, the cheaper plan is the better fit.
 

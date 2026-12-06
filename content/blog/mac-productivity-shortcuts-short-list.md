@@ -343,7 +343,7 @@ Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥⌘, whi
 
 It does not press your shortcuts or click buttons for you. It explains and points, which suits you when you want to learn the keys rather than hand the work off. Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored.
 
-There is a 7-day Pro trial with no credit card. The trial starts when you first open the app. Pro is {{pro_month}} a month, or {{pro_year}} a year. See [pricing](/pricing) for the full plan details. If it fits your Mac, you can get it from the [download page](/download).
+There is a 7-day Pro trial with no credit card. The trial starts when you first open the app. Pro is {{pro_month}} a month, or {{pro_year}} a year. {{india_prices}} See [pricing](/pricing) for the full plan details. If it fits your Mac, you can get it from the [download page](/download).
 
 ## Where to go next
 

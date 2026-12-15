@@ -20,7 +20,7 @@ export const HOMEPAGE_FAQ: FaqItem[] = [
   {
     question: "What can I ask it to do?",
     answer:
-      "Ask about anything on screen, get pointed to a button or walked through a setting, set timers and reminders, add calendar events and notes, play music and change the volume, open apps and links, search the web, run your Shortcuts, and hand off research or file tidying as a background job. It also types for you: hold fn, talk, and clean text appears at your cursor.",
+      "Ask about anything on screen, get pointed to a button or walked through a setting, set timers and reminders, add calendar events and notes, play music and change the volume, open apps and links, search the web, run your Shortcuts, and hand off research or file tidying as a background job. It also types for you: hold control + fn, talk, and clean text appears at your cursor.",
   },
   {
     question: "Does it work in every app?",

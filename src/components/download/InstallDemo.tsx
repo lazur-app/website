@@ -15,7 +15,7 @@ const EASE = [0.65, 0, 0.35, 1] as const;
 export const INSTALL_STEPS = [
   { title: "Open Lazur.dmg", detail: "It's in your Downloads folder" },
   { title: "Drag Lazur into Applications", detail: "Then open it from there" },
-  { title: "Say hi", detail: "Hold fn to dictate, ⌥ ⌘ to ask" },
+  { title: "Say hi", detail: "Hold control + fn to dictate, ⌥ ⌘ to ask" },
 ];
 
 const STEP_MS = [3400, 3800, 4200];
@@ -175,11 +175,11 @@ function SayHi() {
               ))}
             </span>
           </div>
-          <p className="truncate text-center text-[12px] font-medium">Hi! Hold fn and talk to me.</p>
+          <p className="truncate text-center text-[12px] font-medium">Hi! Hold control + fn and talk to me.</p>
         </motion.div>
       </motion.div>
       <div className="absolute bottom-[12%] left-1/2 flex -translate-x-1/2 gap-2">
-        {[["fn", "to dictate"], ["⌥ ⌘", "to ask"]].map(([k, what], i) => (
+        {[["⌃ fn", "to dictate"], ["⌥ ⌘", "to ask"]].map(([k, what], i) => (
           <motion.div
             key={k}
             initial={{ opacity: 0, y: 6 }}

@@ -286,7 +286,7 @@ function DashboardContent() {
               <div>
                 <CardLabel icon={<AppleIcon className="h-3.5 w-3.5" />} tone="#1c1917">Lazur on your Mac</CardLabel>
                 <p className="mt-4 text-[15px] leading-relaxed text-[var(--foreground-muted)]">
-                  Hold <Kbd>⌥ ⌘</Kbd> to ask, <Kbd>fn</Kbd> to dictate. Lazur updates itself.
+                  Hold <Kbd>⌥ ⌘</Kbd> to ask, <Kbd>⌃ fn</Kbd> to dictate. Lazur updates itself.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">

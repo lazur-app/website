@@ -20,7 +20,7 @@ export const TOOL_COPY: Record<string, { intro: string; how: string[]; stats: Se
       { question: "How do I get faster?", answer: "Practice accuracy first, then speed. Or skip the keyboard for long text: most people speak at well over 100 words per minute." },
     ],
     sources: [TOOL_SOURCES.keystrokes],
-    nudge: "Most people speak about three times faster than they type. On a Mac, hold fn with Lazur and talk, and clean text appears at your cursor.",
+    nudge: "Most people speak about three times faster than they type. On a Mac, hold control + fn with Lazur and talk, and clean text appears at your cursor.",
   },
   "speaking-vs-typing-test": {
     intro: "Type a short passage for 30 seconds, then read another one out loud with the timer running. You get your own typing and speaking speed side by side.",
@@ -39,7 +39,7 @@ export const TOOL_COPY: Record<string, { intro: string; how: string[]; stats: Se
       { question: "Why read aloud instead of talking freely?", answer: "A fixed passage gives an exact word count, so the speed is accurate. Free speech is usually a bit faster than reading." },
     ],
     sources: [TOOL_SOURCES.speechPhones, TOOL_SOURCES.keystrokes],
-    nudge: "If speaking is faster for you, use it. Hold fn with Lazur on your Mac and clean, formatted text lands where your cursor is.",
+    nudge: "If speaking is faster for you, use it. Hold control + fn with Lazur on your Mac and clean, formatted text lands where your cursor is.",
   },
   "typing-tax-calculator": {
     intro: "Enter how many words you write a day and how fast you type. The calculator shows the hours a year that takes, what that time costs, and how much of it speaking could give back.",
@@ -57,7 +57,7 @@ export const TOOL_COPY: Record<string, { intro: string; how: string[]; stats: Se
       { question: "Is the saving real?", answer: "It is an upper bound. You still read and fix what you dictate. A tool that cleans up as it types keeps that fixing short." },
     ],
     sources: [TOOL_SOURCES.keystrokes, TOOL_SOURCES.speechPhones],
-    nudge: "Lazur's dictation is unlimited on every plan. Hold fn, talk, and the text appears cleaned up at your cursor.",
+    nudge: "Lazur's dictation is unlimited on every plan. Hold control + fn, talk, and the text appears cleaned up at your cursor.",
   },
   "dictation-accuracy-checker": {
     intro: "Paste what you meant to say and what your dictation app typed. The checker shows the word error rate (WER) and marks every wrong, missing and extra word.",

@@ -18,6 +18,43 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: "0.1.17",
+    date: "2026-12-16",
+    title: "Hold two keys, and it's done",
+    summary:
+      "Getting started now takes two steps: hold the keys and say hi, then ask for something. Lazur starts with your Mac, finished jobs open as reports you can read, and you can answer a job's question right in the notch.",
+    sections: [
+      {
+        label: "New",
+        items: [
+          { name: "Two-step welcome", text: "Switch Lazur on, ask for one real thing, and you're in." },
+          { name: "Starts with your Mac", text: "Lazur opens by itself when you log in. Turn it off in Settings → General. Needs macOS 13 or newer." },
+          { name: "Reports", text: "Click a finished job to read its report, ask a follow-up, or save the file to Downloads." },
+          { name: "Answer in the notch", text: "When a job has a question, type your answer right there or hold the keys and say it." },
+          { name: "App suggestions", text: "Lazur suggests apps worth connecting, with examples of what you could ask." },
+        ],
+      },
+      {
+        label: "Improved",
+        items: [
+          { name: "Screen access", text: "Lazur asks to see your screen only when you first ask about it." },
+          { name: "Teaching on screen", text: "Marks land on the exact line or word, and drawings keep up with the voice." },
+          { name: "Dictation keys", text: "Control + Fn is the dictation shortcut on new installs. If you already use Lazur, yours stays the same." },
+          { name: "Prices in your currency", text: "Plans show rupees in India and dollars everywhere else." },
+          { name: "Fewer sounds", text: "Lazur only makes a sound when a job is done, something needs you, or the notch opens." },
+        ],
+      },
+      {
+        label: "Fixed",
+        items: [
+          { name: "Cut-off questions", text: "Long questions from a job now show in full." },
+          { name: "One click is enough", text: "Buttons in Lazur's windows no longer need a second click." },
+          { name: "Voice connection", text: "Lazur connects faster on networks where IPv6 is broken." },
+        ],
+      },
+    ],
+  },
+  {
     version: "0.1.16",
     date: "2026-12-05",
     title: "A home for everything Lazur does",

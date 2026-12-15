@@ -568,7 +568,7 @@ function HeldKeys({ scene, phase }: { scene: Scene; phase: Phase }) {
     <div className="absolute bottom-[3.5%] left-[2.5%] z-30 flex items-center gap-[1cqw] rounded-[1.4cqw] bg-white/80 px-[1.2cqw] py-[1cqw] shadow-lg backdrop-blur">
       <div className="flex gap-[0.6cqw]">
         {dictation ? (
-          <Keycap wide down={down}>fn</Keycap>
+          <Keycap wide down={down}>⌃ fn</Keycap>
         ) : (
           <>
             <Keycap down={down}>⌥</Keycap>
@@ -577,7 +577,7 @@ function HeldKeys({ scene, phase }: { scene: Scene; phase: Phase }) {
         )}
       </div>
       <div className="text-left leading-tight">
-        <p className="text-[1.15cqw] font-semibold text-[#1c1917]">{down ? "Holding…" : "Hold"} {dictation ? "fn" : "⌥ ⌘"}</p>
+        <p className="text-[1.15cqw] font-semibold text-[#1c1917]">{down ? "Holding…" : "Hold"} {dictation ? "⌃ fn" : "⌥ ⌘"}</p>
         <p className="text-[1cqw] text-black/50">{dictation ? "to dictate" : "to ask Lazur"}</p>
       </div>
     </div>

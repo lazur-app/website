@@ -39,7 +39,7 @@ faq:
       Apps. Earlier versions still use Launchpad, so check your version first.
   - question: Can Lazur press these shortcuts for me?
     answer: >-
-      No. Lazur does not click buttons or operate other apps for you. It answers
+      No. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It answers
       out loud, points at things on screen, and guides you one click at a time,
       waiting for each click.
 relatedSlugs:

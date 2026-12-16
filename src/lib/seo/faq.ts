@@ -10,7 +10,7 @@ export const HOMEPAGE_FAQ: FaqItem[] = [
   {
     question: "What is Lazur?",
     answer:
-      "An AI companion that lives at your Mac's notch or by your cursor. Hold a key and talk: it can see your screen, point at things, answer out loud, set timers and reminders, open apps, run longer jobs in the background, and type for you in any app.",
+      "An AI friend that lives at your Mac's notch or by your cursor. Hold a key and talk: it can see your screen, point at things, answer out loud, set timers and reminders, open apps, run longer jobs in the background, and type for you in any app.",
   },
   {
     question: "How is it different from ChatGPT or Siri?",
@@ -20,7 +20,7 @@ export const HOMEPAGE_FAQ: FaqItem[] = [
   {
     question: "What can I ask it to do?",
     answer:
-      "Ask about anything on screen, get pointed to a button or walked through a setting, set timers and reminders, add calendar events and notes, play music and change the volume, open apps and links, search the web, run your Shortcuts, and hand off research or file tidying as a background job. It also types for you: hold control + fn, talk, and clean text appears at your cursor.",
+      "Ask about anything on screen, get pointed to a button or walked through a setting, set timers and reminders, add calendar events and notes, play music and change the volume, open apps and links, search the web, run your Shortcuts, and hand off research or file tidying as a background job. It also types for you: hold fn, talk, and clean text appears at your cursor.",
   },
   {
     question: "Does it work in every app?",

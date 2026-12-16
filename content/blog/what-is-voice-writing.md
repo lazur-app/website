@@ -370,7 +370,7 @@ If you need to change the text by voice after it appears, read [Intent Mode, voi
 
 Lazur is a voice assistant for the Mac. Hold fn to dictate clean, formatted text at the cursor in any app. It also keeps snippets, a personal dictionary, and clipboard slots, which helps with the names and phrases you type every week.
 
-It listens and looks at the screen only while you hold the shortcut. Audio and any screenshot sent to AI providers to answer are not stored. Content is never used to train AI models. It does not click buttons or operate other apps for you. Check that policy against your own needs before you dictate sensitive material.
+It listens and looks at the screen only while you hold the shortcut. Audio and any screenshot sent to AI providers to answer are not stored. Content is never used to train AI models. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. Check that policy against your own needs before you dictate sensitive material.
 
 [Download Lazur](/download) and test it on one real message before you decide.
 

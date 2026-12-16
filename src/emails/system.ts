@@ -99,7 +99,7 @@ export function header(opts: { sticker: EmailSticker; stamp?: string }): string 
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td valign="bottom" style="padding-right:8px;">
 ${stamp}<div style="font:800 76px/0.82 ${F.sans};letter-spacing:-4.5px;color:#ffffff;">lazur</div>
-<div style="font:600 17px/1.35 ${F.sans};color:${C.tagline};padding-top:14px;max-width:220px;">your AI companion,<br>right by your cursor.</div>
+<div style="font:600 17px/1.35 ${F.sans};color:${C.tagline};padding-top:14px;max-width:220px;">your AI friend,<br>right by your cursor.</div>
 </td>
 <td width="150" valign="middle" align="right">
 <table role="presentation" cellpadding="0" cellspacing="0"><tr>

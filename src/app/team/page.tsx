@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
+import vaidikPhoto from "@/assets/people/vaidik.webp";
+import veerPhoto from "@/assets/people/veer.webp";
+import ayushPhoto from "@/assets/people/ayush.webp";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MarketingPageShell } from "@/components/MarketingPageShell";
@@ -11,11 +14,11 @@ import { SITE_URL, shareImages } from "@/lib/seo/constants";
 
 export const metadata: Metadata = {
   title: "Team | Lazur",
-  description: "Meet Vaidik, Veer and Ayush, the three people building Lazur, your AI companion by your cursor.",
+  description: "Meet Vaidik, Veer and Ayush, the three people building Lazur, your AI friend by your cursor.",
   alternates: { canonical: `${SITE_URL}/team` },
   openGraph: {
     title: "The three of us behind Lazur",
-    description: "Meet Vaidik, Veer and Ayush, the three people building Lazur, your AI companion by your cursor.",
+    description: "Meet Vaidik, Veer and Ayush, the three people building Lazur, your AI friend by your cursor.",
     type: "website",
     url: `${SITE_URL}/team`,
     images: shareImages("team").openGraph,
@@ -36,7 +39,7 @@ type Founder = {
   who: Who;
   name: string;
   role: string;
-  photo: string;
+  photo: StaticImageData;
   pose: Pose;
   story: string[];
   does: string;
@@ -47,7 +50,7 @@ const FOUNDERS: Founder[] = [
     who: "vaidik",
     name: "Vaidik Sule",
     role: "Founder",
-    photo: "/vaidik-img.jpg",
+    photo: vaidikPhoto,
     pose: "wave",
     story: [
       "I've always been the curious one. I play music, I love art, and I could never leave something alone until I knew how it worked. In 9th grade I found Python and game development, and something clicked: I could build fixes for my own everyday problems, with code and an Arduino on my desk.",
@@ -59,7 +62,7 @@ const FOUNDERS: Founder[] = [
     who: "veer",
     name: "Veer Adyani",
     role: "Co-founder",
-    photo: "/veer-team.jpg",
+    photo: veerPhoto,
     pose: "thumbs",
     story: [
       "I'm the youngest in my family, and the youngest is always running to keep up. Maybe that's why I never stopped trying things: hackathons (I've won a few international ones), trading, side projects, and Preffer.me, the company I founded before this.",
@@ -71,7 +74,7 @@ const FOUNDERS: Founder[] = [
     who: "ayush",
     name: "Ayush Agrawal",
     role: "Co-founder",
-    photo: "/ayush-img.jpg",
+    photo: ayushPhoto,
     pose: "yay",
     story: [
       "I grew up in a business family, around talk of running something of your own. So from early on I knew I wanted to own something one day.",
@@ -96,9 +99,10 @@ function FounderRow({ founder, index }: { founder: Founder; index: number }) {
           <Image
             src={founder.photo}
             alt={`${founder.name}, ${founder.role.toLowerCase()} of Lazur`}
-            width={704}
-            height={800}
-            sizes="(min-width: 768px) 340px, 90vw"
+            // Already the right size and format: skips the image server, which is slow on a first visit.
+            unoptimized
+            priority
+            placeholder="blur"
             className="aspect-[22/25] w-full rounded-[16px] object-cover"
           />
           <p className="pt-3 text-center font-[family-name:var(--font-caveat)] text-[24px] font-semibold leading-none text-[#1c1917]">{founder.name.split(" ")[0]}</p>
@@ -194,7 +198,7 @@ export default function TeamPage() {
                   everything by hand. We think you should be able to just say what you want, and have it done, or be shown how.
                 </p>
                 <p>
-                  That&apos;s what we&apos;re building, together: a companion that sees what you see, listens when you ask, and helps
+                  That&apos;s what we&apos;re building, together: a friend that sees what you see, listens when you ask, and helps
                   in any app. Not another app to learn. One that learns you.
                 </p>
               </div>

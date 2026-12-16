@@ -387,6 +387,6 @@ Retest after a habit change, such as a new keyboard or a new job that changes ho
 
 If your speed is fine but drafting still takes your day, speed may not be the bottleneck. Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Dictation is unlimited on both paid plans, so long drafts do not hit a cap.
 
-Lazur does not click buttons or operate other apps for you. It types what you say where your cursor sits, and you decide what to send. If typing hurts your hands or wrists, read [Voice Typing for RSI: What It Can and Can't Fix on Mac in 2026](/blog/voice-typing-for-rsi) first.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It types what you say where your cursor sits, and you decide what to send. If typing hurts your hands or wrists, read [Voice Typing for RSI: What It Can and Can't Fix on Mac in 2026](/blog/voice-typing-for-rsi) first.
 
 The free trial is 7 days with no credit card. It starts when you first open the app. Check the current prices on the [pricing page](/pricing). When you are ready, [download Lazur for Mac](/download).

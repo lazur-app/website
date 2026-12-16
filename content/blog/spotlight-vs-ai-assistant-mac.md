@@ -348,6 +348,6 @@ Read these numbers with care. The 2025 study measured Google search, not Spotlig
 
 If you want the asking side on your Mac, Lazur is one option. Hold ⌥ ⌘ to ask about anything on your screen, and Lazur answers out loud. Ask where something is, and Lazur draws a circle and a label around it. Ask how to do something, and Lazur guides you one click at a time, waiting for each click.
 
-Lazur does not click buttons or operate other apps for you. It listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer you, and they are not stored. Content is never used to train AI models.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer you, and they are not stored. Content is never used to train AI models.
 
 Lazur also handles dictation. Hold fn to dictate formatted text at the cursor in any app. There is a free trial that needs no credit card. You can check [current plans on the pricing page](/pricing), or [download Lazur for Mac](/download) and try it on a real task. If you want a side-by-side view first, read [Lazur vs Siri on Mac](/compare/lazur-vs-siri).

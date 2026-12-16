@@ -374,6 +374,6 @@ Lazur is a voice assistant for the Mac that lives in the notch. It does not repl
 
 Hold ⌥ ⌘ to ask about anything on screen. Lazur answers out loud. Ask where something is, and it draws a circle and a label around it. Hold fn to dictate clean text at the cursor in any app.
 
-Lazur does not click buttons or operate other apps for you. It guides you, and you do the clicks. If Compose is missing from your menu, you can ask Lazur to walk you through the menus, one click at a time, while you find the setting yourself. Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. It listens and looks at the screen only while you hold the shortcut.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It guides you, and you do the clicks. If Compose is missing from your menu, you can ask Lazur to walk you through the menus, one click at a time, while you find the setting yourself. Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. It listens and looks at the screen only while you hold the shortcut.
 
 [Download Lazur for Mac](/download) and try it on the Apple Notes test above.

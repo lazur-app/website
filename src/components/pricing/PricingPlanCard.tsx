@@ -1,6 +1,7 @@
 "use client";
 
 import { Check, Loader2, X } from "lucide-react";
+import { RollingPrice } from "@/components/pricing/RollingPrice";
 import {
   planPrices,
   type BillingInterval,
@@ -87,12 +88,12 @@ export function PricingPlanCard({
 
         <div className="mt-6 flex items-baseline gap-2">
           <span className={`font-sans font-bold leading-none tracking-[-0.05em] tabular-nums ${compact ? "text-[40px]" : "text-[52px]"}`}>
-            {prices.price}
+            <RollingPrice value={prices.price} />
           </span>
-          {prices.period ? <span className="text-[15px] text-[var(--foreground-muted)]">{prices.period}</span> : null}
+          {prices.period ? <span key={prices.period} className="price-note text-[15px] text-[var(--foreground-muted)]">{prices.period}</span> : null}
         </div>
         <p className="mt-2 min-h-[1.25rem] text-[13px] text-[var(--foreground-muted)]">
-          {interval === "annual" ? prices.savingsLabel ?? "" : ""}
+          {interval === "annual" && prices.savingsLabel ? <span className="price-note block">{prices.savingsLabel}</span> : null}
         </p>
 
         <div className="my-6 border-t border-dashed border-black/15" />

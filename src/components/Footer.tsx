@@ -63,7 +63,7 @@ export function Footer({ base = "" }: { base?: string } = {}) {
           <div>
             <LogoWordmark height={28} location="footer" href={`${base}/`} />
             <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-[var(--foreground-muted)]">
-              Your AI companion, right at the notch or by your cursor.
+              Your AI friend, right at the notch or by your cursor.
             </p>
           </div>
 

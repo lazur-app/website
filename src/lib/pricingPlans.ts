@@ -67,16 +67,16 @@ export const WEBSITE_PLANS: WebsitePlan[] = [
     name: "Pro",
     international: { currency: "USD", monthly: 12, annual: 120 },
     india: { currency: "INR", monthly: 599, annual: 5990 },
-    descriptionLines: ["speak all day. no word math.", "best for everyday use"],
+    descriptionLines: ["talk all day. no word limits.", "best for everyday use"],
     featured: true,
     featuredBadge: "Most popular",
     planType: "pro",
     cta: "download",
     buttonText: "Start free trial",
     features: [
-      { text: "10× more usage than free", included: true },
+      { text: "10× more AI use than the trial", included: true },
       { text: "Unlimited dictation", included: true },
-      { text: "Background jobs, Chrome agent, reports", included: true },
+      { text: "Works in the background, uses Chrome for you, writes reports", included: true },
     ],
   },
   {
@@ -84,12 +84,12 @@ export const WEBSITE_PLANS: WebsitePlan[] = [
     name: "Power",
     international: { currency: "USD", monthly: 39, annual: 390 },
     india: { currency: "INR", monthly: 1999, annual: 19990 },
-    descriptionLines: ["intent on tap.", "best for people who live in it"],
+    descriptionLines: ["for all-day use.", "6× the AI use of Pro"],
     planType: "power",
     cta: "checkout",
     buttonText: "Get Power",
     features: [
-      { text: "60× more usage than free", included: true },
+      { text: "60× more AI use than the trial", included: true },
       { text: "Unlimited dictation", included: true },
       { text: "Everything in Pro", included: true },
     ],
@@ -222,8 +222,8 @@ export const PRO_PRICE_NOTE = "Pro $12/mo · $120/yr";
 export const PRO_PRICE_NOTE_IN = "Pro ₹599/mo · ₹5,990/yr";
 export const POWER_FROM_LABEL = "From $39/mo";
 export const POWER_FROM_LABEL_IN = "From ₹1,999/mo";
-export const POWER_PRICE_NOTE = "Power $39/mo · 60× more usage than free";
-export const POWER_PRICE_NOTE_IN = "Power ₹1,999/mo · 60× more usage than free";
+export const POWER_PRICE_NOTE = "Power $39/mo · 60× more AI use than the trial";
+export const POWER_PRICE_NOTE_IN = "Power ₹1,999/mo · 60× more AI use than the trial";
 
 export const FAIR_USE_FOOTNOTE =
   "* Marketed as unlimited with fair-usage limits enforced per plan.";

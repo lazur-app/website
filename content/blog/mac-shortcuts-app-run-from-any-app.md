@@ -307,7 +307,7 @@ Shortcuts that ask for input or show alerts pause the command until someone resp
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥⌘ to ask about anything on screen, and Lazur answers out loud. Its everyday actions include Shortcuts, so you can ask Lazur to run one by voice. That helps when your hands are busy in one app and the shortcut you need has no key yet.
 
-Lazur does not click buttons or operate other apps for you. If you want to set up a keyboard shortcut yourself, ask Lazur to walk you through it. It guides you one click at a time and waits for each click. You still do the clicking in the Shortcuts app.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. If you want to set up a keyboard shortcut yourself, ask Lazur to walk you through it. It guides you one click at a time and waits for each click. You still do the clicking in the Shortcuts app.
 
 Lazur also dictates. Hold fn to dictate clean, formatted text at the cursor in any app. If you want to try it alongside your shortcuts, you can [download Lazur for macOS](/download). It runs on Apple silicon and Intel Macs. Windows is planned, but it is not available yet.
 

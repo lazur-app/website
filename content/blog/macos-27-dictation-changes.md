@@ -365,6 +365,6 @@ Some questions stay open. This guide will not guess at them.
 
 ## Where a voice assistant fits
 
-If you want more than dictation, Lazur is one option for the Mac. Hold fn to dictate clean, formatted text at the cursor in any app. It also supports snippets, a personal dictionary and clipboard slots. Lazur also looks at your screen while you hold its shortcut, points at things and answers out loud. It does not click buttons or operate other apps for you.
+If you want more than dictation, Lazur is one option for the Mac. Hold fn to dictate clean, formatted text at the cursor in any app. It also supports snippets, a personal dictionary and clipboard slots. Lazur also looks at your screen while you hold its shortcut, points at things and answers out loud. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 
 If Apple's built-in Dictation already covers your work, you may not need more. The comparison at [Lazur vs Apple Dictation](/compare/lazur-vs-apple-dictation) lays out when each one fits. You can get the app from the [download page](/download).

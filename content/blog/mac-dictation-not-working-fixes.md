@@ -326,7 +326,7 @@ If every step above passes and Dictation still refuses to work, another tool may
 
 ## Lazur, if you want voice on your Mac beyond dictation
 
-Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Hold ⌥ ⌘ to ask about anything on screen, and Lazur answers out loud. It does not click buttons or operate other apps for you. When you ask how to do something, it guides you one click at a time.
+Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Hold ⌥ ⌘ to ask about anything on screen, and Lazur answers out loud. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. When you ask how to do something, it guides you one click at a time.
 
 If you try Lazur next to Apple Dictation, both tools may want the fn key. Give each one a shortcut you can tell apart. Lazur offers a 7-day Pro trial with no credit card, and the trial starts when you first open the app. You can [download Lazur](/download) from the download page.
 

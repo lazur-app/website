@@ -29,12 +29,13 @@ function Accent({ children }: { children: ReactNode }) {
   return <span className={`${SERIF} text-[1.12em]`}>{children}</span>;
 }
 
-// --- The three jobs: dictates, does, teaches -------------------------------------------------
+// --- The three jobs: does, shows how, types ---------------------------------------------------
 
 type Job = {
   /** Analytics section name (section_viewed). */
   name: string;
-  verb: string;
+  /** The heading, with its serif words in <Accent>. */
+  title: ReactNode;
   /** What you say, as it would come out of your mouth. */
   say: string;
   /** What Lazur hands back. */
@@ -50,18 +51,8 @@ type Job = {
 
 const JOBS: Job[] = [
   {
-    name: "dictation",
-    verb: "transcribes and corrects",
-    say: "um reply to him, say it'll be ready by wednesday and uh sorry for the delay",
-    result: "Hi Veer, the pitch deck will be ready by Wednesday. Sorry for the delay.",
-    film: "Dictation: a casual spoken reply comes out as a clean email",
-    clip: "feature-transcribes",
-    sticker: "key",
-    founder: { who: "veer", pose: "laptop", size: 120, className: "-bottom-10 -left-6 md:-left-12" },
-  },
-  {
     name: "background_jobs",
-    verb: "does",
+    title: <>it <Accent>does the task</Accent> for you.</>,
     say: "draft an email for these two guys about our first user",
     result: "✓ Done. The email is in the compose window.",
     film: "Lazur drafts an email and pastes a summary of the week's finance emails",
@@ -70,13 +61,23 @@ const JOBS: Job[] = [
   },
   {
     name: "show_me_how",
-    verb: "teaches",
+    title: <>it <Accent>shows you how</Accent>, on your screen.</>,
     say: "how do i change the theme?",
     result: "Settings › Theme › View all › Save",
     film: "Lazur guides a Gmail theme change, one click at a time",
     clip: "feature-teaches",
     sticker: "cursor",
-    founder: { who: "vaidik", pose: "yay", size: 130, className: "-bottom-12 -left-4 md:-left-10", label: "yay!" },
+    founder: { who: "vaidik", pose: "yay", size: 130, className: "-bottom-12 -right-4 md:-right-10", label: "yay!" },
+  },
+  {
+    name: "dictation",
+    title: <>you talk, <Accent>it types</Accent>.</>,
+    say: "um reply to him, say it'll be ready by wednesday and uh sorry for the delay",
+    result: "Hi Veer, the pitch deck will be ready by Wednesday. Sorry for the delay.",
+    film: "Dictation: a casual spoken reply comes out as a clean email",
+    clip: "feature-transcribes",
+    sticker: "key",
+    founder: { who: "veer", pose: "laptop", size: 120, className: "-bottom-10 -left-6 md:-left-12" },
   },
 ];
 
@@ -135,9 +136,7 @@ function JobRow({ job, flip }: { job: Job; flip: boolean }) {
   return (
     <div ref={ref} className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
       <div className={`mx-auto w-full max-w-xl lg:mx-0 ${flip ? "lg:order-2" : ""}`}>
-        <Heading>
-          it <Accent>{job.verb}</Accent>.
-        </Heading>
+        <Heading>{job.title}</Heading>
         <p className="mt-8 text-[17px] lowercase leading-snug text-[var(--foreground-faint)] md:text-[19px]">&ldquo;{job.say}&rdquo;</p>
         {/* The result, on the same black ribbon the hero uses. */}
         <p className="mt-4 inline-block max-w-full -rotate-[1.2deg] rounded-[22px] bg-[#0c0b0a] px-5 py-2.5 text-[15px] font-semibold leading-snug text-white md:text-[17px]">
@@ -159,7 +158,7 @@ function JobRow({ job, flip }: { job: Job; flip: boolean }) {
   );
 }
 
-/** Dictates, does, teaches: the three ribbons from the hero, one at a time. */
+/** Does, shows how, types: one at a time, in the order of the hero's puzzle pieces. */
 export function ThreeJobs() {
   return (
     <section id="features" className="scroll-mt-28 py-20 md:py-32" aria-label="What Lazur does">
@@ -181,8 +180,8 @@ const giphy = (id: string) => ({ src: `https://media.giphy.com/media/${id}/giphy
 
 const PRIVACY = [
   { text: "Only while you hold the key", guide: "privacy-key", ...giphy("7NoNw4pMNTvgc"), film: "A cat typing away: Lazur only listens while you hold the key" },
-  { text: "Asks before the big stuff", guide: "privacy-ask", ...giphy("WOZ1mXCxiNjCQaLanL"), film: "Gulabo Sitabo: asking before going ahead" },
-  { text: "Nothing stored", guide: "privacy-stored", ...giphy("R7m04yMaGWVeE"), film: "Men in Black memory flash: nothing is kept" },
+  { text: "Asks before it sends, buys or deletes", guide: "privacy-ask", ...giphy("WOZ1mXCxiNjCQaLanL"), film: "Gulabo Sitabo: asking before going ahead" },
+  { text: "Your voice and screen are never saved", guide: "privacy-stored", ...giphy("R7m04yMaGWVeE"), film: "Men in Black memory flash: your voice and screen are not kept" },
 ];
 
 export function YoureInCharge() {

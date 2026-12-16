@@ -57,13 +57,14 @@ export async function resolveMacDownloadUrl(
 export function triggerFileDownload(url: string, saveAs: string) {
   if (!url) return false;
 
-  const anchor = document.createElement("a");
-  anchor.href = url;
-  anchor.download = saveAs;
-  anchor.rel = "noopener";
-  document.body.appendChild(anchor);
-  anchor.click();
-  anchor.remove();
+  // In a hidden frame, not by following a link: the visitor is on their way to the download page at
+  // the same moment, and a bad link must never replace the page they are on with an error.
+  const frame = document.createElement("iframe");
+  frame.hidden = true;
+  frame.title = "Download";
+  frame.src = url;
+  document.body.appendChild(frame);
+  window.setTimeout(() => frame.remove(), 60_000);
   pingDownload(saveAs.endsWith(".exe") ? "windows" : url === MAC_DOWNLOAD_URL_INTEL ? "mac-intel" : "mac");
   return true;
 }

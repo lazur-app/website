@@ -342,7 +342,7 @@ Lazur is an AI companion for Mac. It lives in the notch on MacBooks that have on
 
 Ask how to do something, and it guides you one click at a time. It waits for each click. It also handles everyday requests by voice, such as timers, Apple Reminders, Calendar events, notes, music, opening apps and links, and Shortcuts. Hold fn to dictate clean text at your cursor. Longer research runs in its own Chrome tabs through a companion Chrome extension, and comes back with a summary.
 
-Be clear about the limits. It does not click buttons, edit files, or operate other apps for you. It runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. Pricing is on the [pricing page](/pricing), and a free Pro trial needs no credit card. To try it on one of your own tasks, [download it for Mac](/download).
+Be clear about the limits. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available. Pricing is on the [pricing page](/pricing), and a free Pro trial needs no credit card. To try it on one of your own tasks, [download it for Mac](/download).
 
 ## Next steps
 

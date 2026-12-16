@@ -4,18 +4,18 @@ import { useEffect, useState, type ReactNode } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 /**
- * The three install steps, acted out on a tiny Mac by Lazur's blue sparkle: open the file from
+ * The three install steps, acted out on a tiny Mac by Lazur's red cursor: open the file from
  * Downloads, drag Lazur into Applications, then the notch says hi. Loops; the step list beside it
  * follows along.
  */
 
-const INK = "#2563eb";
+const INK = "#e11d48";
 const EASE = [0.65, 0, 0.35, 1] as const;
 
 export const INSTALL_STEPS = [
-  { title: "Open Lazur.dmg", detail: "It's in your Downloads folder" },
+  { title: "Open the Lazur file", detail: "It's in your Downloads folder" },
   { title: "Drag Lazur into Applications", detail: "Then open it from there" },
-  { title: "Say hi", detail: "Hold control + fn to dictate, ⌥ ⌘ to ask" },
+  { title: "Say hi", detail: "Hold fn to dictate, ⌥ ⌘ to ask" },
 ];
 
 const STEP_MS = [3400, 3800, 4200];
@@ -44,10 +44,10 @@ export function useInstallStep() {
   return reduced ? 2 : step;
 }
 
-function Sparkle({ size = 18 }: { size?: number }) {
+function Pointer({ size = 18 }: { size?: number }) {
   return (
-    <svg viewBox="0 0 24 24" width={size} height={size} style={{ filter: "drop-shadow(0 0 6px rgba(37,99,235,0.55))" }} aria-hidden>
-      <path d="M12 1.5 C12.6 7.4 16.6 11.4 22.5 12 C16.6 12.6 12.6 16.6 12 22.5 C11.4 16.6 7.4 12.6 1.5 12 C7.4 11.4 11.4 7.4 12 1.5 Z" fill={INK} />
+    <svg viewBox="0 0 28 28" width={size} height={size} style={{ filter: "drop-shadow(0 2px 4px rgba(225,29,72,0.35))" }} aria-hidden>
+      <path d="M3 3 L25 12 L13.5 14.5 L11 26 Z" fill="#ef4444" stroke="#ef4444" strokeWidth="3.2" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -57,7 +57,7 @@ function Label({ children }: { children: ReactNode }) {
     <motion.span
       initial={{ opacity: 0 }}
       animate={{ opacity: 1, transition: { delay: 0.5, duration: 0.25 } }}
-      className="absolute left-5 top-0 whitespace-nowrap rounded-full px-2.5 py-1 text-[11px] font-semibold text-white shadow-[0_6px_14px_rgba(37,99,235,0.3)]"
+      className="absolute left-5 top-0 whitespace-nowrap rounded-full px-2.5 py-1 text-[11px] font-semibold text-white shadow-[0_6px_14px_rgba(225,29,72,0.3)]"
       style={{ background: INK }}
     >
       {children}
@@ -65,15 +65,12 @@ function Label({ children }: { children: ReactNode }) {
   );
 }
 
+/** Lazur's icon as it looks in Finder. */
 function AppIcon({ size = 44 }: { size?: number }) {
   return (
-    <span
-      className="grid place-items-center rounded-[22%] bg-[#1c1917] shadow-[0_6px_14px_rgba(0,0,0,0.25)]"
-      style={{ width: size, height: size }}
-    >
-      <svg viewBox="0 0 24 24" width={size * 0.5} height={size * 0.5} aria-hidden>
-        <path d="M12 1.5 C12.6 7.4 16.6 11.4 22.5 12 C16.6 12.6 12.6 16.6 12 22.5 C11.4 16.6 7.4 12.6 1.5 12 C7.4 11.4 11.4 7.4 12 1.5 Z" fill="#fff" />
-      </svg>
+    <span className="grid place-items-center rounded-[22%] bg-white shadow-[0_3px_8px_rgba(0,0,0,0.18)] ring-1 ring-black/10" style={{ width: size, height: size }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/logo.png" alt="" width={size * 0.72} height={size * 0.72} />
     </span>
   );
 }
@@ -92,7 +89,7 @@ function Window({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-/** Step 1: Downloads in Finder; the sparkle double-clicks the file. */
+/** Step 1: Downloads in Finder; the cursor double-clicks the file. */
 function OpenFile() {
   return (
     <Window title="Downloads">
@@ -111,14 +108,14 @@ function OpenFile() {
         ))}
       </div>
       <motion.div className="absolute" initial={{ left: "85%", top: "85%" }} animate={{ left: "52%", top: "40%" }} transition={{ duration: 1.1, ease: EASE, delay: 0.3 }}>
-        <Sparkle />
+        <Pointer />
         <Label>Open this</Label>
       </motion.div>
     </Window>
   );
 }
 
-/** Step 2: the installer window; the sparkle carries Lazur into Applications. */
+/** Step 2: the installer window; the cursor carries Lazur into Applications. */
 function DragToApps() {
   return (
     <Window title="Lazur">
@@ -139,7 +136,7 @@ function DragToApps() {
         </motion.span>
         <span className="text-[10px] text-black/60">Applications</span>
       </div>
-      {/* Lazur's icon travelling with the sparkle */}
+      {/* Lazur's icon travelling with the cursor */}
       <motion.div
         className="absolute flex flex-col items-center"
         initial={{ left: "22%", top: "50%", x: "-50%", y: "-60%" }}
@@ -147,7 +144,7 @@ function DragToApps() {
         transition={{ duration: 2.6, delay: 0.6, times: [0, 0.2, 0.85, 1], ease: EASE }}
       >
         <AppIcon />
-        <span className="absolute -right-3 -top-3"><Sparkle size={16} /></span>
+        <span className="absolute -right-3 -top-3"><Pointer size={16} /></span>
       </motion.div>
       <motion.div className="absolute" initial={{ left: "26%", top: "24%" }} animate={{ left: ["26%", "26%", "56%"], top: ["24%", "24%", "24%"] }} transition={{ duration: 2.6, delay: 0.6, times: [0, 0.2, 0.85], ease: EASE }}>
         <Label>Drag me here</Label>
@@ -175,11 +172,11 @@ function SayHi() {
               ))}
             </span>
           </div>
-          <p className="truncate text-center text-[12px] font-medium">Hi! Hold control + fn and talk to me.</p>
+          <p className="truncate text-center text-[12px] font-medium">Hi! Hold fn and talk to me.</p>
         </motion.div>
       </motion.div>
       <div className="absolute bottom-[12%] left-1/2 flex -translate-x-1/2 gap-2">
-        {[["⌃ fn", "to dictate"], ["⌥ ⌘", "to ask"]].map(([k, what], i) => (
+        {[["fn", "to dictate"], ["⌥ ⌘", "to ask"]].map(([k, what], i) => (
           <motion.div
             key={k}
             initial={{ opacity: 0, y: 6 }}
@@ -193,7 +190,7 @@ function SayHi() {
         ))}
       </div>
       <motion.div className="absolute" initial={{ left: "50%", top: "70%" }} animate={{ left: "74%", top: "16%" }} transition={{ duration: 1, ease: EASE, delay: 0.3 }}>
-        <Sparkle />
+        <Pointer />
       </motion.div>
     </>
   );
@@ -203,7 +200,7 @@ export function InstallDemo({ step }: { step: number }) {
   return (
     <div
       className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl ring-1 ring-black/10"
-      style={{ background: "linear-gradient(135deg, #c9b8ff 0%, #f3c4dd 45%, #ffd2a8 100%)" }}
+      style={{ background: "linear-gradient(to bottom, #bcd5e8 0%, #dadee1 45%, #fee1c8 100%)" }}
       role="img"
       aria-label={`Install step ${step + 1}: ${INSTALL_STEPS[step].title}`}
     >

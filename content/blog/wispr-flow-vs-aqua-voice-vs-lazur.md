@@ -229,7 +229,7 @@ Aqua Voice's pricing page has four tiers. Free gives 1,000 words with no credit 
 
 Lazur works from the Mac notch. Hold ⌥ ⌘ to ask about anything on screen, and it answers out loud. Ask where something is and it draws a circle and a label around it. Ask how to do something and it guides you one click at a time, waiting for each click. Hold fn to dictate clean text at the cursor. It also handles timers, Apple Reminders, Calendar events, notes, music, opening apps and Shortcuts. Research jobs run in its own Chrome tabs and come back with a summary.
 
-That difference matters. A dictation app's job ends when the words appear. An assistant keeps going. You can ask it what a button does, or have it draft a reply you then check. Lazur does not click buttons or operate other apps for you.
+That difference matters. A dictation app's job ends when the words appear. An assistant keeps going. You can ask it what a button does, or have it draft a reply you then check. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 
 ## Prices in 2026: what each plan costs per year
 
@@ -237,7 +237,7 @@ Wispr Flow Pro costs $15 per user per month on monthly billing. On annual billin
 
 Aqua Voice Pro costs $12 per month monthly, or $10 per month annual. On annual billing, that is $120 a year. Max is $24 monthly or $19 annual. Business is $24 per seat monthly or $19 per seat annual, with a two-seat minimum. Aqua also offers a 70% student discount on Pro and Max with a school email. Pro then costs $3.60 monthly or $3 annual, and Max costs $7.20 monthly or $5.70 annual.
 
-Lazur Pro costs {{pro_month}} per month, or {{pro_year}} a year. {{india_prices}} It includes 250 AI actions and unlimited dictation. Power costs {{power_month}} per month, or {{power_year}} a year. It includes 1,000 AI actions and unlimited dictation.
+Lazur Pro costs {{pro_month}} per month, or {{pro_year}} a year. {{india_prices}} It includes unlimited dictation and a monthly AI allowance, shown as a percentage. Power costs {{power_month}} per month, or {{power_year}} a year. It includes unlimited dictation and 6× the AI use of Pro.
 
 Here is a simple check. Take the entry paid tier of each on annual billing for one year. The totals are $144 for Wispr Flow Pro, $120 for Aqua Voice Pro and {{pro_year}} for Lazur Pro. Lazur's price also covers the assistant side: asking questions about your screen and getting tasks done. If you only dictate, any of the three will do; if you also want the assistant, Lazur gives you both for about the same price.
 

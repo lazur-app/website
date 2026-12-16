@@ -177,7 +177,7 @@ export function ToolFrame({
               <h2 className="text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--foreground)] md:text-[40px]">want this in every app?</h2>
               <p className="mx-auto mt-3 max-w-[30rem] text-[17px] leading-[1.55] text-[var(--foreground-muted)]">Hold two keys and talk. Lazur types it, answers it and gets it done, wherever your cursor is.</p>
               <TrackedAnchor href={download} target="_blank" rel="noopener" event="cta_clicked" eventProps={{ location: "tool_cta", tool: tool.subdomain, destination: "/download" }} className="mt-7 inline-flex min-h-[52px] items-center justify-center rounded-full bg-[#1c1917] px-8 text-[16px] font-bold tracking-[-0.01em] text-white transition-colors hover:bg-black">
-                meet my companion
+                get lazur
               </TrackedAnchor>
               <FounderSticker who="veer" pose="wave" size={96} className="!absolute -bottom-2 left-4 hidden md:block" />
             </div>

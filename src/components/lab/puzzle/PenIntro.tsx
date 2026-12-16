@@ -5,7 +5,7 @@ import { motion, useReducedMotion } from "framer-motion";
 
 /**
  * The live site's hero intro, for the plain puzzle hero: Lazur's cursor appears above the headline
- * and says hi, flies down and underlines "AI companion", then leaves a second note. Here the pen
+ * and says hi, flies down and underlines "AI friend", then leaves a second note. Here the pen
  * is Lazur's own red triangle (the live site uses a blue sparkle), and the ink is red.
  *
  * It only moves the cursor and shows the notes; the underline itself is drawn by the headline,
@@ -26,7 +26,7 @@ const TIMELINE: [Phase, number][] = [
 const order = (p: Phase) => TIMELINE.findIndex(([q]) => q === p);
 
 /** Where the cursor goes, relative to the hero: where it says hi, and the two ends of the underline. */
-type Spots = { hello: [number, number]; start: [number, number]; end: [number, number] };
+type Spots = { hello: [number, number]; start: [number, number]; end: [number, number]; rest: [number, number] };
 
 function useSpots(hero: RefObject<HTMLElement | null>, phrase: RefObject<HTMLElement | null>, version: string) {
   const [spots, setSpots] = useState<Spots | null>(null);
@@ -41,6 +41,8 @@ function useSpots(hero: RefObject<HTMLElement | null>, phrase: RefObject<HTMLEle
         hello: [x + p.width * 0.62, y - 14],
         start: [x, y + p.height + 3],
         end: [x + p.width, y + p.height + 3],
+        // Beside the first line, after its comma: clear of the second line, which runs wider.
+        rest: [x + p.width + p.height * 0.42, y + p.height * 0.3],
       });
     };
     measure();
@@ -106,6 +108,9 @@ export function PenIntro({ hero, phrase, version, onUnderline }: {
     target = { left: [spots.hello[0], spots.start[0], spots.end[0]], top: [spots.hello[1], spots.start[1], spots.end[1]] };
   }
 
+  const resting = at >= order("rest");
+  if (resting) target = { left: spots.rest[0], top: spots.rest[1] };
+
   return (
     <>
       {reduced ? null : (
@@ -119,8 +124,8 @@ export function PenIntro({ hero, phrase, version, onUnderline }: {
           transition={{
             opacity: { duration: 0.25 },
             scale: { type: "spring", stiffness: 420, damping: 18 },
-            left: { duration: drawing ? 2.1 : 0.01, ease: [0.45, 0, 0.2, 1], times: drawing ? [0, 0.4, 1] : undefined },
-            top: { duration: drawing ? 2.1 : 0.01, ease: [0.45, 0, 0.2, 1], times: drawing ? [0, 0.4, 1] : undefined },
+            left: { duration: resting ? 0.45 : drawing ? 2.1 : 0.01, ease: [0.45, 0, 0.2, 1], times: drawing && !resting ? [0, 0.4, 1] : undefined },
+            top: { duration: resting ? 0.45 : drawing ? 2.1 : 0.01, ease: [0.45, 0, 0.2, 1], times: drawing && !resting ? [0, 0.4, 1] : undefined },
           }}
           aria-hidden
         >
@@ -131,7 +136,7 @@ export function PenIntro({ hero, phrase, version, onUnderline }: {
       <Note at={[spots.hello[0] + 34, spots.hello[1] - 10]} show={at >= order("hello") && at < order("rest")}>
         hi, I&apos;m Lazur
       </Note>
-      <Note at={[spots.end[0] + 34, spots.end[1] - 4]} show={at >= order("rest")} delay={0.1}>
+      <Note at={[spots.rest[0] + 36, spots.rest[1] - 2]} show={resting} delay={0.35}>
         that&apos;s me
       </Note>
     </>

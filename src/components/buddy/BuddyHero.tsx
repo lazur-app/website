@@ -20,9 +20,9 @@ import { FilmSlot } from "@/components/landing/FilmSlot";
  */
 
 /** The phrase in the headline that is set in the serif. */
-const SERIF_PHRASE = "AI companion";
+const SERIF_PHRASE = "AI friend";
 
-/** The headline's first line, with "AI companion" in the serif when the line has it. */
+/** The headline's first line, with "AI friend" in the serif when the line has it. */
 function TitleLine({ title }: { title: string }) {
   const i = title.indexOf(SERIF_PHRASE);
   if (i < 0) return <>{title}</>;

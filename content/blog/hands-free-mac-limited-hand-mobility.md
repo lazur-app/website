@@ -363,7 +363,7 @@ Voice Control does the clicking. Lazur is a different kind of help. It is a voic
 
 Hold ⌥ ⌘ to ask about anything on screen, and Lazur answers out loud. Ask where something is, and Lazur draws a circle and a label around it. Ask how to do something, and Lazur guides you one click at a time, waiting for each click. That helps when you cannot see the next step, or you do not want to search a menu for it.
 
-Lazur does not click buttons or operate other apps for you. You still need Voice Control, a keyboard or your hands to act on the screen.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. You still need Voice Control, a keyboard or your hands to act on the screen.
 
 Check one thing before you rely on it. Lazur uses key holds. You hold ⌥ ⌘ to ask, and you hold fn to dictate. If holding two keys at once is hard for your hands, test that first. There is a free trial with no credit card, so you can try it on your own Mac.
 

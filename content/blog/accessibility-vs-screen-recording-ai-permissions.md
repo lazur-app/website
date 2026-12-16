@@ -358,7 +358,7 @@ The survey sample is not representative, so do not treat those figures as popula
 
 ## Where this fits on your Mac
 
-Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to ask about anything on screen, and it answers out loud. It does not click buttons, edit files, or operate other apps for you. That makes it a Screen Recording question first, and it is worth checking the Accessibility list yourself after install.
+Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to ask about anything on screen, and it answers out loud. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. That makes it a Screen Recording question first, and it is worth checking the Accessibility list yourself after install.
 
 On privacy, it listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers so they can answer. They are not stored, and content is never used to train AI models. Check those promises against the permission panes on your own Mac.
 

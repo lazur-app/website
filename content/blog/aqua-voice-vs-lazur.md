@@ -16,7 +16,7 @@ tldr:
     out loud, and drafts replies. It runs on macOS only.
   - >-
     Check the pricing page before you buy. Aqua lists two different Pro prices,
-    and Lazur Pro caps AI actions at 150 a month.
+    and Lazur Pro has a monthly AI allowance.
 faq:
   - question: Is Lazur an Aqua Voice alternative?
     answer: >-
@@ -31,7 +31,7 @@ faq:
   - question: How much does Aqua Voice cost compared with Lazur?
     answer: >-
       Aqua Pro is $12/month, or $10/month billed annually, with unlimited words.
-      Lazur Pro is {{pro_month}}/month, or {{pro_year}} a year, with 250 AI actions
+      Lazur Pro is {{pro_month}}/month, or {{pro_year}} a year
       a month. Dictation is unlimited on both Lazur plans. Check each pricing
       page before you buy.
   - question: Is Aqua Voice more accurate than Lazur?
@@ -57,7 +57,7 @@ stats:
     sourceUrl: 'https://aquavoice.com/pricing'
     sourceTitle: Aqua Voice Pricing
   - value: '{{pro_month}}/month'
-    label: 'Lazur Pro billed monthly, with 250 AI actions a month.'
+    label: 'Lazur Pro billed monthly, with unlimited dictation.'
     sourceUrl: 'https://www.lazur.app/pricing'
     sourceTitle: Lazur Pricing
   - value: 3x
@@ -242,7 +242,7 @@ The table shows where the two products start to differ. Read it as a list of har
 | Sees your screen | Deep Context is listed on the free plan | Yes, while you hold ⌥ ⌘ |
 | Free option | Free plan, 1,000 words, no credit card | 7-day Pro trial, no credit card |
 | Entry paid plan | Pro, $12/month or $10/month billed annually | Pro, {{pro_month}}/month or {{pro_year}} a year |
-| Usage limit | Unlimited words on Pro | Dictation unlimited on fair usage. 250 AI actions a month on Pro |
+| Usage limit | Unlimited words on Pro | Dictation unlimited on fair usage. Monthly AI allowance, shown as a percentage |
 
 Need Windows this month? Lazur is out. Need the tool to point at a button? Aqua is out. Everything else is a tradeoff.
 
@@ -275,16 +275,16 @@ Aqua's own comparison page lists Pro at $8/month billed annually. Its pricing pa
 **Lazur**
 
 - Trial: 3 days of full Pro. No card. The clock starts when you first open the app.
-- Pro {{pro_month}}/month, or {{pro_year}} a year. {{india_prices}} 250 AI actions a month.
-- Power {{power_month}}/month, or {{power_year}} a year. 1,000 AI actions a month.
+- Pro {{pro_month}}/month, or {{pro_year}} a year. {{india_prices}} Monthly AI allowance, shown as a percentage.
+- Power {{power_month}}/month, or {{power_year}} a year. 6× the AI use of Pro.
 
-Dictation is unlimited on both Lazur plans, with fair-usage limits set per plan. An AI action is one thing you ask Lazur to do. Dictation does not count toward it.
+Dictation is unlimited on both Lazur plans, with fair-usage limits set per plan. The app shows how much of your monthly AI allowance you have used, as a percentage. Quick questions use a little, and background jobs use more.
 
 Put the annual prices side by side. Aqua Pro comes to $120 a year. Lazur Pro comes to {{pro_year}}. Aqua Max comes to $228. Lazur Power comes to {{power_year}}. Pro against Pro, the price is about the same. Those plans are different products, so the same money buys you different things.
 
 For a baseline, Wispr Flow's pricing page lists Pro at $15/user/month, or $12/user/month billed annually. Its free plan has limited words per week, and the page gives no number.
 
-Two mistakes skew price comparisons. The first is putting a monthly price next to an annual one. The second is assuming both free options limit the same thing. Aqua's free plan caps words. Lazur Pro caps AI actions, and dictation sits outside that cap.
+Two mistakes skew price comparisons. The first is putting a monthly price next to an annual one. The second is assuming both free options limit the same thing. Aqua's free plan caps words. Lazur's trial is limited by time, and its plans by a monthly AI allowance.
 
 ## Privacy: where your voice and screen go
 
@@ -335,7 +335,7 @@ Skip Aqua if you want an assistant that sees your screen and points at things. S
 - **Comparing a dictation app with an assistant.** Lazur is not a like-for-like dictation competitor. Decide what job you are hiring the app for first.
 - **Trusting one benchmark.** A vendor test on vendor clips shows what the vendor chose. Run your own clips, with your names and jargon in them.
 - **Judging on the free start.** Aqua's 1,000 words can run out fast in one busy day. Lazur's trial lasts seven days. Test with real work, not a demo sentence.
-- **Ignoring the action cap.** 250 AI actions a month is a fixed budget. Ask for help a few times an hour and it runs out.
+- **Ignoring the AI allowance.** It is a monthly budget, shown as a percentage in the app. Background jobs use more of it than quick questions.
 - **Trusting one price.** Aqua publishes two different Pro prices. Check the pricing page on the day you buy.
 
 ## How to run a three-day test on your Mac

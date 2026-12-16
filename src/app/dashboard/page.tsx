@@ -286,7 +286,7 @@ function DashboardContent() {
               <div>
                 <CardLabel icon={<AppleIcon className="h-3.5 w-3.5" />} tone="#1c1917">Lazur on your Mac</CardLabel>
                 <p className="mt-4 text-[15px] leading-relaxed text-[var(--foreground-muted)]">
-                  Hold <Kbd>⌥ ⌘</Kbd> to ask, <Kbd>⌃ fn</Kbd> to dictate. Lazur updates itself.
+                  Hold <Kbd>⌥ ⌘</Kbd> to ask, <Kbd>fn</Kbd> to dictate. Lazur updates itself.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -306,7 +306,7 @@ function DashboardContent() {
               <div className="min-w-0">
                 <CardLabel icon={<Gift className="h-3.5 w-3.5" />} tone="#e0621c">Invite friends</CardLabel>
                 <p className="mt-4 font-sans text-[1.6rem] font-bold leading-[1.1] tracking-[-0.04em] text-[var(--foreground)]">
-                  Know someone who&apos;d love a companion?
+                  Know someone who&apos;d love an AI friend?
                 </p>
                 <p className="mt-3 text-[14px] leading-relaxed text-[var(--foreground-muted)]">
                   {referrals?.referral_count ? (

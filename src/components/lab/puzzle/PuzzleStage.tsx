@@ -6,13 +6,12 @@ import { useReducedMotion } from "framer-motion";
 import { useTrackInView } from "@/hooks/useTrackInView";
 import { track } from "@/lib/productAnalytics";
 import { useIsWindowsVisitor } from "@/hooks/useIsWindowsVisitor";
-import { MAC_DOWNLOAD_URL, triggerMacDownload } from "@/lib/download";
 import { LAYER_OUTLINES, OUTLINES, PAD, PIECES, PILL_H, PILL_W, TONES } from "./geometry";
 import styles from "./puzzle.module.css";
 
 /**
- * The "Puzzle" hero stage. Four chrome jigsaw pieces, one per thing Lazur does (transcribes,
- * remembers, executes, teaches), drift loose around a plain "Get Lazur" button. One by one they fly in and snap
+ * The "Puzzle" hero stage. Four chrome jigsaw pieces, one per thing Lazur does (tasks,
+ * guides, dictation, answers), drift loose around a plain "Get Lazur" button. One by one they fly in and snap
  * together; on the last lock the four colours turn into one piece of black chrome that reads
  * "Get Lazur" and is the download button. After a beat they pop apart again, and it loops.
  *
@@ -305,14 +304,7 @@ export function PuzzleStage({ flat = false }: { flat?: boolean }) {
           <Link
             href="/download"
             aria-label={windows ? "Join the Lazur for Windows waitlist" : "Download Lazur for Mac"}
-            onClick={(e) => {
-              track("cta_clicked", { location: "hero", label, destination: MAC_DOWNLOAD_URL && !windows ? "direct_download" : "/download" });
-              // Straight to the download (the right build for the Mac's chip); the download page is the fallback.
-              if (MAC_DOWNLOAD_URL && !windows) {
-                e.preventDefault();
-                void triggerMacDownload();
-              }
-            }}
+            onClick={() => track("cta_clicked", { location: "hero", label, destination: "/download" })}
             className={styles.hit}
           />
           {/* The button before the puzzle is done: a plain, flat pill. The metal is earned when the pieces join. */}
@@ -396,11 +388,11 @@ export function PuzzleStage({ flat = false }: { flat?: boolean }) {
 
       {/* With reduced motion nothing moves, so the four words are simply written out. */}
       <p className="mx-auto -mt-2 hidden max-w-md px-5 text-center text-[14px] font-medium text-[var(--foreground-muted)] motion-reduce:block">
-        transcribes · remembers · executes · teaches
+        tasks · guides · dictation · answers
       </p>
 
       <p className="sr-only">
-        An animation: four metal jigsaw pieces, marked transcribes, remembers, executes and teaches, fly together and lock into one piece that reads
+        An animation: four metal jigsaw pieces, marked tasks, guides, dictation and answers, fly together and lock into one piece that reads
         Get Lazur. The four things Lazur does are one app.
       </p>
     </section>

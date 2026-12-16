@@ -361,6 +361,6 @@ Be honest about what the test shows. Three tasks reveal a pattern in your own wo
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to ask about anything on screen, and Lazur answers out loud. Hold fn to dictate clean, formatted text at the cursor in any app. Ask how to do something, and Lazur guides you one click at a time, waiting for each click.
 
-Lazur does not click buttons, edit files, or operate other apps for you. It points, explains, answers, drafts, and types text. You review the result and decide what happens next. Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It points, explains, answers, drafts, and types text. You review the result and decide what happens next. Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models.
 
 If you want to try it, [download Lazur](/download) for macOS. It runs on Apple silicon and Intel Macs. Pro starts with a free trial that needs no credit card. Windows is planned, not available.

@@ -373,6 +373,6 @@ Apple dictation covers composing messages and notes, and it is built in, so ther
 
 Hold **fn** to dictate clean, formatted text at the cursor in any app. Lazur also keeps snippets, a personal dictionary, and clipboard slots, so names and phrases you repeat stay correct. Hold **⌥ ⌘** to ask about anything on screen, and Lazur answers out loud. Ask where something is, and it circles it. Ask how to do something, and it walks you through one click at a time.
 
-Lazur does not click buttons or operate other apps for you. You still click into the field and read the text before you send it.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. You still click into the field and read the text before you send it.
 
 If Apple dictation covers your apps, keep it. If you want one hold-to-talk key that works in every window, try [Lazur](/download). It has a free trial with no credit card. Plan details are on the [pricing page](/pricing).

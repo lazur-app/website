@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import { usePricingRegion } from "@/hooks/usePricingRegion";
 import { motion as m } from "framer-motion";
 import { ChevronDown } from "lucide-react";
@@ -18,6 +19,7 @@ import { DOWNLOAD_REASSURANCE } from "@/components/landing/DownloadReassurance";
 import { TESTIMONIALS, TestimonialAvatar } from "@/components/landing/TestimonialsSection";
 import { useTrackInView } from "@/hooks/useTrackInView";
 import { hasValidSessionToken } from "@/lib/auth";
+import { startMacDownload } from "@/lib/downloadStart";
 import {
   consumeCheckoutIntent,
   redirectToCheckout,
@@ -105,6 +107,7 @@ export default function PricingPage() {
     void startCheckout(intent.plan, intent.interval);
   }, [startCheckout]);
 
+  const router = useRouter();
   const handlePlanAction = async (plan: Plan) => {
     const signedIn = hasValidSessionToken();
     track("plan_selected", {
@@ -116,7 +119,8 @@ export default function PricingPage() {
       signed_in: signedIn,
     });
     if (plan.cta === "download") {
-      window.location.href = "/download";
+      startMacDownload();
+      router.push("/download");
       return;
     }
 
@@ -220,8 +224,8 @@ export default function PricingPage() {
           className="mt-8 max-w-2xl text-center text-[13px] leading-relaxed text-[var(--foreground-muted)]"
         >
           AI usage shows in the app as a percentage of your monthly allowance that resets with your plan.
-          Quick questions use a little, long lessons and background jobs use more; the request counts are
-          typical, not exact. Dictation doesn&apos;t count. {FAIR_USE_FOOTNOTE}{" "}
+          Quick questions use a little, long lessons and background jobs use more.{" "}
+          {FAIR_USE_FOOTNOTE}{" "}
           <TrackedLink
             href="/download"
             eventProps={{ location: "pricing_footnote", label: "Download Lazur", destination: "/download" }}

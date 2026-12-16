@@ -9,7 +9,7 @@ export const unbounded = localFont({
   display: "swap",
 });
 
-/** The thin italic serif "AI companion" is set in, against the wide face. */
+/** The thin italic serif "AI friend" is set in, against the wide face. */
 export const instrumentSerif = localFont({
   src: [{ path: "../../../fonts/google/instrument-serif/instrument-serif-italic.woff2", weight: "400", style: "italic" }],
   variable: "--font-instrument",

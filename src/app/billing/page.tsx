@@ -75,9 +75,9 @@ const UPGRADE_PLAN_META: {
     planId: "pro",
     description: "For everyday help: questions, pointing, reminders and jobs.",
     features: [
-      "10× more usage than free",
+      "10× more AI use than the trial",
       "Unlimited dictation",
-      "Background jobs, Chrome agent and reports",
+      "Works in the background, uses Chrome for you, writes reports",
       "Snippets, Words and 9 clipboard slots",
     ],
     popular: true,
@@ -86,9 +86,9 @@ const UPGRADE_PLAN_META: {
     name: "Power",
     planType: "power",
     planId: "power",
-    description: "For people who live in Lazur all day.",
+    description: "For people who use Lazur all day.",
     features: [
-      "60× more usage than free",
+      "60× more AI use than the trial",
       "Unlimited dictation",
       "Priority support",
       "Everything in Pro",
@@ -500,7 +500,7 @@ function BillingContent() {
                 <p className="mt-3 max-w-md text-[15px] leading-relaxed text-[var(--foreground-muted)]">
                   {onTrial
                     ? "Pick a plan before your trial ends and nothing changes. Checkout is secure; cancel anytime."
-                    : "Subscribe to keep your AI companion: questions, pointing, jobs and dictation."}
+                    : "Subscribe to keep your AI friend: questions, pointing, jobs and dictation."}
                 </p>
               </div>
               <BillingIntervalToggle

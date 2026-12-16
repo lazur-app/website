@@ -16,15 +16,15 @@ import styles from "./flock.module.css";
 
 /**
  * The /lab/2 hero. Same words as the homepage hero, set as a poster: the headline in a soft, slightly wonky
- * serif with "AI companion" as solid chrome letters, then a flock of metal cursors that lands as the
+ * serif with "AI friend" as solid chrome letters, then a flock of metal cursors that lands as the
  * word "lazur" and as each of the things Lazur does, then the Get Lazur button. The apps and the
  * film frames follow, as on the homepage.
  */
 
 /** The phrase in the headline that is set in chrome. */
-const CHROME_PHRASE = "AI companion";
+const CHROME_PHRASE = "AI friend";
 
-/** The headline's first line, with "AI companion" as chrome letters when the line has it. */
+/** The headline's first line, with "AI friend" as chrome letters when the line has it. */
 function TitleLine({ title }: { title: string }) {
   const i = title.indexOf(CHROME_PHRASE);
   if (i < 0) return <>{title}</>;

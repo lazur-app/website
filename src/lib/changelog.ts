@@ -266,7 +266,7 @@ export const RELEASES: Release[] = [
     version: "0.1.10",
     date: "2026-10-26",
     title: "Polish after the relaunch",
-    summary: "A quick round of fixes for the AI companion release, mostly about privacy between accounts and getting out of your way during setup.",
+    summary: "A quick round of fixes for the AI friend release, mostly about privacy between accounts and getting out of your way during setup.",
     sections: [
       {
         label: "Fixed",
@@ -283,7 +283,7 @@ export const RELEASES: Release[] = [
   {
     version: "0.1.9",
     date: "2026-10-04",
-    title: "Lazur becomes your AI companion",
+    title: "Lazur becomes your AI friend",
     summary:
       "The big one. Lazur moved into the notch and learned to see, talk and do. Hold a key, ask about anything on your screen, and it answers out loud, points at things and gets them done.",
     sections: [

@@ -352,6 +352,6 @@ Keep the keyboard for the last pass. Use it for code, symbols and any text that 
 
 Lazur is a voice assistant for the Mac. Hold fn to dictate clean, formatted text at your cursor in any app. It also includes snippets, a personal dictionary for names and terms, and clipboard slots. Dictation is unlimited on both paid plans.
 
-Hold ⌥⌘ to ask about anything on your screen, and Lazur answers out loud. It does not click buttons or operate other apps for you. Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available.
+Hold ⌥⌘ to ask about anything on your screen, and Lazur answers out loud. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available.
 
-The 7-day Pro trial needs no credit card, and it starts when you first open the app. Pro costs {{pro_month}} a month, or {{pro_year}} a year, with 250 AI actions. Power costs {{power_month}} a month, or {{power_year}} a year, with 1,000 AI actions. {{india_prices}} Check the [pricing page](/pricing) for the current plans. To run your own timed test, [download Lazur for Mac](/download).
+The 7-day Pro trial needs no credit card, and it starts when you first open the app. Pro costs {{pro_month}} a month, or {{pro_year}} a year. Power costs {{power_month}} a month, or {{power_year}} a year, with 6× the AI use of Pro. {{india_prices}} Check the [pricing page](/pricing) for the current plans. To run your own timed test, [download Lazur for Mac](/download).

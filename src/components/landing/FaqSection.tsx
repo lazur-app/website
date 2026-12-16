@@ -49,7 +49,7 @@ export function FaqSection() {
                       {item.question}
                     </span>
                     <span
-                      className={`grid h-8 w-8 shrink-0 place-items-center rounded-full transition-[transform,background-color] duration-200 ${
+                      className={`grid h-8 w-8 shrink-0 place-items-center rounded-full transition-[rotate,background-color,color] duration-300 ${
                         isOpen ? "rotate-45 bg-[#0c0b0a] text-white" : "bg-[#f3f1ec] text-[var(--foreground)]"
                       }`}
                       aria-hidden
@@ -58,14 +58,16 @@ export function FaqSection() {
                     </span>
                   </button>
                 </h3>
-                {isOpen ? (
-                  <div
-                    id={panelId}
-                    role="region"
-                    aria-labelledby={buttonId}
-                    className="px-6 pb-6 pr-14"
-                  >
-                    <p className="text-[16px] leading-relaxed text-[var(--foreground-muted)]">
+                {/* Always there, folded to nothing: the row grows from 0 to the answer's own height. */}
+                <div
+                  id={panelId}
+                  role="region"
+                  aria-labelledby={buttonId}
+                  inert={!isOpen}
+                  className={`grid transition-[grid-template-rows,opacity] duration-[340ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+                >
+                  <div className="min-h-0 overflow-hidden">
+                    <p className="px-6 pb-6 pr-14 text-[16px] leading-relaxed text-[var(--foreground-muted)]">
                       {item.answer}
                       {item.link ? (
                         <>
@@ -83,7 +85,7 @@ export function FaqSection() {
                       ) : null}
                     </p>
                   </div>
-                ) : null}
+                </div>
               </div>
             );
           })}

@@ -352,7 +352,7 @@ Measure progress by finished output, not by how ready you feel. Bounce a rough m
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold ⌥ ⌘ to ask about anything on screen, and it answers out loud. Ask where something is and it draws a circle and a label around it. Ask how to do something and it guides you one click at a time, waiting for each click.
 
-It does not click buttons or operate other apps for you. You still do the work. It is not a plugin or add-in for Logic Pro or Xcode.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. You still do the work. It is not a plugin or add-in for Logic Pro or Xcode.
 
 For this kind of learning, that split matters. The guide tells you what a control does. A screen-aware helper can show you where the control sits while you work in your own project.
 

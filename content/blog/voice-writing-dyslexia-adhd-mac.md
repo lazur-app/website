@@ -328,4 +328,4 @@ Lazur is a voice assistant for the Mac that lives in the notch. Dictation is one
 
 It does not change the research above, and it does not treat dyslexia or ADHD. It is one more way to get words down, so run the same two-week test with it that you would run with Apple's Dictation.
 
-It also helps when you get stuck on a menu. Ask Lazur to walk you through it, and it answers out loud. It does not click buttons or operate other apps for you. It listens and looks at the screen only while you hold the shortcut. [Download Lazur for Mac](/download) to try it next to Apple's built-in setting.
+It also helps when you get stuck on a menu. Ask Lazur to walk you through it, and it answers out loud. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It listens and looks at the screen only while you hold the shortcut. [Download Lazur for Mac](/download) to try it next to Apple's built-in setting.

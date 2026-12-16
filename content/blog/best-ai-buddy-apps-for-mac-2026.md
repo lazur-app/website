@@ -307,7 +307,7 @@ Match the app to the job, not to the logo. A pointing companion suits learning s
 
 **Choosing from a demo.** Demos show clean tasks. Test on a real task from your week, such as the report due on Thursday.
 
-**Ignoring limits.** Count your use for three days. Free plans cap what you can try, and paid plans cap actions too. Lazur's Pro plan includes 250 AI actions, which works out to about five a day over a 30-day month.
+**Ignoring limits.** Count your use for three days. Free plans cap what you can try, and paid plans have limits too. Lazur shows the share of your monthly AI allowance you have used, as a percentage.
 
 **Granting full access on day one.** Start with one folder, one app or one calendar. Add access only when a task needs it.
 
@@ -319,13 +319,13 @@ Match the app to the job, not to the logo. A pointing companion suits learning s
 
 ## Where Lazur fits, and what it costs
 
-Lazur is the companion on this list that lives in your MacBook's notch. Hold ⌥ ⌘, which means Option plus Command, and ask about anything on screen. Lazur answers out loud. Ask where something is, and it draws a circle and a label around it. Ask how to do something, and it guides you one click at a time, waiting for each click before the next step. It does not click buttons or operate other apps for you.
+Lazur is the companion on this list that lives in your MacBook's notch. Hold ⌥ ⌘, which means Option plus Command, and ask about anything on screen. Lazur answers out loud. Ask where something is, and it draws a circle and a label around it. Ask how to do something, and it guides you one click at a time, waiting for each click before the next step. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 
 Everyday requests work by voice too. You can set timers, add Apple Reminders and Calendar events, take notes, control music and volume, open apps and links, search the web, and run Shortcuts. Longer research runs in Lazur's own Chrome tabs through the Lazur for Chrome extension, then comes back with a summary and a report. Hold fn to dictate clean text at the cursor in any app.
 
 On privacy, Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models. A record of what you asked and did stays on your Mac.
 
-The trial is 7 days of Pro, with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions. {{india_prices}} Dictation is unlimited on both plans. Check the [pricing page](/pricing) for current details, or [download Lazur](/download) for macOS to start the trial.
+The trial is 7 days of Pro, with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year. Power costs {{power_month}}/month, or {{power_year}} a year, with 6× the AI use of Pro. {{india_prices}} Dictation is unlimited on both plans. Check the [pricing page](/pricing) for current details, or [download Lazur](/download) for macOS to start the trial.
 
 ## A one-week test before you choose
 

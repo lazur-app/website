@@ -44,7 +44,7 @@ faq:
       hold the shortcut, and it does not use your content to train AI models.
   - question: Does Lazur click buttons or send messages for me?
     answer: >-
-      No. Lazur does not click buttons or operate other apps for you. It drafts
+      No. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It drafts
       and types text at the cursor, answers out loud, and guides you through
       steps. You still press Send yourself.
 relatedSlugs:
@@ -360,7 +360,7 @@ Lazur describes its own handling this way. It listens and looks at the screen on
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold a key and talk. Lazur sees your screen, points at things, answers out loud, and helps with the work in any app. It drafts and types text at the cursor. Hold fn to dictate clean, formatted text in any app. Hold ⌥⌘ to ask about anything on screen.
 
-Lazur does not click buttons or operate other apps for you. It is not a plugin or add-in for any app. It runs on macOS, on Apple silicon and Intel. Windows is planned, not available. There is a trial, and no credit card is needed to start it.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It is not a plugin or add-in for any app. It runs on macOS, on Apple silicon and Intel. Windows is planned, not available. There is a trial, and no credit card is needed to start it.
 
 If that fits how you work, [download Lazur](/download) and run the thread test from the worked example above.
 

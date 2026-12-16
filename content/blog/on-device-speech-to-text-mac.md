@@ -314,7 +314,7 @@ If a vendor answers with a marketing phrase instead of a yes or no, treat that a
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Snippets, a personal dictionary, and clipboard slots are included, and dictation is unlimited on both plans. Pro is {{pro_month}} a month, or {{pro_year}} a year. Power is {{power_month}} a month, or {{power_year}} a year. {{india_prices}} See [pricing](/pricing) for the current details.
 
-Lazur listens and looks at your screen only while you hold the shortcut. When you hold ⌥ ⌘ to ask about something on screen, Lazur sends the audio and a screenshot to AI providers so it can answer. Lazur states that these are not stored, and that content is never used to train AI models. Lazur guides, points, answers out loud, and types text. It does not click buttons or operate other apps for you.
+Lazur listens and looks at your screen only while you hold the shortcut. When you hold ⌥ ⌘ to ask about something on screen, Lazur sends the audio and a screenshot to AI providers so it can answer. Lazur states that these are not stored, and that content is never used to train AI models. Lazur guides, points, answers out loud, and types text. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 
 For dictation, read Lazur's privacy policy on lazur.app before you use it on client or patient text. Then run the five-minute test above and check the answers against the questions in this guide. You can start with the [Lazur download](/download).
 

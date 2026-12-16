@@ -56,7 +56,7 @@ stats:
     sourceUrl: 'https://www.meta.com/help/subscriptions/1021145227643680/'
     sourceTitle: About Muse subscriptions (Meta Help Center)
   - value: '{{pro_month}}/month'
-    label: 'Lazur Pro plan, with 250 AI actions a month and unlimited dictation'
+    label: 'Lazur Pro plan, with unlimited dictation'
     sourceUrl: 'https://www.lazur.app/'
     sourceTitle: 'Lazur homepage: AI companion for Mac'
 sources:
@@ -239,7 +239,7 @@ It does four jobs that matter for this comparison:
 
 Lazur also dictates. Hold fn and speak, and clean, formatted text lands at your cursor in any app. You can add snippets, a personal dictionary and clipboard slots.
 
-Lazur does not click buttons, edit files, or operate other apps for you. It is not a plugin for any app. That limit shapes most of the comparison below.
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It is not a plugin for any app. That limit shapes most of the comparison below.
 
 ## Lazur vs Muse for Mac side by side
 
@@ -320,13 +320,13 @@ Three questions cover most privacy decisions for any AI assistant. Where does th
 
 ## Pricing and usage limits
 
-Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs {{pro_month}}/month, or {{pro_year}} a year, and includes 250 AI actions a month. Power costs {{power_month}}/month, or {{power_year}} a year, and includes 1,000 AI actions a month. {{india_prices}} Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
+Lazur has a 7-day Pro trial with no credit card. The trial starts when you first open the app. After that, Pro costs {{pro_month}}/month, or {{pro_year}} a year. Power costs {{power_month}}/month, or {{power_year}} a year, with 6× the AI use of Pro. {{india_prices}} Dictation is unlimited on both plans. Current plan details are on the [pricing page](/pricing).
 
 Muse is free to start, with weekly usage limits. Meta's help page says Muse is free with a usage limit, but it does not state the free cap. When you hit the limit, you can upgrade or wait. Meta gives no schedule for the allowance to refresh.
 
 The paid tiers in Meta's help center are Power at $20/month, with 500M Muse tokens per week, and Maximum at $100/month, with 3B Muse tokens per week. Meta also says its allowance increases as you upgrade. Muse and its subscriptions are in limited testing and are not available in all locations yet.
 
-Do not compare the two prices as if they measure the same thing. Lazur counts AI actions. Muse counts tokens. A busy week of quick questions uses up a monthly action count. A long agent task can use a large share of a weekly token allowance. Check each provider's current plan page before you commit.
+Do not compare the two prices as if they measure the same thing. Lazur shows a percentage of a monthly allowance. Muse counts tokens. Quick questions use a little of Lazur's allowance, and background jobs use more. A long agent task can use a large share of a weekly token allowance. Check each provider's current plan page before you commit.
 
 ## Name confusion and lookalike apps
 

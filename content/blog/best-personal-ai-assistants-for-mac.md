@@ -43,7 +43,7 @@ faq:
   - question: Does Lazur click buttons for me?
     answer: >-
       No. Lazur points, explains, and guides you one click at a time, waiting
-      for each click. It does not click buttons or operate other apps for you.
+      for each click. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 relatedSlugs:
   - private-ai-assistants-on-mac
   - ai-work-assistant-vs-dictation-app-vs-chatgpt

@@ -25,7 +25,7 @@ const host = (u) => {
 const rootDomain = (h) => h.split(".").slice(-2).join(".");
 
 /** Lazur prices that may appear anywhere: plan monthly, annual per month, annual totals, trial. */
-const LAZUR_PRICES = new Set([0, ...LAZUR.plans.flatMap((p) => [p.monthly, p.annualPerMonth]), 180, 1152]);
+const LAZUR_PRICES = new Set([0, ...LAZUR.plans.flatMap((p) => [p.monthly, p.annualPerMonth, p.annual])]);
 
 /**
  * @param {any} page

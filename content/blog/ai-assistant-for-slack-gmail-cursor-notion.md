@@ -360,7 +360,7 @@ The connectors above only reach the apps they support. For everything else on yo
 
 Hold ⌥ ⌘ to ask about anything on screen, and Lazur answers out loud. Ask where something is, and it draws a circle and a label around it. Ask how to do something, and it guides you one click at a time, waiting for each click. Hold fn to dictate clean text at the cursor in any app.
 
-Lazur guides, points, explains, answers out loud, drafts and types text. It does not click buttons or operate other apps for you. It is not a plugin for Slack, Gmail, Cursor, or Notion, and it has no partnership with any of them.
+Lazur guides, points, explains, answers out loud, drafts and types text. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It is not a plugin for Slack, Gmail, Cursor, or Notion, and it has no partnership with any of them.
 
 It listens and looks at your screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models. Lazur runs on macOS, on Apple silicon and Intel Macs. Windows is planned, not available.
 

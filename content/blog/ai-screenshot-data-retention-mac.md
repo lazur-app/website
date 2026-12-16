@@ -354,6 +354,6 @@ Some privacy pages answer only the first two questions. Look for the other three
 
 Lazur is a voice assistant for the Mac that lives in the notch. You hold ⌥⌘ to ask about anything on screen. It answers out loud. It listens and looks at the screen only while you hold the shortcut.
 
-Its privacy description says audio and the screenshot go to AI providers so they can answer you, and are not stored. It also says content is never used to train AI models. Memory of what you asked and did is kept on your Mac. It does not click buttons or operate other apps for you.
+Its privacy description says audio and the screenshot go to AI providers so they can answer you, and are not stored. It also says content is never used to train AI models. Memory of what you asked and did is kept on your Mac. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 
 Run the five questions above against that description before you decide. If the answers fit how you work, [download Lazur](/download) and test it on a screen with nothing sensitive first.

@@ -342,4 +342,4 @@ This study does not test Mac dictation, long documents, or your own voice. Treat
 
 Apple's dictation is built into macOS, and it covers the setup described above. Lazur is a separate Mac app. Hold fn to dictate clean, formatted text at the cursor in any app. Lazur also keeps snippets, a personal dictionary, and clipboard slots, and you can hold ⌥ ⌘ to ask about anything on screen.
 
-If you run both, give them different keys. Two tools that want the same Fn press will fight, and you will blame the wrong one. Lazur guides, points, answers out loud, and drafts text. It does not click buttons or operate other apps for you. You can get it from the [download page](/download), and plan details are on the [pricing page](/pricing).
+If you run both, give them different keys. Two tools that want the same Fn press will fight, and you will blame the wrong one. Lazur guides, points, answers out loud, and drafts text. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. You can get it from the [download page](/download), and plan details are on the [pricing page](/pricing).

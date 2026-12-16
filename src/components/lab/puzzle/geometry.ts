@@ -74,10 +74,10 @@ export type Piece = {
 };
 
 export const PIECES: Piece[] = [
-  { verb: "transcribes", tone: "ruby", center: [88, 34], text: [91, 31], span: [0, 176 + KNOB_OUT] },
-  { verb: "remembers", tone: "indigo", center: [264, 34], text: [279, 31], span: [176, 352] },
-  { verb: "executes", tone: "ember", center: [88, 102], text: [80, 108], span: [0, 176] },
-  { verb: "teaches", tone: "teal", center: [264, 102], text: [266, 110], span: [176 - KNOB_OUT, 352] },
+  { verb: "tasks", tone: "ruby", center: [88, 34], text: [91, 31], span: [0, 176 + KNOB_OUT] },
+  { verb: "guides", tone: "indigo", center: [264, 34], text: [279, 31], span: [176, 352] },
+  { verb: "dictation", tone: "ember", center: [88, 102], text: [80, 108], span: [0, 176] },
+  { verb: "answers", tone: "teal", center: [264, 102], text: [266, 110], span: [176 - KNOB_OUT, 352] },
 ];
 
 /** Deep jewel metals: lip of light, bright band, body, shade, horizon. */

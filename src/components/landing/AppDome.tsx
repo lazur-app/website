@@ -14,10 +14,10 @@ const BLACK_LOGOS = new Set(["github", "x", "notion", "cursor", "openai", "inter
 /** Three times round, so the rim of the very large circle stays evenly beaded. */
 const BEADS = [...APPS, ...APPS, ...APPS];
 
-export function AppDome({ mono = false, behind = false }: { mono?: boolean; /** Sits behind the launch film: no top gap, no label (the band shows it lower down). */ behind?: boolean }) {
+export function AppDome({ mono = false, behind = false, sky = false }: { /** No dark dome: the logos ride over the hero's sky in their own colours. */ sky?: boolean; mono?: boolean; /** Sits behind the launch film: no top gap, no label (the band shows it lower down). */ behind?: boolean }) {
   return (
     <section className={`app-dome ${behind ? "" : "mt-12 md:mt-16"}`} aria-label="Apps Lazur works in">
-      <div className="app-dome__body" aria-hidden />
+      {sky ? null : <div className="app-dome__body" aria-hidden />}
       <div className="app-dome__ring">
         {BEADS.map((app, i) => (
           <img
@@ -25,7 +25,7 @@ export function AppDome({ mono = false, behind = false }: { mono?: boolean; /** 
             src={`/app-logos/${app.slug}.svg`}
             alt={i < APPS.length ? app.name : ""}
             decoding="async"
-            className={`app-dome__logo ${mono ? "app-dome__logo--mono" : ""} ${BLACK_LOGOS.has(app.slug) ? "app-dome__logo--flip" : ""}`}
+            className={`app-dome__logo ${mono ? "app-dome__logo--mono" : ""} ${!sky && BLACK_LOGOS.has(app.slug) ? "app-dome__logo--flip" : ""}`}
             style={{ "--a": `${(i * 360) / BEADS.length}deg` } as CSSProperties}
           />
         ))}

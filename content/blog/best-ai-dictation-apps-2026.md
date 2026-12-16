@@ -337,7 +337,7 @@ Here is how the numbers can look. App A took 3 minutes to speak and 4 minutes to
 
 Lazur is a voice assistant for Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Snippets, a personal dictionary, and clipboard slots help with the names and phrases you repeat.
 
-Lazur also helps with what is on your screen. Hold ⌥ ⌘, which is Option and Command, and ask your question. Lazur answers out loud. Ask where something is, and it draws a circle and a label around it. Ask how to do something, and Lazur guides you one click at a time, waiting for each click. It does not click buttons or operate other apps for you.
+Lazur also helps with what is on your screen. Hold ⌥ ⌘, which is Option and Command, and ask your question. Lazur answers out loud. Ask where something is, and it draws a circle and a label around it. Ask how to do something, and Lazur guides you one click at a time, waiting for each click. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final.
 
 Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer you, and they are not stored. Content is never used to train AI models.
 

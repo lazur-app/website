@@ -339,11 +339,11 @@ Editing is the fourth problem. Most people try to dictate and edit in the same p
 
 Lazur is a voice assistant for the Mac. Hold fn to dictate clean, formatted text at the cursor in any app. It also has snippets, a personal dictionary, and clipboard slots. For developer writing, the dictionary and snippets matter most. Add your service names once. Save your PR template as a snippet, then speak the summary into it.
 
-Lazur also works as a question tool. Hold ⌥ ⌘ to ask about anything on your screen, and Lazur answers out loud. That helps when you are writing a prompt and need to know what an error means. Lazur does not click buttons, edit files, or operate other apps for you. It is not a plugin or add-in for Cursor or any other app, and it has no partnership with any app maker.
+Lazur also works as a question tool. Hold ⌥ ⌘ to ask about anything on your screen, and Lazur answers out loud. That helps when you are writing a prompt and need to know what an error means. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. It is not a plugin or add-in for Cursor or any other app, and it has no partnership with any app maker.
 
 Lazur listens and looks at the screen only while you hold the shortcut. Audio and the screenshot go to AI providers to answer, and they are not stored. Content is never used to train AI models. Those are the product facts as stated on the site. Still, keep secrets out of any voice tool.
 
-Lazur for Mac starts with a 7-day Pro trial that needs no credit card. The trial starts when you first open the app. Pro costs {{pro_month}} a month, or {{pro_year}} a year, with 250 AI actions. {{india_prices}} Dictation is unlimited on Pro and on Power. Check the [pricing page](/pricing), then [download Lazur for Mac](/download) if it fits your workflow. For more on coding tasks, read the [AI assistant for developers guide](/blog/ai-assistant-for-developers-and-coding-tasks). You can also see [Lazur for Cursor](/apps/cursor) or the developer page.
+Lazur for Mac starts with a 7-day Pro trial that needs no credit card. The trial starts when you first open the app. Pro costs {{pro_month}} a month, or {{pro_year}} a year. {{india_prices}} Dictation is unlimited on Pro and on Power. Check the [pricing page](/pricing), then [download Lazur for Mac](/download) if it fits your workflow. For more on coding tasks, read the [AI assistant for developers guide](/blog/ai-assistant-for-developers-and-coding-tasks). You can also see [Lazur for Cursor](/apps/cursor) or the developer page.
 
 ## A one-week test before you decide
 

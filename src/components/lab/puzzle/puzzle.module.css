@@ -362,3 +362,151 @@
   background-image: none;
   -webkit-text-fill-color: #ffffff;
 }
+
+/* ------------------------------------------------------------------ the keys you hold */
+
+.key {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 42px;
+  padding-inline: 14px;
+  border-radius: 12px;
+  border: 1.5px solid #1c1917;
+  background: #ffffff;
+  color: #1c1917;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  box-shadow: 0 3px 0 #1c1917;
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.1s ease,
+    background-color 0.1s ease,
+    color 0.1s ease;
+}
+
+.keyIdle {
+  animation: hold-keys 4.5s ease-in-out infinite;
+}
+
+.keyDown {
+  transform: translateY(3px);
+  background: #1c1917;
+  color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.22);
+}
+
+@keyframes hold-keys {
+  0%,
+  52%,
+  92%,
+  100% {
+    transform: none;
+    background-color: #ffffff;
+    color: #1c1917;
+    box-shadow: 0 3px 0 #1c1917;
+  }
+  57%,
+  87% {
+    transform: translateY(3px);
+    background-color: #1c1917;
+    color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.22);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .keyIdle {
+    animation: none;
+  }
+}
+
+/* The painted sky behind the hero (HeroBackdrop): a gradient in the painting's colours, clouds on top. */
+.sky {
+  --h: max(56vw, 860px); /* the height of a bank of clouds */
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+  background: linear-gradient(to bottom, #c5dae9 0, #c6dcea 160px, #dadee1 320px, #f3e2d3 480px, #fee1c8 660px, #ffe6d0 1000px, #fbeadd 100%);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 420px), rgba(0, 0, 0, 0.55) calc(100% - 190px), transparent);
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 420px), rgba(0, 0, 0, 0.55) calc(100% - 190px), transparent);
+}
+.bank {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--h);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent);
+}
+.bankLow {
+  --h: max(46vw, 640px);
+  inset: auto 0 0;
+  transform: scaleX(-1);
+  opacity: 0.85;
+}
+.cloudLayer {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+/* Set a little outside the edge, so a leaning cloud never shows where it ends. */
+.cloudLeft,
+.cloudRight,
+.wisps {
+  position: absolute;
+  bottom: -24px;
+  height: calc(var(--h) + 24px);
+  background: center / 100% 100% no-repeat;
+}
+.cloudLeft,
+.cloudRight {
+  width: calc(var(--h) * 0.889);
+}
+.cloudLeft {
+  left: -76px;
+  background-image: url("/hero-bg/clouds-left.webp");
+  animation: cloud-drift 19s ease-in-out infinite alternate;
+}
+.cloudRight {
+  right: -76px;
+  background-image: url("/hero-bg/clouds-right.webp");
+  animation: cloud-drift 25s ease-in-out -9s infinite alternate-reverse;
+}
+.wisps {
+  left: 50%;
+  width: calc(var(--h) * 1.778);
+  margin-left: calc(var(--h) * -0.889);
+  background-image: url("/hero-bg/wisps.webp");
+  animation: wisp-drift 38s ease-in-out -12s infinite alternate;
+}
+.sky[data-still] * {
+  animation-play-state: paused;
+}
+@keyframes cloud-drift {
+  from { transform: translate3d(-14px, 5px, 0); }
+  to { transform: translate3d(16px, -7px, 0); }
+}
+@keyframes wisp-drift {
+  from { transform: translate3d(-50px, 0, 0); }
+  to { transform: translate3d(60px, -8px, 0); }
+}
+@media (max-width: 767px) {
+  .bank { --h: 620px; top: 240px; }
+  .bankLow { --h: 460px; top: auto; }
+  .cloudLeft { left: -70px; }
+  .cloudRight { right: -70px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cloudLeft,
+  .cloudRight,
+  .wisps { animation: none; }
+}
+
+/* "AI friend" in a soft off-black gray; the red line under it does the pointing. */
+.friendInk {
+  color: #4a4744;
+}

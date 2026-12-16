@@ -363,4 +363,4 @@ If you draft in Word, see [how to use dictation in Word on Mac](/how-to/use-dict
 
 Lazur is a voice assistant for the Mac that lives in the notch. Hold fn to dictate clean, formatted text at the cursor in any app. Dictation is part of Lazur, not the whole product. Hold ⌥ ⌘ when you want Lazur to look at your screen and answer out loud. It listens and looks at the screen only while you hold the shortcut.
 
-Lazur does not click buttons or operate other apps for you. You still make the changes yourself. Test any dictation tool with a real pause before you trust it with a long draft. You can [download Lazur for the Mac](/download) and check plans on the [pricing page](/pricing).
+For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. You still make the changes yourself. Test any dictation tool with a real pause before you trust it with a long draft. You can [download Lazur for the Mac](/download) and check plans on the [pricing page](/pricing).

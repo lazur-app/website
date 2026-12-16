@@ -4,13 +4,13 @@ export const SITE_URL = "https://www.lazur.app";
 export const SITE_NAME = "Lazur";
 
 export const DEFAULT_TITLE =
-  "Lazur: your AI companion by your cursor | AI assistant for Mac";
+  "Lazur: your AI friend by your cursor | AI assistant for Mac";
 
 export const DEFAULT_DESCRIPTION =
   "Hold a key and talk. Lazur sees your screen, points at things, answers out loud and gets things done in any Mac app: timers, reminders, background research and dictation.";
 
 export const OG_DESCRIPTION =
-  "Your AI companion, right at the notch or by your cursor. Hold a key and talk: Lazur sees your screen, points at things and gets things done in any Mac app.";
+  "Your AI friend, right at the notch or by your cursor. Hold a key and talk: Lazur sees your screen, points at things and gets things done in any Mac app.";
 
 /**
  * Link preview cards, one set per page, each in three sizes (public/og/<page>-<size>.jpg):
@@ -23,7 +23,7 @@ export const OG_DESCRIPTION =
 export type SharePage = "home" | "team" | "download" | "pricing";
 
 const SHARE_ALT: Record<SharePage, string> = {
-  home: "Lazur: your AI companion, right by your cursor. The Lazur wordmark as a jigsaw with Vaidik, Veer and Ayush sitting on it.",
+  home: "Lazur: your AI friend, right by your cursor. The Lazur wordmark as a jigsaw with Vaidik, Veer and Ayush sitting on it.",
   team: "The three of us behind Lazur: photos of Vaidik, Veer and Ayush.",
   download: "Get Lazur on your Mac: one download, free 7-day Pro trial, no card.",
   pricing: `Lazur pricing: ${PRICING_TOKENS.trial_days} days free, then ${PRICING_TOKENS.pro_month} a month for Pro.`,
@@ -34,10 +34,10 @@ export function shareImages(page: SharePage) {
   const alt = SHARE_ALT[page];
   return {
     openGraph: [
-      { url: `/og/${page}-og.jpg`, width: 1200, height: 630, alt, type: "image/jpeg" },
-      { url: `/og/${page}-square.jpg`, width: 1200, height: 1200, alt, type: "image/jpeg" },
+      { url: `/og/${page}-og.jpg?v=2`, width: 1200, height: 630, alt, type: "image/jpeg" },
+      { url: `/og/${page}-square.jpg?v=2`, width: 1200, height: 1200, alt, type: "image/jpeg" },
     ],
-    twitter: [{ url: `/og/${page}-x.jpg`, width: 1200, height: 675, alt }],
+    twitter: [{ url: `/og/${page}-x.jpg?v=2`, width: 1200, height: 675, alt }],
   };
 }
 

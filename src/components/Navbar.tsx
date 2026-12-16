@@ -35,7 +35,7 @@ export function Navbar() {
   const ext = base ? ({ target: "_blank", rel: "noopener" } as const) : {};
   const { user, loading, isAuthenticated } = useAuth();
   const windows = useIsWindowsVisitor();
-  const downloadLabel = windows ? WINDOWS_WAITLIST_LABEL : "Meet my companion";
+  const downloadLabel = windows ? WINDOWS_WAITLIST_LABEL : "Get Lazur";
   const PlatformIcon = windows ? WindowsIcon : AppleIcon;
   const pathname = usePathname();
   // The menu remembers the page it was opened on, so it closes by itself on navigation (and on Escape, below).

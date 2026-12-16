@@ -351,7 +351,7 @@ If you need to stop, press Escape before you walk away. That ends the session cl
 
 Lazur handles dictation in any app. Hold fn and speak. Lazur types clean, formatted text at the cursor, so the same routine works in whichever app has focus. Snippets and a personal dictionary handle the phrases you repeat, such as a signature or a product name the engine keeps misspelling. Clipboard slots keep reusable text ready for the next message.
 
-Hold ⌥ ⌘ when you need help with something on screen. Lazur answers out loud. It does not click buttons or operate other apps for you. You still read the message and send it yourself.
+Hold ⌥ ⌘ when you need help with something on screen. Lazur answers out loud. For longer jobs, Lazur works in its own Chrome tabs, and it asks before anything final. You still read the message and send it yourself.
 
 There is a 7-day Pro trial with no credit card. It starts when you first open the app. Pro costs {{pro_month}}/month, or {{pro_year}} a year. {{india_prices}} Dictation is unlimited on both plans. Compare the plans on the [pricing page](/pricing), then [download Lazur](/download) for Mac. It runs on Apple silicon and Intel Macs. Windows is planned, not available.
 

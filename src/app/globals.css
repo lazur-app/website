@@ -4259,3 +4259,107 @@ body::-webkit-scrollbar {
 .site-lowercase .keep-case *:not(input):not(textarea):not(code):not(pre):not(kbd) {
   text-transform: none !important;
 }
+
+/* Pages that arrive as you scroll (components/Alive.tsx) */
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-rise="wait"] {
+    opacity: 0 !important;
+  }
+  /* The title of a page, as it opens. */
+  main h1 {
+    animation: page-title 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  main h1 + p {
+    animation: page-title 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.07s backwards;
+  }
+  [data-rise="off"] h1,
+  [data-rise="off"] h1 + p {
+    animation: none;
+  }
+}
+@keyframes page-title {
+  from {
+    opacity: 0.01;
+    translate: 0 16px;
+  }
+}
+.alive-pen {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 40;
+  width: 26px;
+  height: 26px;
+  opacity: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 6px rgba(225, 29, 72, 0.35));
+}
+/* While a <details> is closing, its marker is already on the way back. */
+details[data-closing] > summary > svg {
+  rotate: 0deg !important;
+}
+.seo-faq details[data-closing] > summary::after {
+  content: "+";
+}
+
+/* A price rolling to its new number (components/pricing/RollingPrice.tsx) */
+.price-roll {
+  display: inline-flex;
+  vertical-align: top;
+}
+.price-roll__slot {
+  display: inline-grid;
+  height: 1em;
+  clip-path: inset(-0.06em -0.12em);
+}
+.price-roll__wheel {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  animation: price-roll 0.7s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+.price-roll__wheel > span {
+  height: 1.2em;
+  flex: none;
+  line-height: 1;
+}
+.price-roll__slot--open {
+  animation: price-slot 0.3s ease-out both;
+}
+.price-roll__slot--shut {
+  animation: price-slot 0.3s ease-in reverse both;
+}
+@keyframes price-roll {
+  to {
+    transform: translateY(calc(var(--steps) * -1.2em));
+  }
+}
+@keyframes price-slot {
+  from {
+    max-width: 0;
+    opacity: 0;
+  }
+  to {
+    max-width: 0.75em;
+    opacity: 1;
+  }
+}
+@keyframes price-note {
+  from {
+    opacity: 0;
+    translate: 0 6px;
+  }
+}
+.price-note {
+  animation: price-note 0.35s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .price-roll__wheel,
+  .price-roll__slot {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+  }
+  .price-note {
+    animation: none;
+  }
+}

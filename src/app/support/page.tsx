@@ -64,7 +64,7 @@ export default function SupportPage() {
                   , open it and sign in with Google from the notch.
                 </>,
                 "Lazur asks for Microphone, Accessibility and Screen Recording. If a step doesn't work, check those in System Settings → Privacy & Security, then quit and reopen Lazur.",
-                "Hold control + fn to dictate anywhere. Hold your command shortcut to ask about your screen. Settings → General → Restart onboarding walks you through it again.",
+                "Hold fn to dictate anywhere. Hold your command shortcut to ask about your screen. Settings → General → Restart onboarding walks you through it again.",
               ]}
             />
           ),

@@ -107,7 +107,7 @@ function PricingArt() {
         </div>
         <div className="px-6 pb-8 pt-6">
           <p className="font-display text-[38px] font-medium leading-none tracking-[-0.04em]">pro</p>
-          <p className="mt-2 text-[20px] text-[var(--foreground-muted)]">speak all day. no word math.</p>
+          <p className="mt-2 text-[20px] text-[var(--foreground-muted)]">talk all day. no word limits.</p>
           <p className="mt-5 font-display text-[88px] font-medium leading-none tracking-[-0.05em]">$18</p>
           <p className="mt-2 text-[18px] text-[var(--foreground-muted)]">a month, after 3 free days</p>
         </div>
@@ -124,7 +124,7 @@ const COPY: Record<Variant, { title: React.ReactNode; sub: string }> = {
       <>
         your{" "}
         <span className="relative inline-block whitespace-nowrap">
-          ai companion
+          ai friend
           <HandUnderline show color={INK} delay={0} duration={0.01} offset={2} />
         </span>
         ,<br />
@@ -145,7 +145,7 @@ const COPY: Record<Variant, { title: React.ReactNode; sub: string }> = {
         </span>
       </>
     ),
-    sub: "vaidik, veer and ayush, building the companion that sits by your cursor.",
+    sub: "vaidik, veer and ayush, building the friend that sits by your cursor.",
   },
   download: {
     title: (

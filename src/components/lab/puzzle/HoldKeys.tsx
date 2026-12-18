@@ -34,19 +34,19 @@ export function HoldKeys() {
   const touched = option || command;
   const key = (down: boolean) => `${styles.key} ${touched ? "" : styles.keyIdle} ${down ? styles.keyDown : ""}`;
 
+  // Sits inside the subtitle sentence: "hold ⌥ option ⌘ command and say it. …"
   return (
-    <div className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 font-display text-[15px] font-medium tracking-[-0.01em] text-[#3d3935]">
-      <span>hold</span>
-      <span className="flex items-center gap-2">
+    <>
+      hold{" "}
+      <span className="whitespace-nowrap">
         <kbd className={key(option)}>
           <span aria-hidden>⌥</span>option
-        </kbd>
-        <span aria-hidden>+</span>
+        </kbd>{" "}
         <kbd className={key(command)}>
           <span aria-hidden>⌘</span>command
         </kbd>
-      </span>
-      <span>→ say it → it&apos;s done</span>
-    </div>
+      </span>{" "}
+      and say it.{" "}
+    </>
   );
 }

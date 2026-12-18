@@ -94,11 +94,12 @@ export function PuzzleHero({ flat = false }: { flat?: boolean }) {
         </h1>
         <p
           key={`sub-${persona.id}`}
-          className="mt-5 max-w-[34rem] font-display text-[clamp(0.98rem,1.4vw,1.12rem)] font-medium leading-snug tracking-[-0.02em] text-[#3d3935]"
+          className="mt-5 max-w-[42rem] font-display text-[clamp(0.98rem,1.4vw,1.12rem)] font-medium leading-[1.75] tracking-[-0.02em] text-[#3d3935]"
         >
+          {/* The keys you hold sit inside the sentence, so the subtitle and the shortcut are one line of thought. */}
+          <HoldKeys />
           {persona.sub}
         </p>
-        <HoldKeys />
       </div>
 
       {/* The four things Lazur does lock together into one: the "Get Lazur" button, the only one in the hero at every width. */}

@@ -35,6 +35,7 @@ const footerLinks = {
   ],
   Company: [
     { href: "/team", label: "Team" },
+    { href: "/careers", label: "Jobs" },
     { href: "/changelog", label: "Changelog" },
   ],
   Legal: [

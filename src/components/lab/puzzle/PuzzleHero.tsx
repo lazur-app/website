@@ -71,7 +71,7 @@ export function PuzzleHero({ flat = false }: { flat?: boolean }) {
         {/* Painted straight away with the HTML (no entrance): it is the page's Largest Contentful Paint. */}
         <h1
           key={persona.id}
-          className={`${flat ? "font-sans font-bold leading-[1.04] tracking-[-0.05em]" : `${styles.headline} font-medium leading-[0.98] tracking-[-0.04em]`} max-w-5xl text-[clamp(2.1rem,4.5vw,4.1rem)] text-[var(--foreground)]`}
+          className={`${flat ? "font-sans font-bold leading-[1.04] tracking-[-0.05em]" : `${styles.headline} font-medium leading-[0.98] tracking-[-0.04em]`} max-w-5xl text-[clamp(2.3rem,4.95vw,4.5rem)] text-[var(--foreground)]`}
         >
           <TitleLine title={persona.title} marker={flat} phrase={phrase} underlined={underlined} />
           <br />
@@ -94,11 +94,11 @@ export function PuzzleHero({ flat = false }: { flat?: boolean }) {
         </h1>
         <p
           key={`sub-${persona.id}`}
-          className="mt-5 max-w-[42rem] font-display text-[clamp(0.98rem,1.4vw,1.12rem)] font-medium leading-[1.75] tracking-[-0.02em] text-[#3d3935]"
+          className="mt-5 max-w-[42rem] font-display text-[clamp(0.98rem,1.4vw,1.12rem)] font-medium leading-snug tracking-[-0.02em] text-[#3d3935]"
         >
-          {/* The keys you hold sit inside the sentence, so the subtitle and the shortcut are one line of thought. */}
+          {/* One short sentence: the keys you hold are words in it, then what Lazur does. */}
           <HoldKeys />
-          {persona.sub}
+          Lazur sees your screen and does it, in any app.
         </p>
       </div>
 
@@ -111,22 +111,16 @@ export function PuzzleHero({ flat = false }: { flat?: boolean }) {
           logos ride across the sky behind it, level with the middle of the film. */}
       <div className="landing-container relative z-10 mt-6 md:mt-10">
         <div ref={demo} data-guide-section="demo" className="relative mx-auto w-full max-w-4xl">
-          {/* A soft black shadow behind the film. */}
-          <div
-            className="pointer-events-none absolute inset-0 -z-10 rounded-[18px]"
-            style={{ boxShadow: "0 0 60px 2px rgba(12,11,10,0.16), 0 22px 90px 4px rgba(12,11,10,0.2)" }}
-            aria-hidden
-          />
           <LaunchFilm guide="demo-screen" dark={false} label="" />
         </div>
       </div>
-      {/* Pulled up by half the film's height (its width is min(56rem, 100vw - gutters), its shape 1480:1080). */}
-      <div style={{ marginTop: "calc(-0.365 * min(56rem, 100vw - 2.5rem) - 70px)" }}>
+      {/* Pulled up by half the film's height (its width is min(56rem, 100vw - gutters), its shape 16:9). */}
+      <div style={{ marginTop: "calc(-0.28125 * min(56rem, 100vw - 2.5rem) - 70px)" }}>
         <AppDome behind sky />
       </div>
       <div className="pb-24 md:pb-32">
         {/* Below the film's bottom edge, which hangs into the band. */}
-        <p className="text-center text-[15px] font-medium text-[#3d3935]" style={{ paddingTop: "max(16px, calc(0.365 * min(56rem, 100vw - 2.5rem) - 260px + 70px + 28px))" }}>
+        <p className="text-center text-[15px] font-medium text-[#3d3935]" style={{ paddingTop: "max(16px, calc(0.28125 * min(56rem, 100vw - 2.5rem) - 260px + 70px + 28px))" }}>
           works in every app on your Mac
         </p>
       </div>

@@ -2,12 +2,12 @@
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 
-/** The launch film. Local file in development, the releases CDN in production (videos aren't committed). */
+/**
+ * The launch film, from the releases CDN (R2 bucket lazur-releases; videos aren't committed). A new cut
+ * gets a new file name, because the CDN caches each file for a year.
+ */
 export function getLaunchFilmSrc(): string {
-  return (
-    process.env.NEXT_PUBLIC_LAUNCH_FILM_URL?.trim() ||
-    (process.env.NODE_ENV === "development" ? "/videos/lazur-launch.mp4" : "https://releases.lazur.app/videos/lazur-launch.mp4")
-  );
+  return process.env.NEXT_PUBLIC_LAUNCH_FILM_URL?.trim() || "https://releases.lazur.app/videos/lazur-launch-v2.mp4";
 }
 
 /**
@@ -23,7 +23,13 @@ export function LaunchFilm({ guide, label = "lazur-launch.mp4", dark = true }: {
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
   const [hover, setHover] = useState(false);
-  const [pill, setPill] = useState<{ x: number; y: number } | null>(null);
+  // The "play video" pill follows the pointer without re-rendering: a frame loop eases it toward the
+  // pointer (or back to the middle when the pointer leaves) and moves it with a transform. Positions are
+  // offsets from the middle of the film, so a resize keeps a resting pill centred.
+  const pill = useRef<HTMLSpanElement>(null);
+  const pillTarget = useRef<{ x: number; y: number } | null>(null);
+  const pillAt = useRef<{ x: number; y: number } | null>(null);
+  const pillFrame = useRef(0);
   const [progress, setProgress] = useState(0);
 
   // The silent preview only runs while the film is on screen.
@@ -98,9 +104,27 @@ export function LaunchFilm({ guide, label = "lazur-launch.mp4", dark = true }: {
     el.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * el.duration;
   };
 
+  const pillStep = () => {
+    pillFrame.current = 0;
+    const el = pill.current;
+    if (!el) return;
+    const to = pillTarget.current ?? { x: 0, y: 0 };
+    const at = pillAt.current ?? { x: 0, y: 0 };
+    const next = { x: at.x + (to.x - at.x) * 0.35, y: at.y + (to.y - at.y) * 0.35 };
+    const done = Math.abs(to.x - next.x) < 0.3 && Math.abs(to.y - next.y) < 0.3;
+    pillAt.current = done ? to : next;
+    el.style.transform = `translate3d(${pillAt.current.x}px, ${pillAt.current.y}px, 0) translate(-50%, -50%)`;
+    if (!done) pillFrame.current = requestAnimationFrame(pillStep);
+  };
+  const pillGo = (to: { x: number; y: number } | null) => {
+    pillTarget.current = to;
+    if (!pillFrame.current) pillFrame.current = requestAnimationFrame(pillStep);
+  };
+  useEffect(() => () => cancelAnimationFrame(pillFrame.current), []);
+
   const move = (e: PointerEvent<HTMLDivElement>) => {
     const r = box.current?.getBoundingClientRect();
-    if (r) setPill({ x: e.clientX - r.left, y: e.clientY - r.top });
+    if (r) pillGo({ x: e.clientX - r.left - r.width / 2, y: e.clientY - r.top - r.height / 2 });
   };
 
   return (
@@ -111,7 +135,7 @@ export function LaunchFilm({ guide, label = "lazur-launch.mp4", dark = true }: {
         onPointerEnter={() => setHover(true)}
         onPointerLeave={() => {
           setHover(false);
-          setPill(null);
+          pillGo(null);
         }}
         onPointerMove={move}
         onClick={toggle}
@@ -124,14 +148,13 @@ export function LaunchFilm({ guide, label = "lazur-launch.mp4", dark = true }: {
             toggle();
           }
         }}
-        className={`frame-apple ${dark ? "frame-apple-dark" : ""} relative aspect-[1480/1080] w-full select-none bg-[#0c0b0a] outline-none focus-visible:ring-2 focus-visible:ring-[#6B4BFC] ${
+        className={`relative isolate aspect-video w-full select-none overflow-hidden rounded-[18px] border-[1.5px] ${dark ? "border-white/20" : "border-[#1c1917]"} bg-[#0c0b0a] shadow-[0_18px_50px_-18px_rgba(12,11,10,0.35)] outline-none focus-visible:ring-2 focus-visible:ring-[#6B4BFC] ${
           started ? "cursor-pointer" : "cursor-none"
         }`}
       >
         <video
           ref={video}
-          className="absolute top-0 h-full max-w-none"
-          style={{ width: "129.73%", left: "-14.86%" }}
+          className="absolute inset-0 h-full w-full object-cover"
           src={getLaunchFilmSrc()}
           poster="/launch-film-poster.jpg"
           playsInline
@@ -143,8 +166,9 @@ export function LaunchFilm({ guide, label = "lazur-launch.mp4", dark = true }: {
         {/* Before it starts: the pill follows the pointer (or sits in the middle on touch). */}
         {!started && (
           <span
-            className="pointer-events-none absolute z-10 inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-[14px] font-semibold text-[#1c1917] shadow-[0_8px_24px_rgba(0,0,0,0.25)] backdrop-blur transition-[left,top] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
-            style={{ left: pill ? pill.x : "50%", top: pill ? pill.y : "50%" }}
+            ref={pill}
+            className="pointer-events-none absolute left-1/2 top-1/2 z-10 inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-[14px] font-semibold text-[#1c1917] shadow-[0_8px_24px_rgba(0,0,0,0.25)] backdrop-blur will-change-transform"
+            style={{ transform: "translate3d(0px, 0px, 0) translate(-50%, -50%)" }}
           >
             <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 fill-current" aria-hidden>
               <path d="M7 4.5v15l12-7.5z" />

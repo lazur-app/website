@@ -1,11 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import styles from "./puzzle.module.css";
 
 /**
- * The shortcut under the headline: the two keys you hold to talk to Lazur. They press themselves
- * down together now and then, and light up for real while the visitor holds them.
+ * The shortcut at the start of the hero subtitle: the two keys you hold to talk to Lazur, written as
+ * words. They light up while the visitor holds them.
  */
 export function HoldKeys() {
   const [option, setOption] = useState(false);
@@ -31,22 +30,17 @@ export function HoldKeys() {
     };
   }, []);
 
-  const touched = option || command;
-  const key = (down: boolean) => `${styles.key} ${touched ? "" : styles.keyIdle} ${down ? styles.keyDown : ""}`;
+  // Plain words in the sentence, not key caps: each word turns rose while the visitor holds that key.
+  const word = (down: boolean) =>
+    `font-semibold transition-colors duration-150 ${down ? "text-[#e11d48]" : "text-[#1c1917]"}`;
 
-  // Sits inside the subtitle sentence: "hold ⌥ option ⌘ command and say it. …"
   return (
     <>
-      hold{" "}
+      Hold{" "}
       <span className="whitespace-nowrap">
-        <kbd className={key(option)}>
-          <span aria-hidden>⌥</span>option
-        </kbd>{" "}
-        <kbd className={key(command)}>
-          <span aria-hidden>⌘</span>command
-        </kbd>
+        <span className={word(option)}>option</span> + <span className={word(command)}>command</span>
       </span>{" "}
-      and say it.{" "}
+      and ask.{" "}
     </>
   );
 }

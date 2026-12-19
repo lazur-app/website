@@ -116,8 +116,11 @@ const byId = (id: string | null) => PERSONAS.find((p) => p.id === id) ?? PERSONA
 let current: Persona | null = null;
 const listeners = new Set<() => void>();
 
+// For now the site speaks to everyone as their AI friend: ?for=… links land on the same page.
+// To bring the personas back, read the persona from the URL again:
+//   current = byId(new URLSearchParams(window.location.search).get("for"))
 function read(): Persona {
-  if (!current) current = byId(new URLSearchParams(window.location.search).get("for"));
+  if (!current) current = PERSONAS[0];
   return current;
 }
 

@@ -21,12 +21,28 @@ const UI_HOST = "https://us.posthog.com";
 
 export type AnalyticsProps = Record<string, string | number | boolean | null | undefined>;
 
+// Only the live site reports. Dev servers, previews and LAN addresses stay out of the data.
+// To test tracking locally, set NEXT_PUBLIC_POSTHOG_ANY_HOST=1 or run
+// localStorage.setItem("lazur_posthog_any_host", "1") in the browser and reload.
+const LIVE_HOSTS = new Set(["lazur.app", "www.lazur.app"]);
+
+function isLiveHost() {
+  if (process.env.NEXT_PUBLIC_POSTHOG_ANY_HOST === "1") return true;
+  try {
+    if (window.localStorage.getItem("lazur_posthog_any_host") === "1") return true;
+  } catch {
+    // storage blocked: fall through to the host check
+  }
+  return LIVE_HOSTS.has(window.location.hostname);
+}
+
 let started = false;
+let disabled = false;
 let client: PostHog | null = null;
 const queue: Array<(ph: PostHog) => void> = [];
 
 function withPosthog(fn: (ph: PostHog) => void) {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || disabled) return;
   if (client) fn(client);
   else queue.push(fn);
 }
@@ -40,6 +56,11 @@ function whenIdle(cb: () => void) {
 export function startProductAnalytics() {
   if (started || !KEY || typeof window === "undefined") return;
   started = true;
+  if (!isLiveHost()) {
+    disabled = true;
+    queue.length = 0;
+    return;
+  }
   whenIdle(() => {
     void import("posthog-js").then(({ default: posthog }) => {
       posthog.init(KEY, {

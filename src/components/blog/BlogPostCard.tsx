@@ -1,5 +1,5 @@
 import { ContentImage } from "@/components/seo-pages/ContentImage";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { TrackedLink } from "@/components/analytics/TrackedLink";
 import { formatBlogDateLong } from "@/lib/blog/format";
 import type { BlogPost } from "@/lib/blog/types";

@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { useGuideStep } from "@/lib/guide";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Plus } from "lucide-react";
 import { HOMEPAGE_FAQ } from "@/lib/seo/faq";
 import { useTrackInView } from "@/hooks/useTrackInView";

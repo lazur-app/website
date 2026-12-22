@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { RelatedGroups } from "@/lib/seo-pages/links";
 
 /** Related pages across types, grouped, each group with a link to its hub. */

@@ -1,7 +1,7 @@
 "use client";
 
 import { FounderSticker } from "@/components/landing/FounderSticker";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useRef } from "react";
 import { Check } from "lucide-react";
 import { Sticker } from "@/components/landing/Sticker";

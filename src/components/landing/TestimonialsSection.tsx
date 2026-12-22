@@ -3,7 +3,7 @@
 import Image, { type StaticImageData } from "next/image";
 import akshatPhoto from "@/assets/people/akshat.webp";
 import kushagraPhoto from "@/assets/people/kushagra.webp";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useRef } from "react";
 import { User } from "lucide-react";
 import { useTrackInView } from "@/hooks/useTrackInView";

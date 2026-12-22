@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { motion } from "framer-motion";
 import { fetchReferralStats } from "@/lib/referrals";
 import { SoftCard } from "./SoftCard";

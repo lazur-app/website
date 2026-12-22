@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { HeroDownloadCta } from "@/components/HeroDownloadCta";
 import { SentenceSplits } from "@/components/landing/SentenceSplits";
 import { usePersona } from "@/lib/personas";

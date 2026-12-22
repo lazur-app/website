@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { DownloadMacPill } from "@/components/seo-pages/Buttons";
 
 export function BlogCta() {

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { PRICING_TOKENS } from "@/lib/pricingPlans";
 import { LAZUR_CAPABILITIES } from "@/lib/content/lazur-facts.mjs";
 import type { LazurAsk, LazurDemo } from "@/lib/seo-pages/types";

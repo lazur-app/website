@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { PRICING_TOKENS } from "@/lib/pricingPlans";
 import type { ReactNode } from "react";
 import { AlertTriangle, ArrowRight, CalendarDays, Info, Lightbulb, Zap } from "lucide-react";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { motion } from "framer-motion";
 import { AppleIcon } from "@/components/icons/AppleIcon";
 import { WindowsIcon } from "@/components/icons/WindowsIcon";

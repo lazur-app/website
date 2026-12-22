@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { APPS } from "@/lib/content/sources.mjs";
 import { getRoleAppPages } from "@/lib/seo-pages/load";
 import { breadcrumbsFor, relatedFor } from "@/lib/seo-pages/links";

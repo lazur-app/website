@@ -1,5 +1,5 @@
 import { ContentImage } from "./ContentImage";
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { SeoImage } from "@/lib/seo-pages/types";
 import type { ReactNode } from "react";
 import { Sticker } from "@/components/landing/Sticker";

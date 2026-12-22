@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { ReactNode } from "react";
 import { toolsForTopic } from "@/lib/free-tools/match";
 import type { RelatedGroups } from "@/lib/seo-pages/links";

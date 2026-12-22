@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Gift, Loader2, Share2, Trophy, Users } from "lucide-react";
 import { SoftCard } from "@/components/SoftCard";
 import { SectionDownloadCta } from "@/components/landing/SectionDownloadCta";

@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/apps",
     "/how-to",
     "/for",
+    "/for/recruiters",
     "/tools",
     "/terms",
     "/privacy",

@@ -4,7 +4,7 @@ import { freeToolFromHost } from "@/lib/free-tools/host";
 /**
  * 1. Role pages (/for/<role>) and problem pages (/for/<role>/problems/...) were removed on
  *    2026-11-22. They answer 410 Gone so search engines drop them quickly. Role x app pages
- *    (/for/<role>/<app>) are kept.
+ *    (/for/<role>/<app>) are kept, and so is /for/recruiters, a hand-made early access page.
  * 2. Free tools: a request on <tool>.lazur.app is rewritten to the internal /sub/<tool>/... route.
  *    The Cloudflare Worker puts the real hostname in x-forwarded-host. A request that already
  *    starts with /sub/ never went through this rewrite (a rewrite doesn't run the proxy again),
@@ -37,7 +37,7 @@ export function proxy(request: NextRequest) {
   }
 
   const parts = pathname.split("/").filter(Boolean);
-  const isRolePage = parts.length === 2;
+  const isRolePage = parts.length === 2 && parts[1] !== "recruiters";
   const isProblemPage = parts.length >= 3 && parts[2] === "problems";
   if (parts[0] === "for" && (isRolePage || isProblemPage)) {
     return new NextResponse("This page has been removed.", {

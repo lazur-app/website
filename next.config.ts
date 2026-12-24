@@ -98,10 +98,11 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
     // Keyword-named photos uploaded by scripts/content (Pixabay → re-encoded → Cloudflare R2,
-    // served from images.lazur.app). The Blob host stays for any page not yet migrated.
+    // served from images.lazur.app). Our old Blob store stays for any page not yet migrated;
+    // list exact hosts only, never a wildcard.
     remotePatterns: [
       { protocol: "https", hostname: "images.lazur.app" },
-      { protocol: "https", hostname: "*.public.blob.vercel-storage.com" },
+      { protocol: "https", hostname: "lfobmih1tpj3sgpo.public.blob.vercel-storage.com" },
     ],
   },
   outputFileTracingIncludes: {

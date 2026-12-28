@@ -148,7 +148,8 @@ export default function PrivacyPage() {
                     in front and your local time, along with what you asked. A
                     spoken ask is turned into text by our speech-to-text provider
                     (Sarvam); a typed ask skips that step. Anthropic&apos;s Claude
-                    reads it and writes the answer, which Google&apos;s
+                    reads it and writes the answer (OpenAI does this instead when
+                    Claude is unavailable), which Google&apos;s
                     text-to-speech reads out loud. Lazur does not store the
                     screenshot or the audio.
                   </>,
@@ -289,7 +290,8 @@ export default function PrivacyPage() {
                     providers</strong> that help us run Lazur: Anthropic (Claude,
                     for answering you, memory notes, ideas and background jobs),
                     Google (Gemini for background jobs, and text-to-speech), Groq,
-                    Sarvam and OpenAI (speech-to-text and text clean-up), Composio
+                    Sarvam and OpenAI (speech-to-text and text clean-up; OpenAI
+                    also answers you when Claude is unavailable), Composio
                     (connected apps), Polar (payments, as merchant of record),
                     Google Cloud and Supabase (hosting and database), Cloudflare
                     (network and security) and our analytics providers. They process

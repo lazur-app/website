@@ -310,7 +310,7 @@ Privacy is where the two designs differ most. Lazur's privacy policy, last updat
 
 Lazur's policy also says audio goes to Groq and OpenAI for transcription, and voice recordings are not kept on its servers. When you ask about the screen, one screenshot goes to Google's Gemini. The policy says screenshots are not kept after processing. Dictation and command history stays on your Mac by default, and cloud history is optional.
 
-Lazur also uses analytics. The policy names PostHog, and it lists Google Analytics and DataFast on the website. If that matters to you, read the policy before you install.
+Lazur also uses analytics. The policy names PostHog, and it also lists Google Analytics on the website. If that matters to you, read the policy before you install.
 
 Muse works differently. The agent and its models run on Meta's servers, according to Macworld. Once you opt in, Muse can reach your files, messages, calendar, notes and mail. The sources behind this page do not say how long Meta keeps that data. Read Meta's terms before you grant access.
 

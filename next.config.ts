@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
   outputFileTracingRoot: path.join(__dirname),
   async headers() {
-    // Safe headers for every page. No Content-Security-Policy yet: GA, DataFast, Vercel and the
+    // Safe headers for every page. No Content-Security-Policy yet: GA, Vercel and the
     // R2 media hosts need an allow-list that should be tested on a preview first.
     return [
       {

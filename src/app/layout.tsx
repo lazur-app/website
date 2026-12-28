@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import localFont from "next/font/local";
-import { DataFast } from "@/components/analytics/DataFast";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { GoogleAnalyticsRouteTracker } from "@/components/analytics/GoogleAnalyticsRouteTracker";
 import { Providers } from "@/components/Providers";
@@ -66,7 +65,6 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <GoogleAnalytics />
-        <DataFast />
       </head>
       <body
         className={`${openSauceOne.variable} ${clashDisplay.variable} ${caveat.variable} ${garamond.variable} ${geistMono.variable} site-lowercase font-sans antialiased`}

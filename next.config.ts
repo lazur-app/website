@@ -23,7 +23,7 @@ const nextConfig: NextConfig = {
       {
         // These can be opened with login tokens in the address: never pass that address on, not even
         // to our own /ingest path, which forwards to PostHog.
-        source: "/:path(auth/callback|billing|dashboard)",
+        source: "/:path(auth/callback|billing|billing/success|dashboard)",
         headers: [{ key: "Referrer-Policy", value: "strict-origin" }],
       },
       {

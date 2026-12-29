@@ -10,6 +10,7 @@ const SECRET_PARAMS = [
   "provider_refresh_token",
   "id_token",
   "token_hash",
+  "customer_session_token", // Polar adds it to the payment success page
   "token",
   "code",
 ];

@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // These can be opened with login tokens in the address: never pass that address on, not even
+        // to our own /ingest path, which forwards to PostHog.
+        source: "/:path(auth/callback|billing|dashboard)",
+        headers: [{ key: "Referrer-Policy", value: "strict-origin" }],
+      },
+      {
         // Every page refuses to be framed, except a free tool's /embed page, which other sites embed.
         source: "/:path((?!embed$).*)",
         headers: [{ key: "X-Frame-Options", value: "SAMEORIGIN" }],

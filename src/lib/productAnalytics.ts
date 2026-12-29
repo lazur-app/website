@@ -1,6 +1,7 @@
 "use client";
 
-import type { PostHog } from "posthog-js";
+import type { CaptureResult, PostHog } from "posthog-js";
+import { SECRET_PARAMS, pageOpenedWithLoginSecrets, removeLoginSecrets, removeLoginSecretsDeep } from "@/lib/loginSecrets";
 
 /**
  * PostHog for the website: full tracking.
@@ -12,6 +13,8 @@ import type { PostHog } from "posthog-js";
  * Requests go through our own domain (/ingest, see next.config.ts) so ad blockers don't drop them.
  * posthog-js is loaded lazily once the browser is idle after the first paint, so it never sits in
  * the critical bundle. Calls made before it arrives are queued and replayed in order.
+ *
+ * Login tokens in page addresses are taken out before anything is sent or saved (lib/loginSecrets).
  */
 
 // The project key is public by design (it ships to every browser); env var overrides it.
@@ -34,6 +37,19 @@ function isLiveHost() {
     // storage blocked: fall through to the host check
   }
   return LIVE_HOSTS.has(window.location.hostname);
+}
+
+/** Last stop before an event leaves. Also cleans addresses that older visits saved in the browser. */
+function withoutLoginSecrets(event: CaptureResult | null): CaptureResult | null {
+  if (!event) return event;
+  // Recordings are large and packed; their addresses are cleaned by maskCapturedNetworkRequestFn.
+  const { $snapshot_data: recording, ...properties } = event.properties;
+  return {
+    ...event,
+    properties: { ...removeLoginSecretsDeep(properties), ...(recording === undefined ? {} : { $snapshot_data: recording }) },
+    ...(event.$set ? { $set: removeLoginSecretsDeep(event.$set) } : {}),
+    ...(event.$set_once ? { $set_once: removeLoginSecretsDeep(event.$set_once) } : {}),
+  };
 }
 
 let started = false;
@@ -79,10 +95,17 @@ export function startProductAnalytics() {
         session_recording: {
           maskAllInputs: true,
           maskTextSelector: "[data-ph-mask]",
+          // Page addresses in the recording go through here too, not only network requests.
+          maskCapturedNetworkRequestFn: (request) => ({ ...request, name: request.name && removeLoginSecrets(request.name) }),
         },
         enable_recording_console_log: true,
         persistence: "localStorage+cookie",
         person_profiles: "always",
+        before_send: withoutLoginSecrets,
+        // Keeps tokens out of what PostHog saves in the browser. Only on pages opened with tokens,
+        // because PostHog's mask also hides ad click ids (gclid, fbclid…), which we want elsewhere.
+        mask_personal_data_properties: pageOpenedWithLoginSecrets(),
+        custom_personal_data_properties: SECRET_PARAMS,
         loaded: (ph) => {
           ph.register({ site: "website" });
           if (process.env.NODE_ENV === "development") ph.debug(false);

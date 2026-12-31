@@ -23,8 +23,8 @@ export const OG_DESCRIPTION =
 export type SharePage = "home" | "team" | "download" | "pricing";
 
 const SHARE_ALT: Record<SharePage, string> = {
-  home: "Lazur: your AI friend, right by your cursor. The Lazur wordmark as a jigsaw with Vaidik, Veer and Ayush sitting on it.",
-  team: "The three of us behind Lazur: photos of Vaidik, Veer and Ayush.",
+  home: "Lazur: your AI friend, right by your cursor. The Lazur wordmark as a jigsaw with Vaidik sitting on it.",
+  team: "The person behind Lazur: a photo of Vaidik, its founder.",
   download: "Get Lazur on your Mac: one download, free 7-day Pro trial, no card.",
   pricing: `Lazur pricing: ${PRICING_TOKENS.trial_days} days free, then ${PRICING_TOKENS.pro_month} a month for Pro.`,
 };
@@ -34,10 +34,10 @@ export function shareImages(page: SharePage) {
   const alt = SHARE_ALT[page];
   return {
     openGraph: [
-      { url: `/og/${page}-og.jpg?v=2`, width: 1200, height: 630, alt, type: "image/jpeg" },
-      { url: `/og/${page}-square.jpg?v=2`, width: 1200, height: 1200, alt, type: "image/jpeg" },
+      { url: `/og/${page}-og.jpg?v=3`, width: 1200, height: 630, alt, type: "image/jpeg" },
+      { url: `/og/${page}-square.jpg?v=3`, width: 1200, height: 1200, alt, type: "image/jpeg" },
     ],
-    twitter: [{ url: `/og/${page}-x.jpg?v=2`, width: 1200, height: 675, alt }],
+    twitter: [{ url: `/og/${page}-x.jpg?v=3`, width: 1200, height: 675, alt }],
   };
 }
 

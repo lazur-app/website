@@ -11,7 +11,7 @@ import { InlineText } from "./InlineText";
 
 /** Small shared pieces of the SEO page design system. See docs/DESIGN-SYSTEM.md. */
 
-/** Where "Book a call" goes. TODO(Veer): put the real meeting link here. */
+/** Where "Book a call" goes. TODO: put the real meeting link here. */
 export const MEETING_URL = "/support";
 
 export function Kicker({ children }: { children: ReactNode }) {

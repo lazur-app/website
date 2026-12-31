@@ -30,7 +30,7 @@ const MIN_IMAGES = Number(process.env.CONTENT_MIN_IMAGES ?? 2);
 
 /**
  * Content checks (writing rules, word count, sources, claims, keyword in H1). OFF by default, as
- * Veer asked on 2026-11-09: whatever the model writes is published as long as it is valid JSON for
+ * Decided on 2026-11-09: whatever the model writes is published as long as it is valid JSON for
  * the template. CONTENT_CHECKS=on brings back the guards, fix rounds and source filtering.
  */
 export const CHECKS_ON = process.env.CONTENT_CHECKS === "on";
@@ -395,7 +395,7 @@ export async function generateOne(spec, t, opts) {
     const existingNote = opts.existing ? `\n\nTHIS IS A REFRESH of an existing page. Keep the same topic and slug, keep what is still true, update facts, prices and versions from the new research, and fix anything that breaks the rules. Existing page:\n${JSON.stringify(opts.existing).slice(0, 12000)}` : "";
     const prompt = spec.write(t, notes, internal) + existingNote;
     let draft = await write({ prompt, schema: spec.schema, label: `${label}:write`, runDir: opts.runDir, fake: () => fake.draft(spec.type, t) });
-    // Optional length pass (CONTENT_EXPAND=on, off by default: Veer prefers pages at whatever length
+    // Optional length pass (CONTENT_EXPAND=on, off by default: pages go out at whatever length
     // the model writes). When on, up to two passes ask for new sections until MIN_WORDS.
     for (let pass = 1; pass <= 2 && process.env.CONTENT_EXPAND === "on" && process.env.CONTENT_AGENT_FAKE !== "1"; pass++) {
       const words = wordCount(spec.assemble(draft, t));

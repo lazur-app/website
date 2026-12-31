@@ -179,7 +179,7 @@ export function ToolFrame({
               <TrackedAnchor href={download} target="_blank" rel="noopener" event="cta_clicked" eventProps={{ location: "tool_cta", tool: tool.subdomain, destination: "/download" }} className="mt-7 inline-flex min-h-[52px] items-center justify-center rounded-full bg-[#1c1917] px-8 text-[16px] font-bold tracking-[-0.01em] text-white transition-colors hover:bg-black">
                 get lazur
               </TrackedAnchor>
-              <FounderSticker who="veer" pose="wave" size={96} className="!absolute -bottom-2 left-4 hidden md:block" />
+              <FounderSticker who="vaidik" pose="wave" size={96} className="!absolute -bottom-2 left-4 hidden md:block" />
             </div>
             </div>
           </section>

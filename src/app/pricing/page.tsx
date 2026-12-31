@@ -50,7 +50,7 @@ function planNote(plan: Plan): string {
   return plan.cta === "download" ? DOWNLOAD_REASSURANCE.join(" · ") : "Secure checkout · Cancel anytime";
 }
 
-/** A real early-user quote (verbatim fragment of Veer's testimonial on the homepage). */
+/** A real early-user quote (verbatim fragment of a testimonial on the homepage). */
 const PROOF = TESTIMONIALS.find((t) => t.name === "Akshat Thakur");
 const PROOF_QUOTE = "it's one of those tools that quietly becomes part of your daily workflow. it feels like having a smart teammate in every app.";
 

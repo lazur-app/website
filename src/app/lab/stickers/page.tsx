@@ -2,7 +2,7 @@ import { FounderSticker, type Pose, type Who } from "@/components/landing/Founde
 
 export const metadata = { title: "Founder stickers", robots: { index: false } };
 
-const WHO: Who[] = ["vaidik", "veer", "ayush"];
+const WHO: Who[] = ["vaidik"];
 const POSES: Pose[] = ["wave", "thumbs", "yay", "point", "laptop", "lying", "sitwave", "lean"];
 
 /** Every founder in every pose, for checking the drawings. */

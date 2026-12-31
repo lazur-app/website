@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 
 /**
- * Vaidik, Veer and Ayush as little cartoon stickers (the same drawings as the launch film's
- * ending), in a few poses to tuck around the page. Each one moves a little while it is on screen.
+ * Vaidik as a little cartoon sticker (the same drawing as the launch film's ending), in a few
+ * poses to tuck around the page. It moves a little while it is on screen.
  */
 
 const INK = "#1C1917";
@@ -12,7 +12,7 @@ const SKIN = "#C98D62";
 const SKIN_SHADE = "#B07650";
 const WHITE = "#FFFFFF";
 
-export type Who = "vaidik" | "veer" | "ayush";
+export type Who = "vaidik";
 export type Pose = "wave" | "thumbs" | "yay" | "point" | "laptop" | "lying" | "sitwave" | "lean" | "hang" | "sitcross";
 
 type Part = { d: string; fill?: string; w?: number; stroke?: string };
@@ -49,42 +49,6 @@ const LOOK: Record<Who, { sleeve: string; forearm: string; hair: Part[]; extra: 
     pants: "#3A3633",
     shoe: WHITE,
     eyes: "dots",
-  },
-  veer: {
-    sleeve: "#CDB59B",
-    forearm: "#CDB59B",
-    hair: [
-      {
-        d: "M88 122 C76 96 84 66 102 60 C98 40 122 26 138 36 C146 20 172 20 180 36 C198 28 220 44 214 64 C228 76 226 106 212 122 C206 100 196 90 184 86 C176 98 160 100 150 92 C138 102 118 102 106 96 C98 104 92 112 88 122 Z",
-        fill: INK,
-      },
-      { d: "M112 54 q8 -8 14 2 M150 38 q8 -8 14 2 M186 50 q8 -6 12 4", w: 2.5, stroke: "#4A4440" },
-    ],
-    extra: [{ d: "M118 104 q10 -5 20 0 M162 104 q10 -5 20 0", w: 4 }],
-    torso: [
-      { d: "M98 214 C112 204 130 202 150 210 C170 202 188 204 202 214 L208 300 L204 340 L96 340 L92 300 Z", fill: "#CDB59B" },
-      { d: "M96 330 L204 330", w: 2.5 },
-      { d: "M130 207 Q150 222 170 207", w: 3.5 },
-    ],
-    pants: "#5E83B8",
-    shoe: "#F3EEE6",
-    eyes: "dots",
-  },
-  ayush: {
-    sleeve: "#F7F4EE",
-    forearm: "#F7F4EE",
-    hair: [{ d: "M93 114 C90 66 120 42 152 42 C186 42 210 64 207 114 C198 90 186 78 170 74 C150 68 126 72 110 84 C102 92 96 102 93 114 Z", fill: INK }],
-    extra: [
-      { d: "M110 110 h36 v14 q-18 15 -36 0 Z M154 110 h36 v14 q-18 15 -36 0 Z", fill: INK },
-      { d: "M146 114 h8 M110 112 l-12 -4 M190 112 l12 -4", w: 3 },
-    ],
-    torso: [
-      { d: "M98 214 C112 204 128 200 136 202 L150 222 L164 202 C172 200 188 204 202 214 L208 330 L92 330 Z", fill: "#F7F4EE" },
-      { d: "M136 202 L128 222 L150 222 Z M164 202 L172 222 L150 222 Z", fill: WHITE },
-    ],
-    pants: "#222020",
-    shoe: WHITE,
-    eyes: "glasses",
   },
 };
 
@@ -161,9 +125,7 @@ function Head({ who, happy, tilt = 0, scream }: { who: Who; happy: number; tilt?
       {L.hair.map((p, i) => (
         <P key={`h${i}`} p={p} />
       ))}
-      {scream !== undefined && who === "vaidik"
-        ? null
-        : L.extra.map((p, i) => <P key={`e${i}`} p={p} />)}
+      {scream !== undefined ? null : L.extra.map((p, i) => <P key={`e${i}`} p={p} />)}
       {scream !== undefined ? (
         // Yelling: brows up in the middle, eyes wide, mouth wide open.
         <g>
@@ -186,12 +148,8 @@ function Head({ who, happy, tilt = 0, scream }: { who: Who; happy: number; tilt?
           <path d="M123 121 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M167 121 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0" fill={INK} />
         )
       ) : null}
-      {scream !== undefined ? null : who === "ayush" ? (
-        <path d={`M132 154 Q154 ${163 + 3 * happy} ${174} ${150 - 2 * happy}`} stroke={INK} strokeWidth={4} fill="none" strokeLinecap="round" />
-      ) : (
-        <Mouth o={happy} w={18 + 10 * happy} />
-      )}
-      {who !== "ayush" ? <P p={CHEEKS} /> : null}
+      {scream !== undefined ? null : <Mouth o={happy} w={18 + 10 * happy} />}
+      <P p={CHEEKS} />
     </g>
   );
 }

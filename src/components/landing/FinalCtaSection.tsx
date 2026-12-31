@@ -12,7 +12,7 @@ import { DownloadReassurance } from "@/components/landing/DownloadReassurance";
 import { useTrackInView } from "@/hooks/useTrackInView";
 import { track } from "@/lib/productAnalytics";
 
-/** The last ask, in the page's own look: paper, the lowercase heading with one serif word, the black pill, and the three of us. */
+/** The last ask, in the page's own look: paper, the lowercase heading with one serif word, the black pill, and Vaidik. */
 export function FinalCtaSection() {
   const ref = useRef<HTMLElement>(null);
   useTrackInView(ref, "section_viewed", { section: "final_cta" });
@@ -51,11 +51,9 @@ export function FinalCtaSection() {
             <DownloadReassurance tone="light" />
           )}
         </div>
-        {/* The three of us, cheering along the bottom edge. */}
-        <div className="mt-10 flex items-end justify-center gap-6 sm:gap-12" aria-hidden>
-          <FounderSticker who="veer" pose="yay" size={130} />
-          <FounderSticker who="vaidik" pose="thumbs" size={140} />
-          <FounderSticker who="ayush" pose="yay" size={130} />
+        {/* Vaidik, cheering on the bottom edge. */}
+        <div className="mt-10 flex items-end justify-center" aria-hidden>
+          <FounderSticker who="vaidik" pose="yay" size={150} />
         </div>
       </motion.div>
     </section>

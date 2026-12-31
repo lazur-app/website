@@ -11,7 +11,7 @@ import { INSTALL_STEPS, InstallDemo, useInstallStep } from "./InstallDemo";
 /**
  * The download page once the download has started. It is the first minute with Lazur, so it says
  * what you have just done for yourself rather than "thank you": the sky, your new friend landing in
- * Downloads, then the three steps to let it in and a short note from us. Kept to about two screens.
+ * Downloads, then the three steps to let it in and a short note from Vaidik. Kept to about two screens.
  */
 
 const CARD = "rounded-[28px] border-[1.5px] border-[#1c1917] bg-white shadow-[0_2px_0_rgba(28,25,23,0.9),0_18px_40px_-18px_rgba(28,25,23,0.25)]";
@@ -88,15 +88,15 @@ export function Welcome({ onAgain, chipSwitch }: {
         <div className={`${CARD} relative mx-auto max-w-[640px] -rotate-1 px-7 py-7 sm:px-10 sm:py-8`}>
           <FounderSticker who="vaidik" pose="sitwave" size={92} className="!absolute bottom-[calc(100%-16px)] right-8" />
           <div className="space-y-3 font-[family-name:var(--font-caveat)] text-[clamp(1.4rem,2.2vw,1.6rem)] font-medium leading-[1.2] text-[#1c1917]">
-            <p>Hey, you. Somebody just let Lazur onto their Mac, and you have no idea how happy that makes us.</p>
+            <p>Hey, you. Somebody just let Lazur onto their Mac, and you have no idea how happy that makes me.</p>
             <p>
-              Ask it the silly questions. Give it the job you&apos;ve been putting off. And if anything feels off, tell us at{" "}
+              Ask it the silly questions. Give it the job you&apos;ve been putting off. And if anything feels off, tell me at{" "}
               <a href="mailto:hello@lazur.app" className="underline decoration-[#e11d48] decoration-2 underline-offset-4">
                 hello@lazur.app
               </a>
               .
             </p>
-            <p className="text-[#e11d48]">Vaidik, Veer &amp; Ayush</p>
+            <p className="text-[#e11d48]">Vaidik</p>
           </div>
         </div>
       </section>

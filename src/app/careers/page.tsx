@@ -42,8 +42,8 @@ export default function CareersPage() {
               </span>
             </h1>
             <p className="mx-auto mt-5 max-w-[34rem] text-[clamp(1rem,1.4vw,1.12rem)] font-medium leading-snug text-[var(--foreground-muted)]">
-              Lazur is a helper that lives on your Mac. You talk to it, and it helps you get things done. We are a small team, and we
-              want two more people.
+              Lazur is a helper that lives on your Mac. You talk to it, and it helps you get things done. Right now it&apos;s one
+              founder, and we want two more people.
             </p>
             <p className="mx-auto mt-3 max-w-[34rem] text-[15px] leading-snug text-[var(--foreground-faint)]">
               No big words, no long forms. It takes about 3 minutes to apply.

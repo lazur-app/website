@@ -111,7 +111,7 @@ const WAITING_GIF = "QBd2kLB5qDmysEXre9";
 
 /**
  * What a Windows visitor sees while there is no Windows build: the waitlist up front, in an ink-outlined card with a
- * GIF, Veer and Ayush perched on top (Ayush already hard at work on it). A Mac download stays one tap away below.
+ * GIF, Vaidik perched on top, hard at work on it. A Mac download stays one tap away below.
  */
 function WindowsView({ onMacDownload }: { onMacDownload: () => void }) {
   return (
@@ -134,10 +134,9 @@ function WindowsView({ onMacDownload }: { onMacDownload: () => void }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
       >
-        {/* Veer waving and Ayush on his laptop, sitting on the card's top edge. */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-full flex items-end justify-between px-5 sm:px-10" aria-hidden>
-          <FounderSticker who="veer" pose="wave" size="clamp(96px, 16vw, 132px)" className="-mb-2" />
-          <FounderSticker who="ayush" pose="laptop" size="clamp(84px, 13vw, 112px)" label="on it…" className="-mb-1 mr-10 sm:mr-12" />
+        {/* Vaidik on a laptop, sitting on the card's top edge. */}
+        <div className="pointer-events-none absolute inset-x-0 bottom-full flex items-end justify-end px-5 sm:px-10" aria-hidden>
+          <FounderSticker who="vaidik" pose="laptop" size="clamp(84px, 13vw, 112px)" label="on it…" className="-mb-1 mr-10 sm:mr-12" />
         </div>
         <Sticker name="cloud" size={64} rotate={-10} className="absolute -left-3 top-1/2 hidden md:-left-9 md:block" />
 

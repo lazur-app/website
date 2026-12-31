@@ -73,11 +73,11 @@ const JOBS: Job[] = [
     name: "dictation",
     title: <>you talk, <Accent>it types</Accent>.</>,
     say: "um reply to him, say it'll be ready by wednesday and uh sorry for the delay",
-    result: "Hi Veer, the pitch deck will be ready by Wednesday. Sorry for the delay.",
+    result: "Hi Alex, the pitch deck will be ready by Wednesday. Sorry for the delay.",
     film: "Dictation: a casual spoken reply comes out as a clean email",
-    clip: "feature-transcribes",
+    clip: "feature-dictates",
     sticker: "key",
-    founder: { who: "veer", pose: "laptop", size: 120, className: "-bottom-10 -left-6 md:-left-12" },
+    founder: { who: "vaidik", pose: "laptop", size: 120, className: "-bottom-10 -left-6 md:-left-12" },
   },
 ];
 

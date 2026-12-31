@@ -5,7 +5,7 @@ import { FounderSticker } from "@/components/landing/FounderSticker";
 
 /**
  * The download, acted out once: Lazur's cursor glides in on a little parachute, drops into the
- * Downloads folder and peeks out, with two of us cheering. With reduced motion it has landed already.
+ * Downloads folder and peeks out, with Vaidik cheering. With reduced motion it has landed already.
  */
 
 const RED = "#ef4444";
@@ -28,7 +28,7 @@ export function FriendLanding() {
 
   return (
     <div className="relative z-10 flex items-end justify-center gap-1 sm:gap-10" aria-hidden>
-      <FounderSticker who="veer" pose="yay" size="clamp(88px, 14vw, 138px)" className="mb-1" />
+      <FounderSticker who="vaidik" pose="yay" size="clamp(88px, 14vw, 138px)" className="mb-1" />
 
       <div className="relative z-10 h-[270px] w-[200px] sm:w-[240px]">
         {/* The burst sits behind the folder, centred on its mouth. */}
@@ -107,7 +107,8 @@ export function FriendLanding() {
         </motion.span>
       </div>
 
-      <FounderSticker who="ayush" pose="yay" size="clamp(88px, 14vw, 138px)" className="mb-1" />
+      {/* As wide as the sticker, so the folder stays in the middle. */}
+      <span className="w-[clamp(88px,14vw,138px)] shrink-0" />
     </div>
   );
 }

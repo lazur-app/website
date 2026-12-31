@@ -9,7 +9,7 @@ import { track } from "@/lib/productAnalytics";
 import { SITE_URL } from "@/lib/seo/constants";
 
 /**
- * The note from the founders that opens the first time someone copies a result. It confirms the
+ * The note from the founder that opens the first time someone copies a result. It confirms the
  * copy at the top, says one short human thing, and points to Lazur: Mac visitors get the download,
  * Windows visitors the waitlist (that build isn't out yet). It is built to fit one screen with no
  * scrolling. It opens every time something is copied or saved, and once per visit when a tool with
@@ -112,12 +112,6 @@ export function LazurLetterProvider({ tool, name, children }: { tool: string; na
   );
 }
 
-const FOUNDERS = [
-  { src: "/veer-img.jpeg", alt: "Veer" },
-  { src: "/vaidik-img.jpg", alt: "Vaidik" },
-  { src: "/ayush-img.jpg", alt: "Ayush" },
-];
-
 /** Tools where the visitor's own voice became the text. */
 const VOICE_TOOLS = new Set(["dictation", "voice-typing", "voice-recorder", "audio-to-text", "voice-note-to-text", "audio-to-notes", "meeting-minutes", "youtube-transcript"]);
 /** Tools that wrote or rewrote text for them. */
@@ -134,8 +128,8 @@ function opener(tool: string, name: string, words: number) {
   // 40 wpm is the commonly cited average typing speed; people speak about 130 wpm.
   if (VOICE_TOOLS.has(tool) && words >= 15)
     return `you just turned a voice into ${words} words for free. typing that takes ${minutes(words, 40)}; saying it takes ${minutes(words, 130)}.`;
-  if (WRITING_TOOLS.has(tool) && words >= 5) return `you just got ${words} words ready to paste, for free. we're really glad it worked. one small thing, from the three of us.`;
-  return `you just used ${name.toLowerCase()} for free, and we're really glad it worked. one small thing, from the three of us.`;
+  if (WRITING_TOOLS.has(tool) && words >= 5) return `you just got ${words} words ready to paste, for free. i'm really glad it worked. one small thing, from me.`;
+  return `you just used ${name.toLowerCase()} for free, and i'm really glad it worked. one small thing, from me.`;
 }
 
 function Note({ tool, name, ok, status, words, onClose }: { tool: string; name: string; ok: boolean; status: string; words: number; onClose: () => void }) {
@@ -164,7 +158,7 @@ function Note({ tool, name, ok, status, words, onClose }: { tool: string; name: 
       <article
         role="dialog"
         aria-modal="true"
-        aria-label="A note from the Lazur team"
+        aria-label="A note from Lazur's founder"
         className="relative w-full max-w-[500px] rounded-[28px] border-[1.5px] border-[#1c1917] bg-white px-6 pb-6 pt-5 shadow-[0_3px_0_rgba(28,25,23,0.9),0_30px_60px_-20px_rgba(28,25,23,0.5)] sm:px-8 sm:pb-7"
       >
         <Sticker name="heart" size={52} rotate={12} className="pointer-events-none absolute -right-3 -top-5 hidden sm:block" />
@@ -190,13 +184,9 @@ function Note({ tool, name, ok, status, words, onClose }: { tool: string; name: 
         </p>
 
         <div className="mt-4 flex items-center gap-3">
-          <div className="flex -space-x-3">
-            {FOUNDERS.map((f) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img key={f.alt} src={f.src} alt={f.alt} loading="lazy" className="h-12 w-12 rounded-full border-2 border-white object-cover ring-[1.5px] ring-[#1c1917] sm:h-14 sm:w-14" />
-            ))}
-          </div>
-          <p className="font-[family-name:var(--font-caveat)] text-[22px] font-bold leading-none text-[#1c1917] sm:text-[24px]">veer, vaidik &amp; ayush</p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/vaidik-img.jpg" alt="Vaidik" loading="lazy" className="h-12 w-12 rounded-full border-2 border-white object-cover ring-[1.5px] ring-[#1c1917] sm:h-14 sm:w-14" />
+          <p className="font-[family-name:var(--font-caveat)] text-[22px] font-bold leading-none text-[#1c1917] sm:text-[24px]">vaidik, founder of lazur</p>
         </div>
 
         <h2 className="mt-4 text-[23px] font-bold leading-[1.08] tracking-[-0.03em] text-[#1c1917] sm:text-[30px]">hey, thanks for stopping by.</h2>
@@ -204,7 +194,7 @@ function Note({ tool, name, ok, status, words, onClose }: { tool: string; name: 
         <p className="mt-2.5 text-[15.5px] leading-[1.55] text-[#3d3834]">
           isn&apos;t it a pain to go hunting the web for a tool every time you need something done? lazur lives on your desktop. hold two keys, say what you want, and it&apos;s done, right in the app you&apos;re already in. no tabs, no searching.
         </p>
-        {windows ? <p className="mt-2.5 text-[15.5px] leading-[1.55] text-[#3d3834]">lazur for windows is still being built. join the waitlist and we&apos;ll write to you the day it&apos;s ready.</p> : null}
+        {windows ? <p className="mt-2.5 text-[15.5px] leading-[1.55] text-[#3d3834]">lazur for windows is still being built. join the waitlist and i&apos;ll write to you the day it&apos;s ready.</p> : null}
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
           <a

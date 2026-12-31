@@ -299,7 +299,7 @@ Muse is an agent that works across files and apps. Lazur is for live help in the
 
 **Is there a Windows or phone version?** Not yet. Windows is planned, and there's a waitlist on the download page.
 
-**Who makes it?** Vaidik Sule (founder), with co-founders Veer Adyani and Ayush Agrawal. https://www.lazur.app/team
+**Who makes it?** Vaidik Sule, solo founder. https://www.lazur.app/team
 
 ## Links
 

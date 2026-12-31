@@ -41,15 +41,13 @@ function UrlPill() {
   );
 }
 
-/** The footer's jigsaw wordmark with the three of us on it (same positions as the footer). */
+/** The footer's jigsaw wordmark with Vaidik on it (same positions as the footer). */
 function WordmarkWithUs() {
   return (
     <div className="relative">
       <PuzzleWordmark />
       <div className="pointer-events-none absolute inset-0 [container-type:inline-size]">
         <FounderSticker who="vaidik" pose="sitcross" size="11.21cqw" className="!absolute bottom-[calc(81.25%-1.3cqw)] left-[22.2%] -translate-x-1/2" />
-        <FounderSticker who="ayush" pose="sitwave" size="12.1cqw" className="!absolute bottom-[calc(60.4%-3.3cqw)] left-[61.4%] -translate-x-1/2" />
-        <FounderSticker who="veer" pose="lean" size="13.57cqw" className="!absolute bottom-[calc(4.7%-1.05cqw)] left-[calc(85.7%-2.74cqw)] -translate-x-1/2" />
       </div>
     </div>
   );
@@ -70,11 +68,9 @@ function Polaroid({ src, name, rotate, className = "" }: { src: string; name: st
 function TeamArt() {
   return (
     <div className="relative h-[400px] w-[560px]">
-      <Polaroid src="/veer-team.jpg" name="veer" rotate={-8} className="absolute left-0 top-10" />
       <Polaroid src="/vaidik-img.jpg" name="vaidik" rotate={2} className="absolute left-[165px] top-0 z-10" />
-      <Polaroid src="/ayush-img.jpg" name="ayush" rotate={9} className="absolute left-[330px] top-12" />
-      <FounderSticker who="vaidik" pose="thumbs" size={120} className="!absolute -bottom-6 left-[230px] z-20" />
-      <Sticker name="heart" size={70} rotate={-12} className="absolute -left-4 -top-6 z-20" />
+      <FounderSticker who="vaidik" pose="thumbs" size={120} className="!absolute -bottom-6 left-[340px] z-20" />
+      <Sticker name="heart" size={70} rotate={-12} className="absolute left-[125px] -top-6 z-20" />
     </div>
   );
 }
@@ -109,11 +105,11 @@ function PricingArt() {
           <p className="font-display text-[38px] font-medium leading-none tracking-[-0.04em]">pro</p>
           <p className="mt-2 text-[20px] text-[var(--foreground-muted)]">talk all day. no word limits.</p>
           <p className="mt-5 font-display text-[88px] font-medium leading-none tracking-[-0.05em]">$18</p>
-          <p className="mt-2 text-[18px] text-[var(--foreground-muted)]">a month, after 3 free days</p>
+          <p className="mt-2 text-[18px] text-[var(--foreground-muted)]">a month, after 7 free days</p>
         </div>
         <Sticker name="crown" size={86} rotate={14} className="absolute -right-10 -top-8" />
       </div>
-      <FounderSticker who="veer" pose="thumbs" size={150} className="!absolute bottom-0 left-0" />
+      <FounderSticker who="vaidik" pose="thumbs" size={150} className="!absolute bottom-0 left-0" />
     </div>
   );
 }
@@ -136,7 +132,7 @@ const COPY: Record<Variant, { title: React.ReactNode; sub: string }> = {
   team: {
     title: (
       <>
-        the three of us
+        the person
         <br />
         behind{" "}
         <span className="relative inline-block whitespace-nowrap">
@@ -145,7 +141,7 @@ const COPY: Record<Variant, { title: React.ReactNode; sub: string }> = {
         </span>
       </>
     ),
-    sub: "vaidik, veer and ayush, building the friend that sits by your cursor.",
+    sub: "hi, i'm vaidik. i'm building the friend that sits by your cursor.",
   },
   download: {
     title: (
@@ -195,7 +191,7 @@ export default async function OgLab({ searchParams }: { searchParams: Promise<Re
       <MarketingBackdrop />
 
       {v === "home" ? (
-        // The homepage card: the headline over the jigsaw wordmark with the three of us on it.
+        // The homepage card: the headline over the jigsaw wordmark with Vaidik on it.
         <div className="relative flex h-full flex-col px-14 pt-12" style={{ paddingTop: square ? 90 : 44 }}>
           <div className={`flex ${square ? "flex-col items-center gap-10 text-center" : "items-start justify-between"}`}>
             <div className={square ? "flex flex-col items-center" : ""}>

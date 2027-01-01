@@ -3,8 +3,8 @@
  *
  * - Account emails (codes, receipts) go out through Resend from the Lazur address, in the
  *   branded "Ticket" design from ./system.
- * - Everything else is a personal note from one of the team (Veer, Aayush or Vaidik), sent through
- *   Resend from their own @lazur.app address (replies go to their inbox), written the way you would
+ * - Everything else is a personal note from Vaidik, sent through Resend from
+ *   vaidik@lazur.app (replies go to that inbox), written the way you would
  *   write to a friend, in a lighter version of the brand.
  *
  * The backend sends these. It keeps a Python copy of this file (app/email_templates.py in
@@ -25,8 +25,6 @@ export type Sender = { name: string; address: string; via: "resend" | "mailbox" 
 export const SENDERS = {
   /** Account emails. The address still needs to be set up and verified in Resend. */
   lazur: { name: "Lazur", address: "hello@lazur.app", via: "resend" },
-  veer: { name: "Veer from Lazur", address: "veer@lazur.app", via: "mailbox" },
-  aayush: { name: "Aayush from Lazur", address: "ayush@lazur.app", via: "mailbox" },
   vaidik: { name: "Vaidik from Lazur", address: "vaidik@lazur.app", via: "mailbox" },
 } satisfies Record<string, Sender>;
 
@@ -155,34 +153,15 @@ export function paymentFailed(p: { name?: string | null; plan: string; amount: s
   };
 }
 
-/* ------------------------------------------------------------------ personal notes (team mailboxes) */
+/* ------------------------------------------------------------------ personal notes (from Vaidik) */
 
-/** The three people the personal notes come from. */
-export const TEAM = ["veer", "aayush", "vaidik"] as const;
-export type TeamMember = (typeof TEAM)[number];
+/** Who the personal notes come from: how the name is written in the note (lowercase, like the rest of it) and signed. */
+const PEOPLE = { vaidik: { lower: "vaidik", signature: "Vaidik" } };
+export type TeamMember = keyof typeof PEOPLE;
 
-/** How each one writes their name in the note (lowercase, like the rest of it) and signs off. */
-const PEOPLE: Record<TeamMember, { lower: string; signature: string }> = {
-  veer: { lower: "veer", signature: "Veer" },
-  aayush: { lower: "aayush", signature: "Aayush" },
-  vaidik: { lower: "vaidik", signature: "Vaidik" },
-};
+type Personal = { to: string; name?: string | null };
 
-/**
- * Who an automatic note comes from: one of the three, picked at random for each email (not tied to
- * the person). A reply goes to whoever that email came from. Messages sent from the admin pass
- * `from` instead: the one who is signed in.
- */
-export function randomSender(): TeamMember {
-  return TEAM[Math.floor(Math.random() * TEAM.length)];
-}
-
-type Personal = { to: string; name?: string | null; from?: TeamMember };
-
-function who(p: Personal) {
-  const id = p.from ?? randomSender();
-  return { id, ...PEOPLE[id], sender: SENDERS[id] };
-}
+const who = () => ({ ...PEOPLE.vaidik, sender: SENDERS.vaidik });
 
 /** The computer and the hold-to-talk keys, for the copy that says how to use it. */
 const DEVICE = {
@@ -192,12 +171,12 @@ const DEVICE = {
 
 /** Right after the account is made (Google sign-in). `platform` is the app they signed up from. */
 export function welcome(p: Personal & { platform?: "mac" | "windows" }): BuiltEmail {
-  const me = who(p);
+  const me = who();
   const d = DEVICE[p.platform ?? "mac"];
-  const preheader = `it's ${me.lower}, one of the people who built lazur. two keys and you're set.`;
+  const preheader = `it's ${me.lower}, i make lazur. two keys and you're set.`;
   const paragraphs = [
     hey(p.name),
-    `it's ${me.lower}, one of the people who built lazur. saw you just signed up, so i wanted to say hi myself instead of sending you some newsletter.`,
+    `it's ${me.lower}, i make lazur. saw you just signed up, so i wanted to say hi myself instead of sending you some newsletter.`,
     `quick version of how it works: open lazur on your ${d.computer}, hold <b>${d.keys}</b> and just talk. let go and it does the thing, in whatever app you're in. if you haven't downloaded it yet, it's ${link("here", d.download)}.`,
     "the first thing i'd try: open an email and say \"reply that thursday works for me\". that's usually the moment it clicks.",
     "you've got 7 days of pro, no card. and if anything feels off or confusing, just hit reply. it comes straight to me and i actually read these.",
@@ -207,13 +186,13 @@ export function welcome(p: Personal & { platform?: "mac" | "windows" }): BuiltEm
     subject: `hey, it's ${me.lower} from lazur`,
     preheader,
     html: plainEmail({ preheader, sticker: "heart", paragraphs, signature: me.signature }),
-    text: `${hey(p.name)}\n\nit's ${me.lower}, one of the people who built lazur. saw you just signed up, so i wanted to say hi myself.\n\nopen lazur on your ${d.computer}, hold ${d.keysLower} and just talk. let go and it does the thing, in whatever app you're in. download: ${d.download}\n\nfirst thing to try: open an email and say "reply that thursday works for me".\n\nyou've got 7 days of pro, no card. anything off, just hit reply.\n\n${me.lower}`,
+    text: `${hey(p.name)}\n\nit's ${me.lower}, i make lazur. saw you just signed up, so i wanted to say hi myself.\n\nopen lazur on your ${d.computer}, hold ${d.keysLower} and just talk. let go and it does the thing, in whatever app you're in. download: ${d.download}\n\nfirst thing to try: open an email and say "reply that thursday works for me".\n\nyou've got 7 days of pro, no card. anything off, just hit reply.\n\n${me.lower}`,
   };
 }
 
 /** A day after signing up, when the app was never opened. */
 export function notOpenedYet(p: Personal): BuiltEmail {
-  const me = who(p);
+  const me = who();
   const preheader = "noticed lazur hasn't been opened yet. stuck somewhere?";
   const paragraphs = [
     hey(p.name),
@@ -233,7 +212,7 @@ export function notOpenedYet(p: Personal): BuiltEmail {
 
 /** A day before the trial ends. */
 export function trialEnding(p: Personal & { hoursLeft: number; wordsDictated?: number }): BuiltEmail {
-  const me = who(p);
+  const me = who();
   const when = p.hoursLeft <= 24 ? "tomorrow" : `in ${Math.round(p.hoursLeft / 24)} days`;
   const preheader = `your lazur trial ends ${when}. no pressure, just a heads up.`;
   const words = p.wordsDictated
@@ -257,13 +236,13 @@ export function trialEnding(p: Personal & { hoursLeft: number; wordsDictated?: n
 
 /** When someone asks to hear about the Windows app. */
 export function windowsWaitlist(p: Personal): BuiltEmail {
-  const me = who(p);
+  const me = who();
   const preheader = "you're on the list for lazur on windows.";
   const paragraphs = [
     hey(p.name),
     `${me.lower} from lazur. got your name down for the windows version.`,
     "right now lazur only runs on mac, but windows is being built as we speak. you'll get one email from me the day it's ready, nothing else in between.",
-    "out of curiosity, what would you use it for first? reply and tell me, it helps us decide what to get right first.",
+    "out of curiosity, what would you use it for first? reply and tell me, it helps me decide what to get right first.",
   ];
   return {
     from: me.sender,
@@ -276,7 +255,7 @@ export function windowsWaitlist(p: Personal): BuiltEmail {
 
 /** Someone on a phone or PC asked for the Mac download link by email, to open later on their Mac. */
 export function macLink(p: Personal): BuiltEmail {
-  const me = who(p);
+  const me = who();
   const preheader = "the download link, for when you're at your mac.";
   const paragraphs = [
     hey(p.name),
@@ -295,12 +274,12 @@ export function macLink(p: Personal): BuiltEmail {
 
 /** Someone joined the early-access list on the website. */
 export function onTheList(p: Personal): BuiltEmail {
-  const me = who(p);
+  const me = who();
   const preheader = "you're on the list. i'll write when your access is ready.";
   const paragraphs = [
     hey(p.name),
     `${me.lower} from lazur. you're on the list, and i'll write the moment your access is ready.`,
-    "if you want to tell me what you'd use it for, just reply. i read every one, and it helps us decide what to get right first.",
+    "if you want to tell me what you'd use it for, just reply. i read every one, and it helps me decide what to get right first.",
   ];
   return {
     from: me.sender,
@@ -316,7 +295,7 @@ export function onTheList(p: Personal): BuiltEmail {
  * or a list. Their words go into the branded card: a short first line becomes the headline, the
  * rest are paragraphs, and the button is optional. `paragraphs` are plain text (escaped here).
  * `from` is whoever is signed in to the admin and sending it: it goes from their address and is
- * signed with their name. Without it (an admin who isn't Veer, Aayush or Vaidik) it comes from Lazur.
+ * signed with their name. Without it (any other admin) it comes from Lazur.
  */
 export function adminMessage(p: { from?: TeamMember; subject: string; paragraphs: string[]; button?: string; url?: string }): BuiltEmail {
   const me = p.from ? { ...PEOPLE[p.from], sender: SENDERS[p.from] } : null;
@@ -348,15 +327,15 @@ export function adminMessage(p: { from?: TeamMember; subject: string; paragraphs
 export const EMAIL_SAMPLES: { id: string; name: string; when: string; build: () => BuiltEmail }[] = [
   { id: "verify", name: "Confirm your email", when: "Someone signs up with an email address.", build: () => verifyEmail({ code: "482916" }) },
   { id: "signin", name: "Sign-in code", when: "Someone signs in with their email.", build: () => signInCode({ code: "730254" }) },
-  { id: "welcome", name: "Welcome", when: "Right after someone makes an account (Google sign-in).", build: () => welcome({ to: "sam@example.com", name: "Sam Carter", from: "veer" }) },
-  { id: "welcome-windows", name: "Welcome (Windows app)", when: "Right after someone makes an account from the Windows app.", build: () => welcome({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", platform: "windows" }) },
-  { id: "nudge", name: "Not opened yet", when: "24 hours after making an account, if the app was never opened.", build: () => notOpenedYet({ to: "sam@example.com", name: "Sam Carter", from: "aayush" }) },
-  { id: "trial", name: "Trial ending", when: "A day before the 7-day trial ends.", build: () => trialEnding({ to: "sam@example.com", name: "Sam Carter", from: "vaidik", hoursLeft: 20, wordsDictated: 4380 }) },
+  { id: "welcome", name: "Welcome", when: "Right after someone makes an account (Google sign-in).", build: () => welcome({ to: "sam@example.com", name: "Sam Carter" }) },
+  { id: "welcome-windows", name: "Welcome (Windows app)", when: "Right after someone makes an account from the Windows app.", build: () => welcome({ to: "sam@example.com", name: "Sam Carter", platform: "windows" }) },
+  { id: "nudge", name: "Not opened yet", when: "24 hours after making an account, if the app was never opened.", build: () => notOpenedYet({ to: "sam@example.com", name: "Sam Carter" }) },
+  { id: "trial", name: "Trial ending", when: "A day before the 7-day trial ends.", build: () => trialEnding({ to: "sam@example.com", name: "Sam Carter", hoursLeft: 20, wordsDictated: 4380 }) },
   { id: "receipt", name: "Receipt", when: "A payment goes through.", build: () => receipt({ name: "Sam Carter", plan: "Pro", amount: "$12.00", date: "Nov 22, 2026", nextDate: "Dec 22, 2026", invoiceUrl: `${SITE}/billing` }) },
   { id: "failed", name: "Payment failed", when: "A card is declined.", build: () => paymentFailed({ name: "Sam Carter", plan: "Pro", amount: "$12.00", retryDate: "Nov 25" }) },
-  { id: "windows", name: "Windows waitlist", when: "Someone asks to hear about the Windows app.", build: () => windowsWaitlist({ to: "sam@example.com", name: "Sam Carter", from: "aayush" }) },
-  { id: "maclink", name: "Mac download link", when: "Someone on a phone or PC asks for the Mac link by email.", build: () => macLink({ to: "sam@example.com", from: "veer" }) },
-  { id: "list", name: "On the list", when: "Someone joins the early-access list on the website.", build: () => onTheList({ to: "sam@example.com", from: "vaidik" }) },
+  { id: "windows", name: "Windows waitlist", when: "Someone asks to hear about the Windows app.", build: () => windowsWaitlist({ to: "sam@example.com", name: "Sam Carter" }) },
+  { id: "maclink", name: "Mac download link", when: "Someone on a phone or PC asks for the Mac link by email.", build: () => macLink({ to: "sam@example.com" }) },
+  { id: "list", name: "On the list", when: "Someone joins the early-access list on the website.", build: () => onTheList({ to: "sam@example.com" }) },
   {
     id: "admin",
     name: "Message from the admin",
